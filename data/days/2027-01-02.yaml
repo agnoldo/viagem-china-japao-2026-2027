@@ -1,9 +1,24 @@
 date: 2027-01-02
 cityId: beijing
 regionId: china
-summary: Beijing · hospedagem confirmada, programação em aberto
+summary: 'Beijing: Mutianyu como plano principal'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: Pernoite confirmado no Pan Pacific Beijing. Passeios, refeições e deslocamentos ainda não
-  definidos.
-activities: []
+notes: Decidir conforme clima/operação. 04/01 permanece reserva meteorológica; não visitar
+  Mutianyu duas vezes.
+activities:
+  - id: mutianyu-private-transfer
+    title: Transporte privado para Mutianyu
+    type: transfer
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Contratar veículo para quatro e combinar ida/volta, bagagens e margem; transporte ainda
+      não reservado.
+  - id: 2027-01-02-mutianyu
+    title: Mutianyu Great Wall
+    type: attraction
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: great-wall-mutianyu
+    notes: Condicionado a clima, ingresso e operação. Se houver neve, gelo, vento ou baixa
+      visibilidade, transferir para 04/01 e usar programação urbana flexível.

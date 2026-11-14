@@ -1,9 +1,30 @@
 date: 2027-01-04
 cityId: beijing
 regionId: china
-summary: Beijing · hospedagem confirmada, programação em aberto
+summary: 'Beijing: Summer Palace flexível ou Mutianyu'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: Pernoite confirmado no Pan Pacific Beijing. Passeios, refeições e deslocamentos ainda não
-  definidos.
-activities: []
+notes: Dia de ajuste meteorológico e preparação para o voo de 05/01. Mutianyu substitui Summer
+  Palace se a visita de 02/01 não ocorrer; não somar os dois.
+activities:
+  - id: 2027-01-04-summer-palace
+    title: Summer Palace / Palácio de Verão
+    type: attraction
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: beijing-summer-palace
+    notes: Plano flexível sujeito a clima, acesso e ingresso.
+  - id: 2027-01-04-mutianyu-backup
+    title: 'Mutianyu: alternativa meteorológica'
+    type: attraction
+    status: optional
+    timezone: Asia/Shanghai
+    placeId: great-wall-mutianyu
+    notes: Apenas se substituir 02/01; confirmar clima/operação e transporte privado.
+  - id: beijing-flight-prep
+    title: Preparar checkout antecipado e transfer para PEK T2
+    type: note
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Voo confirmado às 11:40 de 05/01; chegar ao aeroporto às 08:40. Saída do hotel e transfer
+      a definir.

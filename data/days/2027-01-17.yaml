@@ -1,31 +1,41 @@
 date: 2027-01-17
 cityId: shanghai
 regionId: china
-summary: 'Shanghai: margem, compras e preparação para o Japão'
+summary: 'Shanghai: Disneyland condicional ou alternativa de dia inteiro'
 status: planned
-notes: Programação proposta; confirmar horários, reservas e operação antes da viagem.
+notes: Disney é a opção principal somente após publicação do calendário oficial de 17/01/2027,
+  ingresso e logística para quatro. Escolher uma opção de dia inteiro; preservar organização das
+  malas para 18/01.
 activities:
+  - id: 2027-01-16-shanghai-disney
+    title: 'Shanghai Disneyland: depende do calendário oficial'
+    type: attraction
+    status: undecided
+    timezone: Asia/Shanghai
+    placeId: shanghai-disney
+    notes: Conferir calendário, ingresso e transportes em https://www.shanghaidisneyresort.com/en/;
+      nenhum horário de abertura/fechamento de 2027 presumido.
   - id: shanghai-water-town
-    title: Zhujiajiao ou cidade aquática próxima
+    title: 'Zhujiajiao: alternativa de dia inteiro'
     type: attraction
     status: optional
-    time: 09:00
-    endTime: 16:00
     timezone: Asia/Shanghai
     placeId: zhujiajiao
-    notes: Passeio opcional; manter o dia flexível para compras e preparação do voo.
-  - id: shanghai-free-day
-    title: Compras, descanso e organização das malas
-    type: free-time
-    status: planned
-    time: 10:00
+    notes: Substitui Disney; confirmar clima e transporte.
+  - id: shanghai-east-museum-option
+    title: 'Shanghai Museum East + Pudong/Lujiazui: alternativa'
+    type: attraction
+    status: optional
     timezone: Asia/Shanghai
-    notes: Plano principal caso a cidade aquática não seja escolhida.
+    placeId: shanghai-museum-east
+    notes: Substitui Disney ou Zhujiajiao. Confirmar reserva/abertura do museu e agrupar com
+      Pudong/Lujiazui, sem mirante obrigatório.
   - id: shanghai-flight-prep
-    title: Confirmar voo Shanghai → Tokyo e deslocamento ao aeroporto
+    title: Preparar voo, malas e transporte ao aeroporto
     type: note
     status: planned
-    time: 18:00
     timezone: Asia/Shanghai
-    notes: Atividade proposta; confirmar antes da viagem.
+    notes: Conferir aeroporto, terminal, horário e antecedência do voo para Tokyo; compatibilizar
+      chegada ao Ueno Woo com janela de check-in 15h–21h. Tudo ainda a confirmar no bilhete.
 hotelId: shanghai-hotel
+alternativeId: shanghai-jan17-day

@@ -1,12 +1,11 @@
 date: 2027-01-13
 cityId: zhangjiajie
 regionId: china
-summary: Glass Bridge e Grand Canyon; Golden Whip Stream se houver tempo
+summary: Grand Canyon e Glass Bridge; Furong como alternativa de dia inteiro
 status: planned
-notes: Manhã no Grand Canyon e tarde flexível no National Forest Park. Ponte e cânion exigem
-  ingresso próprio, separado do parque. Prever 5–6 horas incluindo deslocamentos e entrada; sem
-  atividades extras. Se chegar à entrada leste depois de 14h30, reavaliar conforme fechamento, gelo
-  e último ônibus.
+notes: Somente Grand Canyon/Glass Bridge no plano principal, linha B ou B1 conforme oferta e
+  condições. Não combinar com Golden Whip Stream. Furong substitui o dia inteiro ou exige noite
+  adicional com revisão da saída para Shanghai.
 activities:
   - id: 2027-01-13-canyon-transfer
     title: Transfer Wyndham → Grand Canyon
@@ -24,30 +23,19 @@ activities:
     time: 08:30
     endTime: 12:30
     timezone: Asia/Shanghai
-    notes: Reservar primeira faixa disponível e ingresso incluindo ponte e cânion; compra ainda
-      pendente. Prever 3–4 horas no circuito, sem tirolesa, bungee ou outros extras. Operação de
-      inverno a confirmar.
+    notes: Linha B ou B1 conforme oferta e condição do dia; confirmar inclusões, operação de
+      inverno, faixa de entrada e compra. Horários sugeridos, sem ingresso reservado; não somar
+      Golden Whip Stream.
     placeId: zhangjiajie-grand-canyon
   - id: 2027-01-13-lunch-transfer
-    title: Transfer à entrada leste e almoço simples
+    title: Almoço e retorno a Wulingyuan
     type: meal
     status: planned
     time: 12:30
     endTime: 14:00
     timezone: Asia/Shanghai
-    notes: Combinar motorista até Wujiayu; almoço e trânsito podem reduzir o tempo da tarde.
-  - id: 2027-01-13-golden-whip
-    title: 'Golden Whip Stream: trecho curto e retorno'
-    type: attraction
-    status: optional
-    time: 14:00
-    endTime: 16:30
-    timezone: Asia/Shanghai
-    notes: 'Somente se houver margem: entrada leste → ônibus até Shuirao Simen → caminhada de 45–60
-      minutos pelo vale → retorno pelo mesmo caminho e ônibus à entrada leste. Não percorrer o rio
-      inteiro. Alternativa mais curta: Ten-Mile Gallery, sem somar as duas. Respeitar último ônibus
-      e condições de gelo.'
-    placeId: golden-whip-stream
+    notes: Transfer e horário a combinar conforme saída efetiva do circuito. Tarde de descanso, sem
+      outro parque.
   - id: 2027-01-13-zhangjiajie-dinner
     title: Jantar e organização da saída para Shanghai
     type: meal
@@ -55,4 +43,13 @@ activities:
     time: 19:00
     timezone: Asia/Shanghai
     notes: Retorno ao Wyndham; conferir transporte de 14/01 e checkout antes de 12h.
+  - id: 2027-01-13-furong
+    title: 'Furong Ancient Town: alternativa de dia inteiro'
+    type: attraction
+    status: optional
+    timezone: Asia/Shanghai
+    placeId: furong-ancient-town
+    notes: Substitui Grand Canyon; para somar, acrescentar uma noite e revisar reservas e saída de
+      14/01. Não é complemento.
 hotelId: zhangjiajie-hotel
+alternativeId: zhangjiajie-jan13-day

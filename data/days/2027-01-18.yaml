@@ -3,10 +3,18 @@ cityId: tokyo
 regionId: japan
 summary: Chegada ao Japão e pernoite em Tokyo
 status: planned
-notes: Chegada prevista a Tokyo Haneda vindo de Shanghai e pernoite confirmado no Ueno Woo Hotel em
-  dois quartos. Check-in entre 15:00 e 21:00; horário do voo e chegada ao hotel ainda não definidos.
-  Seguir para Echigo-Yuzawa no dia seguinte.
+notes: 'Chegada prevista a Tokyo Haneda vindo de Shanghai e pernoite confirmado no Ueno Woo
+  Hotel em dois quartos. Check-in entre 15:00 e 21:00; horário do voo e chegada ao hotel ainda
+  não definidos. Seguir para Echigo-Yuzawa no dia seguinte. Sem passeio: preservar checkout,
+  bagagens, transfer e antecedência de embarque em Shanghai; aeroporto e terminal pendentes.'
 activities:
+  - id: shanghai-airport-buffer
+    title: Checkout do Novotel e buffer até o aeroporto
+    type: transfer
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Checkout e saída antecipada conforme bilhete a definir. Confirmar aeroporto, terminal,
+      trajeto para quatro e antecedência com a companhia; não inferir PVG ou SHA.
   - id: arrive-tokyo
     type: flight
     title: Shanghai → Tokyo

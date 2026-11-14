@@ -3,24 +3,18 @@ cityId: chongqing
 regionId: china
 summary: 'Chongqing: checkout do SEYA e mudança para o Ji junto à estação'
 status: planned
-notes: Checkout do SEYA antes de 12h; Ji confirmado para a noite de 10–11/01. Combinar depósito de
-  bagagem no SEYA e recuperá-la antes do deslocamento. Preservar chegada ao Ji no início da noite e
-  descanso para trem cedo em 11/01. Metrô é opção informada pela família; linha, conexões e último
-  serviço ainda a conferir.
+notes: Checkout do SEYA antes de 12h; Ji confirmado para a noite de 10–11/01. Combinar depósito
+  de bagagem no SEYA e recuperá-la antes do deslocamento. Preservar chegada ao Ji no início da
+  noite e descanso para trem cedo em 11/01. Metrô é opção informada pela família; linha,
+  conexões e último serviço ainda a conferir.
 activities:
   - id: chongqing-extra-day
-    title: Dia flexível em Chongqing
+    title: Manhã leve e guarda de malas no SEYA
     type: free-time
     status: planned
-    notes: Programação em aberto; se houver excursão, reservar o dia para ela.
-  - id: chongqing-elsewhere
-    title: Dazu ou Wulong
-    type: attraction
-    status: optional
-    time: 08:00
-    endTime: 17:00
+    notes: Combinar guarda e retirada das malas; priorizar checkout e mudança para o Ji. Sem
+      excursão de dia inteiro.
     timezone: Asia/Shanghai
-    notes: Alternativa de dia inteiro; não combinar com o roteiro urbano no mesmo dia.
   - id: seya-checkout
     title: Checkout do SEYA antes de 12h
     type: hotel
@@ -35,10 +29,9 @@ activities:
     status: planned
     time: 19:00
     timezone: Asia/Shanghai
-    notes:
-      'Horário sugerido, ajustar ao percurso. Destino: metrô Chongqingdong (重庆东站), saída 5; imagem
-      da família indica 615 m/9 min a pé até o Ji. Confirmar linhas, conexões, elevadores e
-      funcionamento; Chayuan não é a estação de destino indicada. Táxi como alternativa.'
+    notes: 'Horário sugerido, ajustar ao percurso. Destino: metrô Chongqingdong (重庆东站), saída 5;
+      imagem da família indica 615 m/9 min a pé até o Ji. Confirmar linhas, conexões, elevadores
+      e funcionamento; Chayuan não é a estação de destino indicada. Táxi como alternativa.'
   - id: ji-checkin
     title: Check-in no Ji e descanso
     type: hotel

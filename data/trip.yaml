@@ -12,7 +12,7 @@ countries:
   - JP
 defaultLocale: pt-BR
 defaultTimeZone: America/Sao_Paulo
-contentVersion: 2026-11-02
+contentVersion: 2026-11-14
 travelers:
   - id: adult-1
     label: Adulto 1
@@ -23,41 +23,41 @@ travelers:
   - id: teen-2
     label: Adolescente 2
 notes:
-  - Viagem familiar de 29/12/2026 a 28/01/2027. Seis voos de ida e volta confirmados para os quatro
-    viajantes.
+  - 'Viagem familiar de 29/12/2026 a 28/01/2027: dois adultos e dois adolescentes. Sete voos
+    confirmados para os quatro viajantes, incluindo Beijing–Chengdu.'
   - 'Roteiro-base proposto na China: Beijing 31/12–05/01, Chengdu 05–08/01, Chongqing 08–11/01,
     Zhangjiajie 11–14/01 e Shanghai 14–18/01.'
   - Chegada à China por Beijing Daxing (PKX) em 31/12. Saída do Japão por Tokyo Narita (NRT) em
     27/01. Haneda (HND) permanece a chegada prevista em 18/01, vindo de Shanghai.
-  - 'Beijing: Pan Pacific Beijing reservado de 31/12/2026 a 05/01/2027, 5 noites. Check-in a partir
-    das 15:00; checkout até as 12:00 (horários locais).'
-  - Na volta, conexão em Doha de 45 minutos e em Guarulhos de 1h45, com troca do terminal 3 para o
-    2. Confirmar com as companhias as orientações de conexão.
-  - 'Tokyo: Ueno Woo Hotel reservado para a noite de 18/01, dois quartos Double Room para os quatro
-    viajantes. Check-in de 15:00 a 21:00; checkout até 11:00 de 19/01, horários locais.'
+  - 'Beijing: Pan Pacific Beijing reservado de 31/12/2026 a 05/01/2027, 5 noites. Check-in a
+    partir das 15:00; checkout até as 12:00 (horários locais).'
+  - Na volta, conexão em Doha de 45 minutos e em Guarulhos de 1h45, com troca do terminal 3 para
+    o 2. Confirmar com as companhias as orientações de conexão.
+  - 'Tokyo: Ueno Woo Hotel reservado para a noite de 18/01, dois quartos Double Room para os
+    quatro viajantes. Check-in de 15:00 a 21:00; checkout até 11:00 de 19/01, horários locais.'
   - Passeios, horários sugeridos e deslocamentos chineses sem reserva são propostas, com status
-    Planejado ou Opcional. SEYA Jiefangbei Flagship confirmado em 08–10/01 e Ji junto à Chongqing
-    East em 10–11/01; Wyndham Wulingyuan confirmado em Zhangjiajie. Hospedagens japonesas
-    confirmadas em Echigo-Yuzawa de 19 a 21/01 e Fujikawaguchiko de 21 a 23/01. Passeios e
-    transportes desse trecho ainda não definidos.
-  - Novotel Shanghai Atlantis confirmado de 14 a 18/01/2027, quatro noites em Junior Suite com vista
-    para o rio Huangpu. Happy hour para duas pessoas no restaurante giratório, 17:30–20:00, conforme
-    opção reservada.
+    Planejado ou Opcional. SEYA Jiefangbei Flagship confirmado em 08–10/01 e Ji junto à
+    Chongqing East em 10–11/01; Wyndham Wulingyuan confirmado em Zhangjiajie. Hospedagens
+    japonesas confirmadas em Echigo-Yuzawa de 19 a 21/01 e Fujikawaguchiko de 21 a 23/01.
+    Passeios e transportes desse trecho ainda não definidos.
+  - Novotel Shanghai Atlantis confirmado de 14 a 18/01/2027, quatro noites em Junior Suite com
+    vista para o rio Huangpu. Happy hour para duas pessoas no restaurante giratório,
+    17:30–20:00, conforme opção reservada.
   - 'Xi’an retirado do itinerário. Voo Beijing → Chengdu confirmado para 05/01/2027: Sichuan
     Airlines 3U8894, PEK T2 11:40 → CTU T1 14:40, horários locais.'
-  - 'Chengdu: Kaiman Top Floor High Altitude Hotel (Taikoo Li Branch) confirmado de 05 a 08/01/2027,
-    três noites.'
-  - 'Zhangjiajie: Wyndham ZhangJiajie Wulingyuan Hotel confirmado de 11 a 14/01, três noites em dois
-    quartos, com café da manhã para quatro. Tianmen e 72 Qilou planejados em 11/01;
-    Yuanjiajie/Tianzi em 12/01; Glass Bridge/Grand Canyon e trecho opcional de Golden Whip Stream em
-    13/01.'
-  - 'Japão: Purpose Resort Echigo-Yuzawa Kura confirmado de 19 a 21/01 e Hotel Regina Kawaguchiko de
-    21 a 23/01, duas noites em cada. Retorno a Tokyo em 23/01; dias 23 e 24 já programados, sem
-    detalhes fornecidos. Hotel Monterey Hanzomon confirmado de 23 a 27/01, quatro noites em dois
-    quartos, com café da manhã para quatro.'
-  - 'Chongqing: SEYA Jiefangbei Flagship, 08–10/01, dois pernoites; Ji Hotel (Chongqing East Railway
-    Station Chayuan Branch), 10–11/01, um pernoite. Mudança no fim de 10/01, com metrô e caminhada
-    pela saída 5 como opção a planejar.'
+  - 'Chengdu: Kaiman Top Floor High Altitude Hotel (Taikoo Li Branch) confirmado de 05 a
+    08/01/2027, três noites.'
+  - 'Zhangjiajie: Wyndham Wulingyuan confirmado de 11 a 14/01, três noites em dois quartos, café
+    para quatro. Tianmen condicionado à chegada e 72 Qilou opcional em 11/01; Yuanjiajie/Tianzi
+    em 12/01, com Golden Whip como alternativa por mau tempo; Grand Canyon em 13/01, sem somar
+    Golden Whip. Furong substitui um dia ou exige noite adicional.'
+  - 'Japão: Purpose Resort Echigo-Yuzawa Kura confirmado de 19 a 21/01 e Hotel Regina
+    Kawaguchiko de 21 a 23/01, duas noites em cada. Retorno a Tokyo em 23/01; dias 23 e 24 já
+    programados, sem detalhes fornecidos. Hotel Monterey Hanzomon confirmado de 23 a 27/01,
+    quatro noites em dois quartos, com café da manhã para quatro.'
+  - 'Chongqing: SEYA Jiefangbei Flagship, 08–10/01, dois pernoites; Ji Hotel (Chongqing East
+    Railway Station Chayuan Branch), 10–11/01, um pernoite. Mudança no fim de 10/01, com metrô e
+    caminhada pela saída 5 como opção a planejar.'
 regions:
   - id: brazil
     name: Brasil
@@ -87,9 +87,8 @@ cities:
     startDate: null
     endDate: null
     status: confirmed
-    notes:
-      Saída por Confins em 29/12/2026 e retorno em 28/01/2027. As duas passagens não representam
-      uma estadia contínua.
+    notes: Saída por Confins em 29/12/2026 e retorno em 28/01/2027. As duas passagens não
+      representam uma estadia contínua.
     mapPosition:
       lat: -19.928056
       lon: -43.941944
@@ -139,9 +138,8 @@ cities:
     startDate: 2026-12-31
     endDate: 2027-01-05
     status: confirmed
-    notes:
-      Cinco noites no Pan Pacific Beijing. Grande Muralha, Cidade Proibida, Templo do Céu e hutongs
-      são propostas de passeio.
+    notes: Cinco noites no Pan Pacific Beijing. Grande Muralha, Cidade Proibida, Templo do Céu e
+      hutongs são propostas de passeio.
     mapPosition:
       lat: 39.90403
       lon: 116.407526
@@ -158,9 +156,9 @@ cities:
     startDate: 2027-01-05
     endDate: 2027-01-08
     status: confirmed
-    notes:
-      Três noites confirmadas no Kaiman Top Floor High Altitude Hotel (Taikoo Li Branch). Base dos
-      pandas, culinária de Sichuan e Leshan continuam propostas.
+    notes: Três noites confirmadas no Kaiman. Pandas em 06/01; Sanxingdui opcional substitui a tarde
+      urbana. Dujiangyan principal em 07/01, Leshan alternativo; não combinar. Jinsha fechado
+      até 30/04/2027.
     mapPosition:
       lat: 30.66
       lon: 104.063333
@@ -177,9 +175,9 @@ cities:
     startDate: 2027-01-08
     endDate: 2027-01-11
     status: planned
-    notes:
-      Três noites. Centro em encostas, Hongyadong, metrô e culinária local; Dazu ou Wulong ficam
-      como possibilidades extras.
+    notes: 'Três noites entre SEYA e Ji, reservas preservadas. 09/01: museu, Liziba e Eling conforme
+      clima, com jantar de aniversário do Henrique (15 anos); Dazu opcional substitui roteiro
+      urbano. 10/01 dedicado à mudança de hotel. Wulong fora do plano padrão.'
     mapPosition:
       lat: 29.55
       lon: 106.506944
@@ -232,12 +230,12 @@ cities:
     startDate: 2027-01-18
     endDate: 2027-01-27
     status: planned
-    notes:
-      'Estadias separadas em Tokyo: Ueno Woo Hotel de 18 a 19/01 e Hotel Monterey Hanzomon de 23 a
-      27/01/2027, dois quartos em cada hotel. Entre 19 e 23/01 a família estará em Echigo-Yuzawa e
-      Fujikawaguchiko; os limites da cidade não representam estadia contínua. Monterey: quatro
-      noites, café da manhã para quatro em 24–27/01. Compromissos de 23 e 24/01 informados sem
-      detalhes. Voo de retorno por Narita em 27/01 confirmado; transfer ainda não definido.'
+    notes: 'Estadias separadas em Tokyo: Ueno Woo Hotel de 18 a 19/01 e Hotel Monterey Hanzomon de
+      23 a 27/01/2027, dois quartos em cada hotel. Entre 19 e 23/01 a família estará em
+      Echigo-Yuzawa e Fujikawaguchiko; os limites da cidade não representam estadia contínua.
+      Monterey: quatro noites, café da manhã para quatro em 24–27/01. Compromissos de 23 e 24/01
+      informados sem detalhes. Voo de retorno por Narita em 27/01 confirmado; transfer ainda não
+      definido.'
     mapPosition:
       lat: 35.689444
       lon: 139.691667
@@ -254,9 +252,8 @@ cities:
     startDate: 2027-01-19
     endDate: 2027-01-21
     status: confirmed
-    notes:
-      Duas noites confirmadas no Purpose Resort Echigo-Yuzawa Kura, de 19 a 21/01/2027. Continuação
-      para Fujikawaguchiko em 21/01; transporte ainda não definido.
+    notes: Duas noites confirmadas no Purpose Resort Echigo-Yuzawa Kura, de 19 a 21/01/2027.
+      Continuação para Fujikawaguchiko em 21/01; transporte ainda não definido.
     mapPosition:
       lat: 36.934083
       lon: 138.817389
@@ -277,11 +274,98 @@ cities:
     startDate: 2027-01-21
     endDate: 2027-01-23
     status: confirmed
-    notes:
-      Duas noites confirmadas no Hotel Regina Kawaguchiko, de 21 a 23/01/2027, em quarto com vista
-      para o Monte Fuji. Passeios e transportes ainda não definidos. Retorno a Tokyo em 23/01 para
-      programação já informada; 23 e 24/01 não disponíveis para passeio ao Fuji.
-alternatives: []
+    notes: Duas noites confirmadas no Hotel Regina Kawaguchiko, de 21 a 23/01/2027, em quarto com
+      vista para o Monte Fuji. Passeios e transportes ainda não definidos. Retorno a Tokyo em
+      23/01 para programação já informada; 23 e 24/01 não disponíveis para passeio ao Fuji.
+alternatives:
+  - id: chengdu-jan06-afternoon
+    kind: alternative
+    status: undecided
+    label: 'Tarde de 06/01: centro ou Sanxingdui'
+    startDate: 2027-01-06
+    endDate: 2027-01-06
+    options:
+      - id: chengdu-urban-afternoon
+        label: Kuanzhai e Taikoo Li
+        status: optional
+        cityIds:
+          - chengdu
+        notes: Plano-base após pandas; não somar ao deslocamento para Guanghan.
+      - id: sanxingdui-afternoon
+        label: Sanxingdui Museum
+        status: optional
+        cityIds:
+          - chengdu
+        notes: Substitui toda a tarde urbana, sujeito a ingresso e última entrada.
+  - id: chengdu-jan07-day
+    kind: alternative
+    status: undecided
+    label: '07/01: Dujiangyan, Leshan ou centro'
+    startDate: 2027-01-07
+    endDate: 2027-01-07
+    options:
+      - id: dujiangyan-day
+        label: Dujiangyan
+        status: optional
+        cityIds:
+          - chengdu
+        notes: Plano principal, com trens e operação a confirmar.
+      - id: leshan-day
+        label: Leshan
+        status: optional
+        cityIds:
+          - chengdu
+        notes: Alternativa de dia inteiro, não combinar com Dujiangyan.
+      - id: chengdu-center-day
+        label: Centro de Chengdu
+        status: optional
+        cityIds:
+          - chengdu
+        notes: Alternativa leve se clima ou bilhetes impedirem bate-volta.
+  - id: zhangjiajie-jan13-day
+    kind: alternative
+    status: undecided
+    label: '13/01: Grand Canyon ou Furong'
+    startDate: 2027-01-13
+    endDate: 2027-01-13
+    options:
+      - id: grand-canyon-day
+        label: Grand Canyon / Glass Bridge
+        status: optional
+        cityIds:
+          - zhangjiajie
+        notes: Plano principal, linha B ou B1 conforme oferta/operação.
+      - id: furong-day
+        label: Furong Ancient Town
+        status: optional
+        cityIds:
+          - zhangjiajie
+        notes: Substitui o Grand Canyon; somar exige noite adicional e revisão das reservas.
+  - id: shanghai-jan17-day
+    kind: alternative
+    status: undecided
+    label: '17/01: Disney ou alternativa'
+    startDate: 2027-01-17
+    endDate: 2027-01-17
+    options:
+      - id: disney-day
+        label: Shanghai Disneyland
+        status: optional
+        cityIds:
+          - shanghai
+        notes: Opção principal condicionada ao calendário oficial e ingresso para quatro.
+      - id: zhujiajiao-day
+        label: Zhujiajiao
+        status: optional
+        cityIds:
+          - shanghai
+        notes: Alternativa de dia inteiro, sem Disney ou Museum East no mesmo dia.
+      - id: museum-east-pudong-day
+        label: Shanghai Museum East e Pudong/Lujiazui
+        status: optional
+        cityIds:
+          - shanghai
+        notes: Alternativa agrupada em Pudong, sujeita a reserva e abertura.
 usefulInfo:
   - title: Antes de sair do hotel
     body: Confira o próximo endereço local, a estação exata e a antecedência de saída. Guarde uma
@@ -293,7 +377,6 @@ usefulInfo:
     body: Peça ajuda à recepção do hotel, à equipe da estação ou às autoridades locais. Confirme
       contatos públicos oficiais antes da viagem e mantenha contatos privados no Apple Notes.
   - title: Documentos privados
-    body:
-      Passaportes, vouchers, ingressos, contatos pessoais e reservas ficam no Apple Notes ou iCloud
-      Drive, disponíveis offline. Nunca publique códigos de reserva no repositório.
+    body: Passaportes, vouchers, ingressos, contatos pessoais e reservas ficam no Apple Notes ou
+      iCloud Drive, disponíveis offline. Nunca publique códigos de reserva no repositório.
 itineraryCoverage: partial

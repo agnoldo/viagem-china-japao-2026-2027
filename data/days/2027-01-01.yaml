@@ -1,9 +1,31 @@
 date: 2027-01-01
 cityId: beijing
 regionId: china
-summary: Beijing · hospedagem confirmada, programação em aberto
+summary: 'Beijing: Cidade Proibida e Jingshan, sujeitos a reserva'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: Pernoite confirmado no Pan Pacific Beijing. Passeios, refeições e deslocamentos ainda não
-  definidos.
-activities: []
+notes: 'Quatro reservas nominais oficiais, com os passaportes usados na compra. Janela de
+  referência para 01/01: 25/12/2026 às 20:00 em Beijing (09:00 de Brasília); confirmar
+  calendário de Ano-Novo 2027 e disponibilidade para os quatro. Se não houver vagas, trocar com
+  Templo do Céu em 01/01 e tentar Cidade Proibida em 03/01.
+  https://ticket.dpm.org.cn/subject_booking/'
+activities:
+  - id: 2027-01-01-forbidden-city
+    title: Palace Museum / Cidade Proibida
+    type: attraction
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: forbidden-city
+    notes: 'Quatro reservas nominais oficiais, com os passaportes usados na compra. Janela de
+      referência para 01/01: 25/12/2026 às 20:00 em Beijing (09:00 de Brasília); confirmar
+      calendário de Ano-Novo 2027 e disponibilidade para os quatro. Se não houver vagas, trocar
+      com Templo do Céu em 01/01 e tentar Cidade Proibida em 03/01.
+      https://ticket.dpm.org.cn/subject_booking/'
+  - id: 2027-01-01-jingshan
+    title: Jingshan após a Cidade Proibida
+    type: walk
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: beijing-jingshan
+    notes: Somente após confirmar as quatro entradas e a operação; não acumular o roteiro trocado de
+      03/01.

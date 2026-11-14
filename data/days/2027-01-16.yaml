@@ -1,28 +1,47 @@
 date: 2027-01-16
 cityId: shanghai
 regionId: china
-summary: 'Shanghai: dia escolhido pela família'
+summary: 'Shanghai: Xintiandi e Huaihai Road; The Louis opcional'
 status: planned
-notes: Programação proposta; confirmar horários, reservas e operação antes da viagem.
+notes: Agrupar Xintiandi, pausa para refeição e HAUS NOWHERE/NUDAKE no bloco central/Huaihai
+  Road. The Louis em West Nanjing Road/Jing’an é o único bloco adicional selecionado, se houver
+  tempo. Não acumular 13 DE MARZO, 1000 Trees, North Bund e Flair.
 activities:
-  - id: 2027-01-16-shanghai-disney
-    title: Shanghai Disneyland
+  - id: 2027-01-15-shanghai-xintiandi
+    title: Xintiandi
+    type: walk
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: shanghai-xintiandi
+    notes: Caminhada flexível pelo bairro.
+  - id: shanghai-central-lunch
+    title: 'Pausa para almoço: Polux ou Fascino'
+    type: meal
+    status: optional
+    timezone: Asia/Shanghai
+    notes: Escolher apenas uma casa e confirmar unidade, operação e deslocamento no bloco central;
+      sem reserva registrada.
+  - id: 2027-01-16-haus
+    title: HAUS NOWHERE / NUDAKE
+    type: attraction
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: shanghai-haus-nowhere
+    notes: Seguir pelo bloco de Huaihai Road; confirmar operação e fila.
+  - id: 2027-01-16-the-louis
+    title: 'The Louis: único bloco adicional'
     type: attraction
     status: optional
-    time: 08:00
-    endTime: 21:00
     timezone: Asia/Shanghai
-    placeId: shanghai-disney
-    notes:
-      Opção especialmente adequada se os adolescentes quiserem um dia de parque; requer ingresso e
-      logística próprios.
-  - id: 2027-01-16-shanghai-pudong
-    title: Shanghai Tower e Pudong
-    type: attraction
+    placeId: shanghai-the-louis
+    notes: Deslocamento separado a West Nanjing Road/Jing’an. Interior e café dependem de reservas
+      próprias; passeio externo se viável.
+  - id: shanghai-di-shui-dong-dinner
+    title: 'Di Shui Dong: opção de jantar'
+    type: meal
     status: optional
-    time: 10:00
-    endTime: 16:00
     timezone: Asia/Shanghai
-    placeId: shanghai-pudong
-    notes: Alternativa ao dia de Disney.
+    placeId: shanghai-di-shui-dong
+    notes: Confirmar unidade e cardápio para a família; pode substituir refeição por outra próxima,
+      sem obrigatoriedade.
 hotelId: shanghai-hotel

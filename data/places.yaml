@@ -234,8 +234,8 @@
 - id: forbidden-city
   cityId: beijing
   name:
-    default: Forbidden City
-    local: 故宫
+    default: Palace Museum / Cidade Proibida
+    local: 故宫博物院
   category: attraction
   status: planned
   aliases: []
@@ -260,8 +260,12 @@
     baiduKeyword: 故宫
     baiduCity: 北京
   mapLinks: {}
-  officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  officialUrl: https://www.dpm.org.cn/
+  notes: 'Quatro reservas nominais oficiais, com os passaportes usados na compra.
+    Janela de referência para 01/01: 25/12/2026 às 20:00 em Beijing (09:00 de
+    Brasília); confirmar calendário de Ano-Novo 2027 e disponibilidade para os
+    quatro. Se não houver vagas, trocar com Templo do Céu em 01/01 e tentar
+    Cidade Proibida em 03/01. https://ticket.dpm.org.cn/subject_booking/'
 - id: great-wall-mutianyu
   cityId: beijing
   name:
@@ -291,8 +295,10 @@
     baiduKeyword: 慕田峪长城
     baiduCity: 北京
   mapLinks: {}
-  officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  officialUrl: https://www.mutianyugreatwall.com/cnInformation
+  notes: Principal em 02/01, alternativa meteorológica em 04/01. Transporte
+    privado para quatro ainda não contratado; confirmar ingresso, clima e
+    operação. Neve, gelo, vento ou baixa visibilidade podem impedir visita.
 - id: temple-of-heaven
   cityId: beijing
   name:
@@ -384,8 +390,11 @@
     baiduKeyword: 成都大熊猫繁育研究基地
     baiduCity: 成都
   mapLinks: {}
-  officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  officialUrl: https://www.panda.org.cn/en/service/ticket/
+  notes: Reserva nominal para dois adultos e dois adolescentes; levar passaportes.
+    Janela de referência para 06/01 por volta de 23/12/2026, sujeita à regra
+    vigente e disponibilidade. Confirmar horários de inverno.
+    https://www.panda.org.cn/en/service/ticket/
 - id: chengdu-peoples-park
   cityId: chengdu
   name:
@@ -485,7 +494,7 @@
     default: Leshan Giant Buddha
     local: 乐山大佛
   category: attraction
-  status: planned
+  status: optional
   aliases: []
   address:
     default: null
@@ -509,8 +518,8 @@
     baiduCity: 乐山
   mapLinks: {}
   officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem. Passeio a Leshan a partir da
-    base em Chengdu.
+  notes: Alternativa de dia inteiro em 07/01; substitui Dujiangyan, nunca
+    combinar. Confirmar ingresso, transporte e operação.
 - id: chongqing-hongyadong
   cityId: chongqing
   name:
@@ -703,7 +712,7 @@
     default: Tianmen Mountain
     local: 天门山
   category: attraction
-  status: planned
+  status: optional
   aliases: []
   address:
     default: null
@@ -727,7 +736,9 @@
     baiduCity: 张家界
   mapLinks: {}
   officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  notes: 11/01 condicionado à chegada real, bagagem, ingresso, clima e operação de
+    inverno. Confirmar rota e transportes disponíveis; retirar se não houver
+    margem.
 - id: shanghai-bund
   cityId: shanghai
   name:
@@ -762,8 +773,8 @@
 - id: shanghai-yu-garden
   cityId: shanghai
   name:
-    default: Yu Garden
-    local: 豫园
+    default: Yu Garden / Yuyuan Bazaar
+    local: 豫园 / 豫园商城
   category: attraction
   status: planned
   aliases: []
@@ -789,7 +800,8 @@
     baiduCity: 上海
   mapLinks: {}
   officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  notes: Jardim e bazar no mesmo bloco da cidade antiga; confirmar ingresso e
+    abertura do jardim, distintos do bazar.
 - id: shanghai-old-city
   cityId: shanghai
   name:
@@ -824,10 +836,10 @@
 - id: shanghai-museum
   cityId: shanghai
   name:
-    default: Shanghai Museum
-    local: 上海博物馆
+    default: Shanghai Museum — People’s Square
+    local: 上海博物馆 人民广场馆
   category: attraction
-  status: planned
+  status: optional
   aliases: []
   address:
     default: null
@@ -850,8 +862,9 @@
     baiduKeyword: 上海博物馆
     baiduCity: 上海
   mapLinks: {}
-  officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  officialUrl: https://www.shanghaimuseum.net/
+  notes: Alternativa ao bloco da cidade antiga de 15/01; confirmar reserva,
+    abertura e exposições na unidade People’s Square.
 - id: shanghai-xintiandi
   cityId: shanghai
   name:
@@ -889,7 +902,7 @@
     default: Shanghai Disneyland
     local: 上海迪士尼度假区
   category: attraction
-  status: planned
+  status: undecided
   aliases: []
   address:
     default: null
@@ -912,8 +925,10 @@
     baiduKeyword: 上海迪士尼度假区
     baiduCity: 上海
   mapLinks: {}
-  officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  officialUrl: https://www.shanghaidisneyresort.com/en/
+  notes: Opção principal para 17/01 somente após publicação e conferência do
+    calendário oficial, ingressos nominais e logística para os quatro; nenhum
+    horário de 2027 presumido.
 - id: shanghai-pudong
   cityId: shanghai
   name:
@@ -951,7 +966,7 @@
     default: Zhujiajiao Water Town
     local: 朱家角古镇
   category: attraction
-  status: planned
+  status: optional
   aliases: []
   address:
     default: null
@@ -975,7 +990,8 @@
     baiduCity: 上海
   mapLinks: {}
   officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  notes: Alternativa de dia inteiro em 17/01; substitui Disney ou Museum
+    East/Pudong. Confirmar operação, transporte e clima.
 - id: beijing-capital
   cityId: beijing
   name:
@@ -1045,10 +1061,10 @@
 - id: zhangjiajie-72-qilou
   cityId: zhangjiajie
   name:
-    default: 72 Qilou — 72 Wonders Tower
-    local: 七十二奇楼
+    default: 72 Wonder Towers / 72 Qilou
+    local: 张家界七十二奇楼
   category: attraction
-  status: planned
+  status: optional
   aliases: []
   address:
     default: null
@@ -1072,7 +1088,8 @@
     baiduCity: 张家界
   mapLinks: {}
   officialUrl: null
-  notes: Passeio planejado, sem ingresso reservado. Confirmar acesso, horários e operação de inverno.
+  notes: Noite de 11/01 somente com energia, operação, bagagem resolvida e
+    transfer final para Wulingyuan; retirar se houver atraso ou cansaço.
 - id: zhangjiajie-grand-canyon
   cityId: zhangjiajie
   name:
@@ -1103,14 +1120,16 @@
     baiduCity: 张家界
   mapLinks: {}
   officialUrl: null
-  notes: Passeio planejado, sem ingresso reservado. Confirmar acesso, horários e operação de inverno.
+  notes: Linha B ou B1 conforme oferta e condição do dia; confirmar o que cada
+    ingresso inclui, operação e última entrada. Não combinar com Golden Whip
+    Stream; Furong substitui o dia inteiro.
 - id: golden-whip-stream
   cityId: zhangjiajie
   name:
     default: Golden Whip Stream
     local: 金鞭溪
   category: attraction
-  status: planned
+  status: optional
   aliases: []
   address:
     default: null
@@ -1134,4 +1153,622 @@
     baiduCity: 张家界
   mapLinks: {}
   officialUrl: null
-  notes: Passeio planejado, sem ingresso reservado. Confirmar acesso, horários e operação de inverno.
+  notes: Trecho curto como alternativa de baixa altitude ao circuito
+    Yuanjiajie/Tianzi por mau tempo. Confirmar gelo e ônibus; não somar ao Grand
+    Canyon.
+- id: beijing-jingshan
+  cityId: beijing
+  name:
+    default: Jingshan Park
+    local: 景山公园
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 景山公园 北京
+    amapKeyword: 景山公园
+    amapCity: 北京
+    baiduKeyword: 景山公园
+    baiduCity: 北京
+  mapLinks: {}
+  officialUrl: null
+  notes: Após a Cidade Proibida, se houver margem; confirmar abertura e condições
+    de gelo/visibilidade.
+- id: beijing-qianmen-dashilar
+  cityId: beijing
+  name:
+    default: Qianmen e Dashilar
+    local: 前门大栅栏
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 前门大栅栏 北京
+    amapKeyword: 前门大栅栏
+    amapCity: 北京
+    baiduKeyword: 前门大栅栏
+    baiduCity: 北京
+  mapLinks: {}
+  officialUrl: null
+  notes: Único bairro histórico escolhido para 03/01; não somar Shichahai.
+    Caminhada conforme frio e disposição.
+- id: beijing-summer-palace
+  cityId: beijing
+  name:
+    default: Summer Palace / Palácio de Verão
+    local: 颐和园
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 颐和园 北京
+    amapKeyword: 颐和园
+    amapCity: 北京
+    baiduKeyword: 颐和园
+    baiduCity: 北京
+  mapLinks: {}
+  officialUrl: null
+  notes: Plano flexível de 04/01; cede o dia a Mutianyu se necessário. Confirmar
+    abertura, ingressos e gelo.
+- id: dujiangyan-irrigation
+  cityId: chengdu
+  name:
+    default: Dujiangyan Irrigation System
+    local: 都江堰
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 都江堰 都江堰
+    amapKeyword: 都江堰
+    amapCity: 都江堰
+    baiduKeyword: 都江堰
+    baiduCity: 都江堰
+  mapLinks: {}
+  officialUrl: null
+  notes: Bate-volta a partir de Chengdu, não combinar com Leshan. Fechamento às
+    18:00 informado como referência; confirmar horário de inverno, ingresso e
+    acesso antes da viagem.
+- id: dujiangyan-erwang-temple
+  cityId: chengdu
+  name:
+    default: Erwang Temple
+    local: 二王庙
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 二王庙 都江堰
+    amapKeyword: 二王庙
+    amapCity: 都江堰
+    baiduKeyword: 二王庙
+    baiduCity: 都江堰
+  mapLinks: {}
+  officialUrl: null
+  notes: Dentro do passeio de Dujiangyan, somente se houver margem; confirmar
+    acesso, escadas e operação em caso de gelo.
+- id: dujiangyan-zhongshuge
+  cityId: chengdu
+  name:
+    default: Dujiangyan Zhongshuge
+    local: 钟书阁都江堰
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 钟书阁都江堰 都江堰
+    amapKeyword: 钟书阁都江堰
+    amapCity: 都江堰
+    baiduKeyword: 钟书阁都江堰
+    baiduCity: 都江堰
+  mapLinks: {}
+  officialUrl: null
+  notes: Parada sugerida às 14:30. Funcionamento de referência 10:00–21:00, a
+    confirmar; conferir unidade e deslocamento desde a área histórica.
+- id: dujiangyan-nanqiao
+  cityId: chengdu
+  name:
+    default: Nanqiao / South Bridge
+    local: 南桥
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 南桥 都江堰
+    amapKeyword: 南桥
+    amapCity: 都江堰
+    baiduKeyword: 南桥
+    baiduCity: 都江堰
+  mapLinks: {}
+  officialUrl: null
+  notes: Luzes azuis Blue Tears ao anoitecer, referência até 22:00; confirmar
+    operação e retorno. Levar casaco, gorro e luvas; evitar noite com chuva
+    forte, que prejudica o reflexo.
+- id: sanxingdui-museum
+  cityId: chengdu
+  name:
+    default: Sanxingdui Museum
+    local: 三星堆博物馆
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 三星堆博物馆 广汉
+    amapKeyword: 三星堆博物馆
+    amapCity: 广汉
+    baiduKeyword: 三星堆博物馆
+    baiduCity: 广汉
+  mapLinks: {}
+  officialUrl: https://www.sxd.cn/en
+  notes: 'Opcional em Guanghan: substitui a tarde Kuanzhai/Taikoo Li, sem somar
+    todos os passeios. Trem Chengdu East → Guanghan North + táxi; cerca de 1h30
+    de deslocamento de referência por sentido, a conferir. Ingresso liberado 5
+    dias antes (referência para 06/01: 01/01); confirmar regra, horário de
+    inverno e última entrada antes de decidir. Passaporte exigido na entrada.
+    https://www.sxd.cn/en'
+- id: chongqing-jiefangbei
+  cityId: chongqing
+  name:
+    default: Jiefangbei
+    local: 解放碑
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 解放碑 重庆
+    amapKeyword: 解放碑
+    amapCity: 重庆
+    baiduKeyword: 解放碑
+    baiduCity: 重庆
+  mapLinks: {}
+  officialUrl: null
+  notes: Passeio flexível após chegada e check-in; ajustar ao trem real.
+- id: chongqing-three-gorges-museum
+  cityId: chongqing
+  name:
+    default: Three Gorges Museum
+    local: 重庆中国三峡博物馆
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 重庆中国三峡博物馆 重庆
+    amapKeyword: 重庆中国三峡博物馆
+    amapCity: 重庆
+    baiduKeyword: 重庆中国三峡博物馆
+    baiduCity: 重庆
+  mapLinks: {}
+  officialUrl: https://www.3gmuseum.cn/
+  notes: Confirmar reserva nominal para os quatro, horário de inverno e abertura
+    em 09/01.
+- id: chongqing-eling-park
+  cityId: chongqing
+  name:
+    default: Eling Park
+    local: 鹅岭公园
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 鹅岭公园 重庆
+    amapKeyword: 鹅岭公园
+    amapCity: 重庆
+    baiduKeyword: 鹅岭公园
+    baiduCity: 重庆
+  mapLinks: {}
+  officialUrl: null
+  notes: Mirantes sujeitos à neblina, chuva e segurança dos acessos; não garantir
+    visibilidade.
+- id: chongqing-dazu
+  cityId: chongqing
+  name:
+    default: Dazu Rock Carvings
+    local: 大足石刻
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 大足石刻 重庆
+    amapKeyword: 大足石刻
+    amapCity: 重庆
+    baiduKeyword: 大足石刻
+    baiduCity: 重庆
+  mapLinks: {}
+  officialUrl: null
+  notes: Alternativa de dia inteiro em 09/01; substitui museu/Liziba/Eling e exige
+    retorno com margem para jantar de aniversário. Confirmar ingresso e
+    transporte.
+- id: furong-ancient-town
+  cityId: zhangjiajie
+  name:
+    default: Furong Ancient Town
+    local: 芙蓉镇
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 芙蓉镇 永顺
+    amapKeyword: 芙蓉镇
+    amapCity: 永顺
+    baiduKeyword: 芙蓉镇
+    baiduCity: 永顺
+  mapLinks: {}
+  officialUrl: null
+  notes: 'Alternativa de dia inteiro: substitui Grand Canyon em 13/01 ou exige uma
+    noite adicional, com revisão de hotel e saída. Não é complemento de Tianmen
+    ou Wulingyuan. Confirmar transporte, ingresso e clima.'
+- id: shanghai-da-hu-chun
+  cityId: shanghai
+  name:
+    default: Da Hu Chun
+    local: 大壶春
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 大壶春 上海
+    amapKeyword: 大壶春
+    amapCity: 上海
+    baiduKeyword: 大壶春
+    baiduCity: 上海
+  mapLinks: {}
+  officialUrl: null
+  notes: 'Shengjianbao: escolher e conferir unidade no corredor cidade antiga/Bund
+    antes de sair; funcionamento e fila a confirmar, sem reserva.'
+- id: shanghai-east-nanjing-road
+  cityId: shanghai
+  name:
+    default: East Nanjing Road
+    local: 南京东路
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 南京东路 上海
+    amapKeyword: 南京东路
+    amapCity: 上海
+    baiduKeyword: 南京东路
+    baiduCity: 上海
+  mapLinks: {}
+  officialUrl: null
+  notes: Caminhada com Bund iluminado em 15/01, conforme clima, lotação e energia.
+- id: shanghai-haus-nowhere
+  cityId: shanghai
+  name:
+    default: HAUS NOWHERE / NUDAKE
+    local: HAUS NOWHERE 上海 / NUDAKE
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: HAUS NOWHERE 上海 / NUDAKE 上海
+    amapKeyword: HAUS NOWHERE 上海 / NUDAKE
+    amapCity: 上海
+    baiduKeyword: HAUS NOWHERE 上海 / NUDAKE
+    baiduCity: 上海
+  mapLinks: {}
+  officialUrl: https://www.gentlemonster.com/au/en/stores/detail/779149670609076624
+  notes: Bloco Huaihai Road com Xintiandi em 16/01. Confirmar acesso, operação e
+    oferta da NUDAKE; sem reserva.
+- id: shanghai-the-louis
+  cityId: shanghai
+  name:
+    default: The Louis
+    local: 路易号
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 路易号 上海
+    amapKeyword: 路易号
+    amapCity: 上海
+    baiduKeyword: 路易号
+    baiduCity: 上海
+  mapLinks: {}
+  officialUrl: null
+  notes: Único bloco adicional selecionado para 16/01, em West Nanjing
+    Road/Jing’an, após Huaihai Road. Entrada interna exige reserva; café tem
+    reserva própria. Não somar 1000 Trees, North Bund, Flair ou 13 DE MARZO.
+    https://english.shanghai.gov.cn/en-SpecialtyShoppingAreas/20260211/d78a464bfebd459ab73823d01662eb20.html
+- id: shanghai-di-shui-dong
+  cityId: shanghai
+  name:
+    default: Di Shui Dong
+    local: 滴水洞
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 滴水洞 上海
+    amapKeyword: 滴水洞
+    amapCity: 上海
+    baiduKeyword: 滴水洞
+    baiduCity: 上海
+  mapLinks: {}
+  officialUrl: null
+  notes: Opção de jantar no bloco central de 16/01, sem compromisso. Confirmar
+    unidade, funcionamento, deslocamento e tolerância à pimenta para os quatro.
+- id: shanghai-museum-east
+  cityId: shanghai
+  name:
+    default: Shanghai Museum East
+    local: 上海博物馆东馆
+  category: attraction
+  status: optional
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 上海博物馆东馆 上海
+    amapKeyword: 上海博物馆东馆
+    amapCity: 上海
+    baiduKeyword: 上海博物馆东馆
+    baiduCity: 上海
+  mapLinks: {}
+  officialUrl: https://www.shanghaimuseum.net/
+  notes: Alternativa de 17/01 com Pudong/Lujiazui; confirmar reservas, abertura e
+    deslocamento. Não somar Disneyland ou Zhujiajiao.

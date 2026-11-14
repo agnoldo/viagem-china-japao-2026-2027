@@ -1,42 +1,45 @@
 date: 2027-01-15
 cityId: shanghai
 regionId: china
-summary: 'Shanghai: cidade histórica'
+summary: 'Shanghai: Yu Garden, shengjianbao e Bund iluminado'
 status: planned
-notes: Programação proposta; confirmar horários, reservas e operação antes da viagem.
+notes: Agrupar cidade antiga/Yuyuan pela manhã e corredor Bund–East Nanjing Road ao anoitecer.
+  People’s Square Museum é alternativa, sem tornar todas as sugestões obrigatórias.
 activities:
   - id: 2027-01-15-shanghai-yu-garden
-    title: Yu Garden e bazar histórico
+    title: Yu Garden e Yuyuan Bazaar
     type: attraction
     status: planned
-    time: 09:00
-    endTime: 11:30
     timezone: Asia/Shanghai
     placeId: shanghai-yu-garden
-    notes: Atividade proposta; confirmar antes da viagem.
-  - id: 2027-01-15-shanghai-old-city
-    title: Shanghai Old City e almoço
+    notes: Confirmar abertura e ingresso do jardim; bazar no mesmo bloco.
+  - id: shanghai-shengjianbao
+    title: Shengjianbao no Da Hu Chun ou outra casa próxima
+    type: meal
+    status: optional
+    timezone: Asia/Shanghai
+    placeId: shanghai-da-hu-chun
+    notes: Escolher unidade no corredor cidade antiga/Bund e conferir funcionamento; refeição
+      flexível.
+  - id: 2027-01-15-bund
+    title: Bund iluminado
     type: walk
     status: planned
-    time: 12:00
     timezone: Asia/Shanghai
-    placeId: shanghai-old-city
-    notes: Atividade proposta; confirmar antes da viagem.
-  - id: 2027-01-15-shanghai-museum
-    title: Shanghai Museum ou museu equivalente
-    type: attraction
+    placeId: shanghai-bund
+    notes: Ao anoitecer, conforme clima e energia.
+  - id: 2027-01-15-nanjing
+    title: East Nanjing Road
+    type: walk
     status: planned
-    time: 15:00
-    endTime: 17:30
+    timezone: Asia/Shanghai
+    placeId: shanghai-east-nanjing-road
+    notes: Mesmo bloco do Bund, sem horário rígido.
+  - id: 2027-01-15-shanghai-museum
+    title: 'Shanghai Museum — People’s Square: alternativa'
+    type: attraction
+    status: optional
     timezone: Asia/Shanghai
     placeId: shanghai-museum
-    notes: Atividade proposta; confirmar antes da viagem.
-  - id: 2027-01-15-shanghai-xintiandi
-    title: Xintiandi
-    type: walk
-    status: planned
-    time: 19:00
-    timezone: Asia/Shanghai
-    placeId: shanghai-xintiandi
-    notes: Atividade proposta; confirmar antes da viagem.
+    notes: Substituir o bloco da cidade antiga se desejado; confirmar abertura e reserva.
 hotelId: shanghai-hotel

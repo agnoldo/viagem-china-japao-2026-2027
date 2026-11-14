@@ -197,7 +197,7 @@ describe('plano atual com dados incompletos', () => {
     expect(hotel.checkIn).toBeNull();
     expect(buildMapLinks(hotel, 'apple').url).toBeNull();
   });
-  it('não publica demos antigas, alternativas ou conexões não informadas', () => {
+  it('não publica demos antigas e mantém decisões informadas sem confirmação', () => {
     expect(content.trip.cities.map((c) => c.id)).toEqual([
       'belo-horizonte',
       'sao-paulo',
@@ -211,7 +211,11 @@ describe('plano atual com dados incompletos', () => {
       'echigo-yuzawa',
       'fujikawaguchiko',
     ]);
-    expect(content.trip.alternatives).toEqual([]);
+    for (const alternative of content.trip.alternatives) {
+      expect(alternative.status).toBe('undecided');
+      expect(alternative.options.every((option) => option.status === 'optional')).toBe(true);
+      expect(content.days.some((day) => day.alternativeId === alternative.id)).toBe(true);
+    }
     expect(content.transfers).toEqual([]);
     expect(
       [...content.flights, ...content.trains, ...content.hotels].some(
@@ -322,13 +326,20 @@ describe('plano atual com dados incompletos', () => {
     for (const id of [
       'leshan-option',
       'chongqing-elsewhere',
-      '2027-01-16-shanghai-disney',
-      '2027-01-16-shanghai-pudong',
+      '2027-01-06-sanxingdui',
+      'shanghai-east-museum-option',
+      '2027-01-11-tianmen',
+      '2027-01-11-72-qilou',
+      '2027-01-13-furong',
       'shanghai-water-town',
     ])
       expect(content.days.flatMap((d) => d.activities).find((a) => a.id === id)!.status).toBe(
         'optional',
       );
+    const disneyDay = content.days.find((day) => day.date === '2027-01-17')!;
+    expect(disneyDay.activities.find((a) => a.placeId === 'shanghai-disney')!.status).toBe(
+      'undecided',
+    );
     const panda = content.places.find((p) => p.id === 'chengdu-panda-base')!;
     expect(panda.address.local).toBeNull();
     expect(

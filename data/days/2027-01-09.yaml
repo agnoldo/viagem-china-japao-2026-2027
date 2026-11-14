@@ -1,33 +1,45 @@
 date: 2027-01-09
 cityId: chongqing
 regionId: china
-summary: 'Chongqing: cidade em encostas e opção de excursão'
+summary: 'Chongqing: museu, Liziba e aniversário do Henrique'
 status: planned
-notes: Programação proposta; confirmar horários, reservas e operação antes da viagem.
+notes: Henrique completa 15 anos. Reservar a noite para jantar de comemoração, sem atividade
+  rígida após 19:00. Mirantes dependem da neblina. Dazu é alternativa de dia inteiro, com
+  retorno compatível com o jantar; Wulong não integra o plano padrão.
 activities:
-  - id: 2027-01-09-chongqing-liziba
-    title: Estação Liziba e metrô atravessando o prédio
+  - id: 2027-01-09-three-gorges
+    title: Three Gorges Museum
     type: attraction
     status: planned
-    time: 09:00
+    timezone: Asia/Shanghai
+    placeId: chongqing-three-gorges-museum
+    notes: Confirmar abertura e reserva para os quatro.
+  - id: 2027-01-09-chongqing-liziba
+    title: 'Liziba: metrô atravessando o prédio'
+    type: attraction
+    status: planned
     timezone: Asia/Shanghai
     placeId: chongqing-liziba
-    notes: Atividade proposta; confirmar antes da viagem.
-  - id: 2027-01-09-chongqing-ciqikou
-    title: Ciqikou Ancient Town
-    type: attraction
+    notes: Ajustar percurso e permanência ao clima e lotação.
+  - id: 2027-01-09-eling
+    title: Eling Park e mirantes
+    type: walk
     status: planned
-    time: 11:00
-    endTime: 14:00
     timezone: Asia/Shanghai
-    placeId: chongqing-ciqikou
-    notes: Atividade proposta; confirmar antes da viagem.
-  - id: 2027-01-09-chongqing-night-view
-    title: Mirante noturno do Yangtze
+    placeId: chongqing-eling-park
+    notes: Somente com segurança e visibilidade; reduzir se houver neblina.
+  - id: chongqing-elsewhere
+    title: 'Dazu: alternativa de dia inteiro'
     type: attraction
-    status: planned
-    time: 19:00
+    status: optional
     timezone: Asia/Shanghai
-    placeId: chongqing-night-view
-    notes: Atividade proposta; confirmar antes da viagem.
+    placeId: chongqing-dazu
+    notes: Substitui todo o roteiro urbano; organizar retorno com folga para o aniversário.
+  - id: henrique-birthday-dinner
+    title: Jantar de aniversário do Henrique — 15 anos
+    type: meal
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Restaurante e reserva a definir para quatro. Noite dedicada à comemoração; sem atividade
+      rígida depois das 19:00.
 hotelId: chongqing-hotel

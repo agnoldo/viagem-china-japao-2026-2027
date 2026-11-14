@@ -3,8 +3,8 @@ cityId: chengdu
 regionId: china
 summary: 'Beijing → Chengdu: voo confirmado 3U8894'
 status: planned
-notes: Três noites confirmadas no Kaiman. Voo PEK T2 11:40 → CTU T1 14:40; planejar saída antecipada
-  do Pan Pacific, com chegada recomendada ao aeroporto às 08:40.
+notes: Três noites confirmadas no Kaiman. Voo PEK T2 11:40 → CTU T1 14:40; planejar saída
+  antecipada do Pan Pacific, com chegada recomendada ao aeroporto às 08:40.
 activities:
   - id: beijing-hotel-checkout
     title: Checkout do Pan Pacific Beijing até as 12:00
@@ -14,6 +14,13 @@ activities:
     hotelId: pan-pacific-beijing
     notes: Checkout até 12:00, mas a saída deve ocorrer antes do voo das 11:40. Horário de saída do
       hotel e transfer ainda não definidos.
+  - id: beijing-pek-transfer
+    title: Transfer antecipado Pan Pacific → PEK T2
+    type: transfer
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Planejar checkout e percurso com margem para chegar às 08:40; trajeto e horário de saída
+      ainda não definidos.
   - id: beijing-chengdu-flight
     title: Sichuan Airlines 3U8894 · Beijing Capital → Chengdu Shuangliu
     type: flight
@@ -24,6 +31,12 @@ activities:
     time: 11:40
     endTime: 14:40
     timezone: Asia/Shanghai
+  - id: chengdu-arrival-transfer
+    title: Bagagens e transfer CTU → Kaiman
+    type: transfer
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Após pouso às 14:40; transporte para quatro a definir.
   - id: chengdu-hotel-checkin
     title: Check-in no Kaiman Top Floor High Altitude Hotel
     type: hotel
@@ -32,11 +45,12 @@ activities:
     notes: Check-in disponível a partir das 14:00. Voo chega às 14:40; entrada no hotel após
       desembarque, bagagens e transfer, sem horário agendado.
   - id: chengdu-evening-people-park
-    title: People's Park e Kuixinglou à noite
+    title: Taikoo Li, IFS e Chunxi Road sem pressa
     type: walk
     status: planned
-    placeId: chengdu-peoples-park
-    notes: Proposta flexível após chegada às 14:40, desembarque, bagagens e transfer.
+    placeId: chengdu-taikoo-li
+    notes: Passeio flexível após chegada, bagagens, transfer e check-in; sem atração cronometrada.
+    timezone: Asia/Shanghai
   - id: chengdu-hotpot
     title: Hot pot de Sichuan
     type: meal

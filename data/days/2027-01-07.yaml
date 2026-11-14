@@ -1,32 +1,82 @@
 date: 2027-01-07
 cityId: chengdu
 regionId: china
-summary: 'Chengdu: Leshan ou dia flexível'
+summary: 'Chengdu: Dujiangyan; Leshan como alternativa'
 status: planned
-notes: Programação proposta; confirmar horários, reservas e operação antes da viagem.
+notes: Plano principal Dujiangyan. Horários de visita abaixo são referências flexíveis, não
+  reservas; reconfirmar funcionamento e trens de ida/volta. Leshan substitui o dia inteiro;
+  centro de Chengdu é alternativa leve. Levar casaco quente, gorro e luvas. Não incluir Jinsha.
 activities:
+  - id: dujiangyan-outbound
+    title: Trem de Xipu para Dujiangyan
+    type: train
+    status: planned
+    timezone: Asia/Shanghai
+    notes: 'Proposta: partir da estação Xipu, cerca de 25 min de trem conforme serviço; conferir
+      estação de chegada, número, horário e compra no 12306/Trip.com. Reservar trajeto
+      hotel–Xipu, antecedência e transfer local. https://www.12306.cn/'
+  - id: 2027-01-07-dujiangyan
+    title: Sistema de irrigação de Dujiangyan
+    type: attraction
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: dujiangyan-irrigation
+    notes: Visita pela manhã; fechamento de referência às 18:00, a confirmar para janeiro.
+  - id: 2027-01-07-erwang
+    title: Erwang Temple, se houver margem
+    type: attraction
+    status: optional
+    timezone: Asia/Shanghai
+    placeId: dujiangyan-erwang-temple
+    notes: Dentro do circuito de irrigação, conforme acesso e condições de inverno.
+  - id: dujiangyan-lunch
+    title: Almoço na área histórica
+    type: meal
+    status: planned
+    timezone: Asia/Shanghai
+    notes: ''
+  - id: 2027-01-07-zhongshuge
+    title: Dujiangyan Zhongshuge
+    type: attraction
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: dujiangyan-zhongshuge
+    notes: Parada por volta de 14:30; abertura de referência 10:00–21:00, confirmar.
+  - id: dujiangyan-old-town
+    title: Passeio no centro antigo de Dujiangyan
+    type: walk
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: dujiangyan-irrigation
+    notes: Ajustar ao frio e ao deslocamento para Nanqiao.
+  - id: 2027-01-07-nanqiao
+    title: 'Nanqiao: luzes azuis ao anoitecer'
+    type: walk
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: dujiangyan-nanqiao
+    notes: Referência por volta de 17:30, acendimento ao anoitecer até 22:00 a confirmar. Evitar
+      noite com chuva forte; preservar trem de retorno.
+  - id: dujiangyan-return
+    title: Retorno a Chengdu com margem para o último trem
+    type: train
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Buscar retorno até cerca de 20:30; últimos trens por volta de 21:00 são apenas referência
+      informada. Estações, número, horários e bilhetes de ida/volta a confirmar no
+      12306/Trip.com; não contar com último serviço sem emissão.
   - id: leshan-option
     title: Buda Gigante de Leshan
     type: attraction
     status: optional
-    time: 08:00
-    endTime: 16:00
     timezone: Asia/Shanghai
     placeId: leshan-buddha
-    travelBufferMinutes: 90
-    notes: Passeio opcional de dia inteiro; manter como alternativa se o grupo preferir um dia mais leve.
+    notes: Alternativa de dia inteiro, substitui Dujiangyan e Nanqiao; nunca combinar.
   - id: chengdu-flexible-afternoon
-    title: Tarde flexível em Chengdu
+    title: 'Centro de Chengdu: alternativa leve para o dia'
     type: free-time
-    status: planned
-    time: 16:30
+    status: optional
     timezone: Asia/Shanghai
-    notes: Usar como plano principal se Leshan não for escolhido.
-  - id: chengdu-dinner
-    title: Jantar de despedida em Chengdu
-    type: meal
-    status: planned
-    time: 19:30
-    timezone: Asia/Shanghai
-    notes: Atividade proposta; confirmar antes da viagem.
+    notes: Substitui o bate-volta caso clima, bilhetes ou disposição não permitam.
 hotelId: chengdu-hotel
+alternativeId: chengdu-jan07-day

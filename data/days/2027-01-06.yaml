@@ -3,7 +3,9 @@ cityId: chengdu
 regionId: china
 summary: 'Chengdu: pandas e centro da cidade'
 status: planned
-notes: Programação proposta; confirmar horários, reservas e operação antes da viagem.
+notes: 'Pandas pela manhã; Kuanzhai/Taikoo Li à tarde como base. Sanxingdui é alternativa
+  opcional que substitui a tarde inteira. Jinsha excluído: fechado até 30/04/2027 conforme
+  https://www.jinshasitemuseum.com/site-75/info/4720'
 activities:
   - id: 2027-01-06-chengdu-panda-base
     title: Base de pesquisa e reprodução de pandas
@@ -14,7 +16,9 @@ activities:
     timezone: Asia/Shanghai
     placeId: chengdu-panda-base
     travelBufferMinutes: 60
-    notes: Atividade proposta; confirmar antes da viagem.
+    notes: Reserva nominal para dois adultos e dois adolescentes; levar passaportes. Janela de
+      referência para 06/01 por volta de 23/12/2026, sujeita à regra vigente e disponibilidade.
+      Confirmar horários de inverno. https://www.panda.org.cn/en/service/ticket/
   - id: chengdu-lunch
     title: Almoço em Chengdu
     type: meal
@@ -39,4 +43,16 @@ activities:
     timezone: Asia/Shanghai
     placeId: chengdu-taikoo-li
     notes: Atividade proposta; confirmar antes da viagem.
+  - id: 2027-01-06-sanxingdui
+    title: 'Sanxingdui Museum: alternativa à tarde urbana'
+    type: attraction
+    status: optional
+    timezone: Asia/Shanghai
+    placeId: sanxingdui-museum
+    notes: 'Opcional em Guanghan: substitui a tarde Kuanzhai/Taikoo Li, sem somar todos os passeios.
+      Trem Chengdu East → Guanghan North + táxi; cerca de 1h30 de deslocamento de referência por
+      sentido, a conferir. Ingresso liberado 5 dias antes (referência para 06/01: 01/01);
+      confirmar regra, horário de inverno e última entrada antes de decidir. Passaporte exigido
+      na entrada. https://www.sxd.cn/en'
 hotelId: chengdu-hotel
+alternativeId: chengdu-jan06-afternoon

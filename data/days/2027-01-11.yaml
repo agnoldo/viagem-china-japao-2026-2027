@@ -1,84 +1,68 @@
 date: 2027-01-11
 cityId: zhangjiajie
 regionId: china
-summary: Chongqing → Tianmen Mountain → 72 Qilou → Wulingyuan
+summary: 'Chongqing → Zhangjiajie: chegada com buffer; Tianmen condicional'
 status: planned
-notes: Dia longo, com saída cedo do Ji junto à estação e chegada noturna ao Wyndham confirmado.
-  Horários são estimativas, não reservas. Confirmar trem com chegada antes das 10h, ingresso de
-  Tianmen, guarda-volumes e motorista. Em caso de atraso, mau tempo ou cansaço, reduzir ou retirar
-  72 Qilou.
+notes: Trem cedo somente se emitido no 12306; estações, número e horários não definidos.
+  Chongqing East → Zhangjiajie West é sugestão, sem garantia de ligação direta. Preservar malas,
+  transfers e check-in no Wyndham Wulingyuan. Tianmen e 72 Qilou não são compromissos
+  confirmados.
 activities:
   - id: ji-early-checkout
-    title: Checkout antecipado do Ji e caminhada até Chongqing East
+    title: Checkout antecipado do Ji e acesso à estação do bilhete
     type: hotel
     status: planned
-    time: 06:00
     timezone: Asia/Shanghai
     hotelId: chongqing-ji-east
-    notes:
-      Horário estimado para trem por volta de 07h–07h15, ainda não reservado. Confirmar horário do
-      bilhete e entrada correta; buscar chegada cerca de 60 min antes. Imagem indica 310 m/5 min ao
-      acesso ferroviário; reservar 10–15 min com malas e orientação. Café não incluído e servido a
-      partir de 07h; providenciar alimentação antes.
+    notes: Definir saída apenas após emissão no 12306. Se o embarque for em Chongqing East, conferir
+      acesso e caminhada com malas; prever trajeto e antecedência na estação. Café não incluído;
+      providenciar alimentação.
   - id: chongqing-zhangjiajie-train
     title: Trem cedo Chongqing → Zhangjiajie
     type: train
     status: planned
     timezone: Asia/Shanghai
     notes:
-      Buscar saída por volta de 07h–07h15 de Chongqing East e chegada até 10h em Zhangjiajie West.
-      Grade de janeiro, estações, número e horários a confirmar; não é bilhete emitido.
+      Buscar trem cedo apenas após confirmar operação e emitir no 12306. Chongqing East (重庆东站)
+      → Zhangjiajie West (张家界西站) é preferência a verificar; não há horário ou ligação direta
+      confirmados.
     transportId: chongqing-zhangjiajie-2027-01-11
   - id: zhangjiajie-luggage
     title: Transfer, guarda de bagagem e acesso a Tianmen
     type: transfer
     status: planned
-    time: 10:00
-    endTime: 11:30
     timezone: Asia/Shanghai
-    notes:
-      Combinar recepção na estação e depósito no acesso usado para Tianmen. Não contar com locker
-      sem confirmar capacidade, funcionamento e retirada. Evitar voltar à estação apenas para
-      recuperar malas.
+    notes: Após chegada real, combinar recepção, depósito e retirada das malas; capacidade e
+      funcionamento do guarda-volumes não confirmados. Se não houver margem para Tianmen, seguir
+      para Wulingyuan.
   - id: 2027-01-11-tianmen
     title: Tianmen Mountain
     type: attraction
-    status: planned
-    time: 11:30
-    endTime: 17:00
+    status: optional
     timezone: Asia/Shanghai
-    notes: Janela estimada. Confirmar operação de inverno e faixa de entrada com margem após o trem.
-      Aviso consultado informa teleférico longo suspenso e rota C pelo portão da montanha,
-      teleférico expresso e escadas rolantes; shuttle urbano a reconfirmar para janeiro.
+    notes: Somente se chegada real, bagagem, ingresso nominal, clima e operação permitirem.
+      Confirmar rota de inverno e margem antes de reservar; cancelar passeio se houver atraso.
     placeId: tianmen-mountain
   - id: zhangjiajie-luggage-pickup
-    title: Retirada de bagagem e transfer ao 72 Qilou
+    title: Retirada de bagagem e organização do transfer final
     type: transfer
     status: planned
-    time: 17:00
-    endTime: 19:00
     timezone: Asia/Shanghai
-    notes:
-      Motorista a combinar antecipadamente; recuperar malas, prever jantar e confirmar guarda da
-      bagagem no veículo durante a visita. Veículo para quatro pessoas, malas de bordo e mochilas.
+    notes: Recuperar malas e prever alimentação. Motorista para quatro e bagagens ainda não
+      contratado; 72 Qilou só se couber antes de seguir ao hotel.
   - id: 2027-01-11-72-qilou
     title: '72 Qilou: iluminação, apresentações e jantar'
     type: attraction
-    status: planned
-    time: 19:00
-    endTime: 20:30
+    status: optional
     timezone: Asia/Shanghai
-    notes:
-      Programação noturna de janeiro ainda não confirmada. Reservar 1h30–2h conforme disposição;
-      jantar pode ocorrer antes ou durante a visita. Primeira atividade a reduzir se houver atraso.
+    notes: Condicionado a energia, operação noturna, guarda das malas e deslocamento final para
+      Wulingyuan. Não fixar horário; retirar em caso de atraso ou cansaço.
     placeId: zhangjiajie-72-qilou
   - id: zhangjiajie-arrival
     title: Transfer e check-in no Wyndham Wulingyuan
     type: hotel
     status: planned
-    time: 21:30
     timezone: Asia/Shanghai
-    notes:
-      Chegada estimada entre 21h15 e 22h. Combinar transfer final e avisar o hotel sobre chegada
-      noturna; recepção tardia ainda a confirmar. Hospedagem reservada, motorista não contratado.
+    notes: Chegada sem horário fixo; combinar transfer e avisar hotel se for tardia. Reserva
+      confirmada; motorista e recepção tardia a conferir.
 hotelId: zhangjiajie-hotel

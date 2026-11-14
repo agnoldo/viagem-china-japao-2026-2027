@@ -29,9 +29,8 @@
   bookingReferenceHint: null
   notes: Deslocamento previsto de Tokyo para Echigo-Yuzawa pelo Joetsu Shinkansen. Estação de
     embarque, horários, número e situação da reserva ainda não definidos.
-  offlineInstructions:
-    'Confirmar a estação de embarque em Tokyo, o horário e a reserva antes de sair.
-    Destino previsto: 越後湯沢駅. Transporte da estação até o resort ainda não registrado.'
+  offlineInstructions: 'Confirmar a estação de embarque em Tokyo, o horário e a reserva antes de
+    sair. Destino previsto: 越後湯沢駅. Transporte da estação até o resort ainda não registrado.'
 - id: chengdu-chongqing-2027-01-08
   kind: train
   status: planned
@@ -52,10 +51,14 @@
     terminal: null
     station: null
   bookingReferenceHint: null
-  notes: Deslocamento proposto entre Chengdu e Chongqing; estação e horário ainda não definidos.
-  offlineInstructions:
-    Trecho proposto Chengdu → Chongqing. Confirme as estações de partida e chegada,
-    horário, número do trem e reserva antes de sair.
+  notes: 'Preferência não confirmada: Chengdu East (成都东) por volta de 10:30 → Chongqing North
+    (重庆北), mais próxima do SEYA Jiefangbei. Estações, número e horários a definir no
+    12306/Trip.com; bilhete não emitido. Venda estimada por volta de 25/12/2026, sujeita à regra
+    e horário de liberação da estação. https://www.12306.cn/'
+  offlineInstructions: Consultar e emitir no 12306; Trip.com pode intermediar, mas pedido
+    antecipado não é bilhete. Confirmar estações, número e horários; Chengdu
+    East/10:30/Chongqing North são preferências. Planejar checkout antecipado, transfer e
+    antecedência na estação. Guardar bilhete privado offline.
   trainNumber: null
   class: null
   recommendedArrivalMinutes: null
@@ -83,13 +86,14 @@
     terminal: null
     station: null
   bookingReferenceHint: null
-  notes: Buscar trem cedo Chongqing East → Zhangjiajie West em 11/01, com chegada antes das 10h para
-    Tianmen no mesmo dia. Estações propostas, operação, horários e número de janeiro a confirmar;
-    sem reserva.
-  offlineInstructions:
-    Confirmar bilhete, estações Chongqing East (重庆东站) e Zhangjiajie West (张家界西站),
-    horários e antecedência antes de sair. Combinar transfer da chegada, guarda de bagagem e
-    ingresso de Tianmen com margem. Não usar horário de referência como bilhete confirmado.
+  notes:
+    'Trem cedo como planejamento, somente viajar após emissão no 12306. Chongqing East (重庆东站)
+    → Zhangjiajie West (张家界西站) é sugestão: ligação direta, estações, número e horários a
+    confirmar, sem bilhete. Tianmen depende da chegada real. https://www.12306.cn/'
+  offlineInstructions: Emitir no 12306 e confirmar estações, número, horários e antecedência; não
+    tratar Chongqing East → Zhangjiajie West como ligação garantida. Combinar acesso desde o Ji,
+    transfer de chegada, bagagem e hotel. Só reservar Tianmen com margem real; guardar bilhete
+    privado offline.
   trainNumber: null
   class: null
   recommendedArrivalMinutes: null

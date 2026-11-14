@@ -3,9 +3,10 @@ cityId: zhangjiajie
 regionId: china
 summary: 'National Forest Park: Yuanjiajie e Tianzi Mountain'
 status: planned
-notes: Dia inteiro de mirantes no alto, cerca de 7–8 horas. Reservar o dia de melhor visibilidade
-  para este circuito; pode trocar com 13/01 conforme clima e disponibilidade dos ingressos.
-  Confirmar horários de inverno e últimos transportes internos.
+notes: Dia inteiro de mirantes no alto, cerca de 7–8 horas. Reservar o dia de melhor
+  visibilidade para este circuito; pode trocar com 13/01 conforme clima e disponibilidade dos
+  ingressos. Confirmar horários de inverno e últimos transportes internos. Golden Whip Stream
+  curto substitui o circuito de altitude em caso de mau tempo; não é complemento obrigatório.
 activities:
   - id: 2027-01-12-wulingyuan-yuanjiajie
     title: Entrada leste, Bailong e Yuanjiajie
@@ -14,10 +15,9 @@ activities:
     time: 08:00
     endTime: 12:00
     timezone: Asia/Shanghai
-    notes:
-      Horários sugeridos, ajustar ao início da operação. Wyndham → entrada leste Wujiayu → ônibus
-      interno → elevador Bailong → mirantes de Yuanjiajie, incluindo First Bridge Under Heaven.
-      Ingressos e elevador não reservados.
+    notes: Horários sugeridos, ajustar ao início da operação. Wyndham → entrada leste Wujiayu →
+      ônibus interno → elevador Bailong → mirantes de Yuanjiajie, incluindo First Bridge Under
+      Heaven. Ingressos e elevador não reservados.
     placeId: wulingyuan-yuanjiajie
   - id: 2027-01-12-lunch
     title: Almoço e ônibus internos até Tianzi Mountain
@@ -34,9 +34,16 @@ activities:
     time: 13:30
     endTime: 16:30
     timezone: Asia/Shanghai
-    notes:
-      Mirantes da região de He Long Park → teleférico Tianzi para descer → ônibus interno → entrada
-      leste. Sem acrescentar Yangjiajie. Confirmar inclusão e operação do teleférico, com margem
-      para último ônibus.
+    notes: Mirantes da região de He Long Park → teleférico Tianzi para descer → ônibus interno →
+      entrada leste. Sem acrescentar Yangjiajie. Confirmar inclusão e operação do teleférico,
+      com margem para último ônibus.
     placeId: wulingyuan-tianzi
+  - id: 2027-01-13-golden-whip
+    title: 'Golden Whip Stream: alternativa de baixa altitude'
+    type: attraction
+    status: optional
+    timezone: Asia/Shanghai
+    placeId: golden-whip-stream
+    notes: Substitui Yuanjiajie/Tianzi se o clima não permitir altitude; trecho curto, conforme gelo
+      e últimos ônibus. Não combinar com Grand Canyon.
 hotelId: zhangjiajie-hotel

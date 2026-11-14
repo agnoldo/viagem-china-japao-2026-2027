@@ -3,9 +3,10 @@ cityId: beijing
 regionId: china
 summary: 'Doha → Beijing Daxing: chegada à China'
 status: confirmed
-notes: Chegada a Daxing às 14:45. Hospedagem confirmada no Pan Pacific Beijing. Check-in disponível
-  a partir das 15:00, sem horário de chegada ao hotel definido. Transfer aeroporto–hotel ainda não
-  registrado.
+notes: Chegada a Daxing às 14:45. Hospedagem confirmada no Pan Pacific Beijing. Check-in
+  disponível a partir das 15:00, sem horário de chegada ao hotel definido. Transfer
+  aeroporto–hotel ainda não registrado. Reservar margem para imigração, bagagens e transfer; sem
+  passeio cronometrado.
 activities:
   - id: depart-qr892
     type: flight
@@ -22,16 +23,27 @@ activities:
     status: confirmed
     time: 14:45
     timezone: Asia/Shanghai
-    notes:
-      Chegada à China pelo Aeroporto de Beijing Daxing (PKX). Seguir para o Pan Pacific Beijing;
-      transporte até o hotel ainda não definido.
+    notes: Chegada à China pelo Aeroporto de Beijing Daxing (PKX). Seguir para o Pan Pacific
+      Beijing; transporte até o hotel ainda não definido.
+  - id: beijing-arrival-transfer
+    title: Imigração, bagagens e transfer ao Pan Pacific
+    type: transfer
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Transporte para quatro com malas a definir; não fixar chegada ao hotel a partir do pouso
+      das 14:45.
   - id: beijing-hotel-checkin
     type: hotel
     title: Check-in no Pan Pacific Beijing
     hotelId: pan-pacific-beijing
     status: confirmed
     timezone: Asia/Shanghai
-    notes:
-      Disponível a partir das 15:00. Chegada ao hotel após desembarque e deslocamento de Daxing;
-      horário de chegada e transfer não definidos.
+    notes: Disponível a partir das 15:00. Chegada ao hotel após desembarque e deslocamento de
+      Daxing; horário de chegada e transfer não definidos.
+  - id: beijing-light-evening
+    title: Noite leve e descanso
+    type: free-time
+    status: planned
+    timezone: Asia/Shanghai
+    notes: Refeição perto do hotel conforme disposição; sem ingresso ou horário rígido.
 hotelId: pan-pacific-beijing

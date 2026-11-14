@@ -1,9 +1,24 @@
 date: 2027-01-03
 cityId: beijing
 regionId: china
-summary: Beijing · hospedagem confirmada, programação em aberto
+summary: 'Beijing: Templo do Céu e Qianmen/Dashilar'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: Pernoite confirmado no Pan Pacific Beijing. Passeios, refeições e deslocamentos ainda não
-  definidos.
-activities: []
+notes: Somente um bairro histórico. Se Cidade Proibida não tiver quatro vagas em 01/01, visitar
+  Templo do Céu naquele dia e tentar o Palace Museum em 03/01, com nova reserva nominal oficial;
+  não acumular os dois roteiros.
+activities:
+  - id: 2027-01-03-temple-of-heaven
+    title: Temple of Heaven
+    type: attraction
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: temple-of-heaven
+    notes: Confirmar ingresso, abertura e condições de inverno; trocar com 01/01 se necessário.
+  - id: 2027-01-03-qianmen
+    title: Qianmen e Dashilar
+    type: walk
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: beijing-qianmen-dashilar
+    notes: Único bairro histórico do dia, conforme tempo e disposição; sem acrescentar Shichahai.
