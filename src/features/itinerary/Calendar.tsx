@@ -19,6 +19,7 @@ import {
 } from '../../lib/calendar';
 import { formatDate } from '../../lib/time';
 import { entityName } from '../../lib/labels';
+import { Alternatives } from './Alternatives';
 
 const weekdays = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
 
@@ -58,9 +59,67 @@ export function Calendar() {
   };
   return (
     <section className="trip-calendar" aria-label="Calendário da viagem">
-      <p className="calendar-help">
-        Selecione um dia para consultar o resumo e abrir a programação.
-      </p>
+      <section
+        ref={detail}
+        id="calendar-day-summary"
+        className="calendar-detail"
+        aria-label="Resumo do dia selecionado"
+        aria-live="polite"
+      >
+        <h3>
+          {formatDate(selected, { weekday: 'long', day: 'numeric', month: 'long' })}
+          {city && ` · ${city.name.default}`}
+        </h3>
+        {day ? (
+          <>
+            <p>{day.summary}</p>
+            {!day.activities.length && (
+              <p className="muted">Passeios e horários ainda não definidos.</p>
+            )}
+            {routesOn(selected).map((route) => (
+              <Link className="calendar-route" key={route.id} to={`/trecho/${route.id}`}>
+                {route.kind === 'flight' ? (
+                  <Plane size={18} aria-hidden="true" />
+                ) : (
+                  <TrainFront size={18} aria-hidden="true" />
+                )}
+                <span>
+                  {cities.get(route.from.cityId)?.name.default} →{' '}
+                  {cities.get(route.to.cityId)?.name.default}
+                  {route.from.date !== selected && (
+                    <small>Chegada neste dia · saída em {formatDate(route.from.date)}</small>
+                  )}
+                </span>
+                <StatusBadge status={route.status} />
+              </Link>
+            ))}
+            <div className="calendar-stay">
+              {day.overnightInTransit ? (
+                <>
+                  <Moon size={18} aria-hidden="true" /> Noite em trânsito · sem pernoite em hotel
+                </>
+              ) : hotel ? (
+                <>
+                  <BedDouble size={18} aria-hidden="true" />
+                  <Link to={`/hotel/${hotel.id}`}>{entityName(hotel)}</Link>
+                  <StatusBadge status={hotel.status} />
+                </>
+              ) : (
+                <>
+                  <BedDouble size={18} aria-hidden="true" /> Hospedagem a definir
+                </>
+              )}
+            </div>
+            <Link className="calendar-open" to={`/hoje/${selected}`}>
+              Ver programação do dia <ArrowRight size={18} aria-hidden="true" />
+            </Link>
+            {day.alternativeId && <Alternatives alternativeId={day.alternativeId} />}
+          </>
+        ) : (
+          <p>Sem programação cadastrada. Cidade, hospedagem e atividades permanecem em aberto.</p>
+        )}
+      </section>
+      <p className="calendar-help">Selecione outra data no calendário para mudar o resumo acima.</p>
       {months.map((month) => {
         const cells = monthCells(month);
         const dates = cells.filter((_date, index) => {
@@ -190,65 +249,6 @@ export function Calendar() {
           <Moon size={16} aria-hidden="true" /> Noite em trânsito
         </span>
       </div>
-      <section
-        ref={detail}
-        id="calendar-day-summary"
-        className="calendar-detail"
-        aria-label="Resumo do dia selecionado"
-        aria-live="polite"
-      >
-        <h3>
-          {formatDate(selected, { weekday: 'long', day: 'numeric', month: 'long' })}
-          {city && ` · ${city.name.default}`}
-        </h3>
-        {day ? (
-          <>
-            <p>{day.summary}</p>
-            {!day.activities.length && (
-              <p className="muted">Passeios e horários ainda não definidos.</p>
-            )}
-            {routesOn(selected).map((route) => (
-              <Link className="calendar-route" key={route.id} to={`/trecho/${route.id}`}>
-                {route.kind === 'flight' ? (
-                  <Plane size={18} aria-hidden="true" />
-                ) : (
-                  <TrainFront size={18} aria-hidden="true" />
-                )}
-                <span>
-                  {cities.get(route.from.cityId)?.name.default} →{' '}
-                  {cities.get(route.to.cityId)?.name.default}
-                  {route.from.date !== selected && (
-                    <small>Chegada neste dia · saída em {formatDate(route.from.date)}</small>
-                  )}
-                </span>
-                <StatusBadge status={route.status} />
-              </Link>
-            ))}
-            <div className="calendar-stay">
-              {day.overnightInTransit ? (
-                <>
-                  <Moon size={18} aria-hidden="true" /> Noite em trânsito · sem pernoite em hotel
-                </>
-              ) : hotel ? (
-                <>
-                  <BedDouble size={18} aria-hidden="true" />
-                  <Link to={`/hotel/${hotel.id}`}>{entityName(hotel)}</Link>
-                  <StatusBadge status={hotel.status} />
-                </>
-              ) : (
-                <>
-                  <BedDouble size={18} aria-hidden="true" /> Hospedagem a definir
-                </>
-              )}
-            </div>
-            <Link className="calendar-open" to={`/hoje/${selected}`}>
-              Ver programação do dia <ArrowRight size={18} aria-hidden="true" />
-            </Link>
-          </>
-        ) : (
-          <p>Sem programação cadastrada. Cidade, hospedagem e atividades permanecem em aberto.</p>
-        )}
-      </section>
     </section>
   );
 }

@@ -4,7 +4,7 @@ import { ArrowUpRight, ArrowRight, BedDouble } from 'lucide-react';
 import { content, cities } from '../../content';
 import { PageHeading, StatusBadge, Section, Empty } from '../../components/shared';
 import { formatDate } from '../../lib/time';
-import { Alternatives } from '../itinerary/Itinerary';
+import { Alternatives } from '../itinerary/Alternatives';
 import { TransportRow } from '../logistics/Logistics';
 export function Cities() {
   return (

@@ -35,9 +35,9 @@ O roteiro demonstrativo anterior está apenas em `tests/fixtures/full-plan.json`
 
 ## Calendário da viagem
 
-Em **Viagem**, alterne entre **Calendário** e **Lista**. O calendário reúne todos os meses da viagem na mesma tela, em ordem cronológica. Semanas inteiras fora do período ficam ocultas. Toque em um dia para consultar o resumo e abrir sua programação. Mês, dia e visualização ficam na URL, inclusive ao retornar de um detalhe.
+Em **Viagem**, alterne entre **Calendário** e **Lista**. O calendário reúne todos os meses da viagem na mesma tela, em ordem cronológica. Semanas inteiras fora do período ficam ocultas. O resumo da data selecionada aparece antes dos meses, com acesso destacado à programação. Toque em outro dia para atualizar esse resumo. Mês, dia e visualização ficam na URL, inclusive ao retornar de um detalhe.
 
-O calendário inclui os dias ainda sem programação, sem atribuir cidade ou hotel às lacunas. Mostra transportes nas datas locais de partida e chegada, propostas, itens confirmados e noites em trânsito. Uma reserva confirmada não confirma os demais itens do dia. No telefone, abreviações de cidades têm legenda com os nomes completos. Tudo usa o mesmo YAML validado e funciona offline.
+O calendário inclui os dias ainda sem programação, sem atribuir cidade ou hotel às lacunas. Mostra transportes nas datas locais de partida e chegada, propostas, itens confirmados e noites em trânsito. Uma reserva confirmada não confirma os demais itens do dia. No telefone, abreviações de cidades têm legenda com os nomes completos. Notas gerais e decisões de toda a viagem ficam recolhidas e podem ser abertas quando necessário. O resumo mostra somente a decisão vinculada ao dia selecionado; as alternativas completas continuam disponíveis na seção de decisões. Tudo usa o mesmo YAML validado e funciona offline.
 
 ## Mapa da viagem
 

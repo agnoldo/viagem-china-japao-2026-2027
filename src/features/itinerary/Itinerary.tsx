@@ -1,49 +1,12 @@
 import { Link, useSearchParams } from 'react-router-dom';
 import { Calendar } from './Calendar';
+import { Alternatives } from './Alternatives';
 import { TripMap } from './TripMap';
 import { CalendarDays, List, Map } from 'lucide-react';
-import { ArrowRight, BedDouble, Plane, TrainFront, MapPin, GitBranch } from 'lucide-react';
+import { ArrowRight, BedDouble, Plane, TrainFront, MapPin } from 'lucide-react';
 import { content, cities } from '../../content';
 import { PageHeading, StatusBadge, Section } from '../../components/shared';
 import { formatDate } from '../../lib/time';
-export function Alternatives({ cityId }: { cityId?: string }) {
-  const alternatives = content.trip.alternatives.filter(
-    (a) => !cityId || a.options.some((o) => o.cityIds.includes(cityId)),
-  );
-  return (
-    <>
-      {alternatives.map((a) => (
-        <section className="alternative-panel" key={a.id} id="alternativas">
-          <div className="alternative-title">
-            <GitBranch size={24} aria-hidden="true" />
-            <h2>{a.label}</h2>
-            <StatusBadge status={a.status} />
-          </div>
-          <p>
-            {formatDate(a.startDate)} a {formatDate(a.endDate)}. As duas opções estão em avaliação.
-          </p>
-          <div className="alternative-options">
-            {a.options.map((o) => (
-              <div className="alternative-option" key={o.id}>
-                <StatusBadge status={o.status} />
-                <h3>{o.label}</h3>
-                <p>{o.notes}</p>
-                <div className="inline-links">
-                  {o.cityIds.map((id) => (
-                    <Link key={id} to={`/cidades/${id}`}>
-                      {cities.get(id)?.name.default}
-                      <ArrowRight size={15} />
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-      ))}
-    </>
-  );
-}
 export function Itinerary() {
   const [params, setParams] = useSearchParams();
   const view = ['lista', 'mapa'].includes(params.get('visao') ?? '')
@@ -150,12 +113,22 @@ export function Itinerary() {
           </div>
         </Section>
       )}
-      <div className="notice">
-        {content.trip.notes.map((note) => (
-          <p key={note}>{note}</p>
-        ))}
+      <div className="itinerary-reference">
+        <details className="itinerary-disclosure">
+          <summary>Notas gerais da viagem</summary>
+          <div className="itinerary-notes">
+            {content.trip.notes.map((note) => (
+              <p key={note}>{note}</p>
+            ))}
+          </div>
+        </details>
+        {content.trip.alternatives.length > 0 && (
+          <details className="itinerary-disclosure" id="alternativas">
+            <summary>Decisões do roteiro ({content.trip.alternatives.length})</summary>
+            <Alternatives />
+          </details>
+        )}
       </div>
-      <Alternatives />
     </>
   );
 }

@@ -2536,3 +2536,60 @@ details p {
 .calendar-month h2::first-letter {
   text-transform: uppercase;
 }
+
+/* Keep the selected day ahead of the overview and secondary planning notes. */
+.trip-calendar > .calendar-detail {
+  padding: 24px;
+  margin-bottom: 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.calendar-detail .calendar-open {
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: var(--green);
+  color: var(--paper);
+  text-decoration: none;
+}
+.calendar-detail .calendar-open:hover {
+  background: var(--ink);
+}
+.itinerary-reference {
+  margin-top: 32px;
+  border-top: 1px solid var(--line);
+}
+.itinerary-disclosure {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.itinerary-disclosure > summary {
+  min-height: 44px;
+  align-content: center;
+  font-weight: 650;
+  color: var(--green);
+}
+.itinerary-notes {
+  display: grid;
+  gap: 16px;
+  margin: 16px 0;
+}
+@media (max-width: 600px) {
+  .trip-calendar > .calendar-detail {
+    padding: 20px 16px;
+  }
+}
+.calendar-detail .alternative-panel {
+  margin: 24px 0 0;
+  padding: 24px 0 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+}
+.itinerary-disclosure {
+  border-top: 0;
+}
+.itinerary-notes p {
+  padding: 0;
+  font-size: 16px;
+}

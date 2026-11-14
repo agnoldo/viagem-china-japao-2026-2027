@@ -70,3 +70,46 @@ test('reabre calendário offline em subpasta, navega e cabe em 320 px', async ({
   await page.getByRole('link', { name: 'Ver programação do dia' }).click();
   await expect(page.getByLabel('Escolher dia')).toHaveValue('2027-01-07');
 });
+
+test('link do dia prioriza resumo e mantém notas gerais recolhidas', async ({ page }) => {
+  await page.goto('./#/viagem?mes=2026-12&dia=2026-12-31');
+  const summary = page.getByRole('region', { name: 'Resumo do dia selecionado' });
+  await expect(summary).toContainText('31 de dezembro');
+  await expect(summary.getByRole('link', { name: 'Ver programação do dia' })).toHaveAttribute(
+    'href',
+    '#/hoje/2026-12-31',
+  );
+  expect(
+    await summary.evaluate(
+      (element) =>
+        !!(
+          element.compareDocumentPosition(document.querySelector('.calendar-month')!) &
+          Node.DOCUMENT_POSITION_FOLLOWING
+        ),
+    ),
+  ).toBe(true);
+  await expect(summary.locator('.alternative-panel')).toHaveCount(0);
+  const notes = page
+    .locator('.itinerary-disclosure')
+    .filter({ has: page.getByText('Notas gerais da viagem', { exact: true }) });
+  await expect(notes).not.toHaveAttribute('open');
+  await expect(notes.locator('p').first()).toBeHidden();
+  await notes.locator('summary').click();
+  await expect(notes.locator('p').first()).toBeVisible();
+  await notes.locator('summary').focus();
+  await page.keyboard.press('Enter');
+  await expect(notes.locator('p').first()).toBeHidden();
+
+  const day = content.days.find((day) => day.alternativeId)!;
+  const alternative = content.trip.alternatives.find((item) => item.id === day.alternativeId)!;
+  await page
+    .getByRole('button', { name: new RegExp(`${Number(day.date.slice(8))} de janeiro.*Chengdu`) })
+    .click();
+  await expect(summary.locator('.alternative-panel')).toHaveCount(1);
+  await expect(summary.locator('.alternative-panel h2')).toHaveText(alternative.label);
+  await expect(summary.locator('.alternative-panel')).toContainText(
+    `${alternative.options.length} opções em avaliação`,
+  );
+  await expect(summary.locator('.alternative-option')).toHaveCount(alternative.options.length);
+  await expect(page.locator('#alternativas')).not.toHaveAttribute('open');
+});
