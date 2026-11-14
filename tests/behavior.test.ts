@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import { fullPlanFixture } from './fixtures/full-plan';
+import { hasAlternativeDestinations } from '../src/lib/labels';
 import {
   currentTripDay,
   localDate,
@@ -122,5 +123,24 @@ describe('versão e estado local', () => {
     expect(readPreference('last-day')).toBeNull();
     vi.stubGlobal('localStorage', { getItem: () => null });
     expect(readPreference('last-day')).toBeNull();
+  });
+});
+
+describe('cidade do dia com alternativas', () => {
+  it('preserva a cidade-base em escolhas de passeios locais', () => {
+    expect(hasAlternativeDestinations('chengdu')).toBe(false);
+    expect(
+      hasAlternativeDestinations('chengdu', {
+        options: [{ cityIds: ['chengdu'] }, { cityIds: ['chengdu'] }],
+      }),
+    ).toBe(false);
+  });
+  it('mantém destino aberto quando as opções incluem cidades diferentes', () => {
+    expect(hasAlternativeDestinations('tokyo', c.trip.alternatives[0])).toBe(true);
+    expect(
+      hasAlternativeDestinations('chengdu', {
+        options: [{ cityIds: ['chengdu'] }, { cityIds: ['chengdu', 'chongqing'] }],
+      }),
+    ).toBe(true);
   });
 });

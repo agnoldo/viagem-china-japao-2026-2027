@@ -352,3 +352,35 @@ test('voos da família e conexões permanecem completos offline', async ({ page,
     true,
   );
 });
+
+test('alternativas de passeios preservam nome da cidade e reserva de hotel offline', async ({
+  page,
+  context,
+}) => {
+  await installed(page);
+  await context.setOffline(true);
+  const days = content.days.filter((day) => {
+    const alternative = content.trip.alternatives.find((item) => item.id === day.alternativeId);
+    return alternative?.options.every((option) => option.cityIds.every((id) => id === day.cityId));
+  });
+  expect(days.length).toBeGreaterThan(0);
+  for (const day of days) {
+    const city = content.trip.cities.find((item) => item.id === day.cityId)!;
+    await page.goto(base + `#/hoje/${day.date}`);
+    await expect(page.locator('h1')).toContainText(city.name.default);
+    if (city.name.local)
+      await expect(page.locator('h1 .heading-local')).toHaveText(city.name.local);
+    await expect(
+      page.getByText('Hospedagem e deslocamentos não confirmados.', { exact: false }),
+    ).toHaveCount(0);
+    const hotel = content.hotels.find((item) => item.id === day.hotelId);
+    if (hotel?.status === 'confirmed')
+      await expect(page.locator('.stay-panel .status')).toHaveText('Confirmado');
+    await page.getByRole('link', { name: 'Ver opções para este dia', exact: true }).click();
+    const summary = page.getByRole('region', { name: 'Resumo do dia selecionado' });
+    await expect(summary.locator('.alternative-panel')).toHaveCount(1);
+    await expect(summary.locator('.alternative-panel h2')).toHaveText(
+      content.trip.alternatives.find((item) => item.id === day.alternativeId)!.label,
+    );
+  }
+});

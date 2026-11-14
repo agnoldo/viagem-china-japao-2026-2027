@@ -1,4 +1,4 @@
-import { entityName } from '../../lib/labels';
+import { entityName, hasAlternativeDestinations } from '../../lib/labels';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import {
   ArrowRight,
@@ -63,6 +63,7 @@ export function Today({ now }: { now: Date }) {
     );
   const city = cities.get(day.cityId)!;
   const alternative = content.trip.alternatives.find((a) => a.id === day.alternativeId);
+  const alternativeDestinations = hasAlternativeDestinations(city.id, alternative);
   const hotel = hotels.get(day.hotelId ?? '');
   const next = nextActivity(day, city.timezone, now);
   const featured =
@@ -152,12 +153,12 @@ export function Today({ now }: { now: Date }) {
       <div className="today-heading">
         <div>
           <h1>
-            {day.alternativeId
+            {alternativeDestinations
               ? (content.trip.regions.find((r) => r.id === day.regionId)?.name ??
                 'Próximo capítulo')
               : city.name.default}
             <span className="heading-local" lang={city.country === 'CN' ? 'zh' : 'ja'}>
-              {!day.alternativeId && city.name.local}
+              {!alternativeDestinations && city.name.local}
             </span>
           </h1>
           <p>{day.summary}</p>
@@ -175,13 +176,13 @@ export function Today({ now }: { now: Date }) {
         </span>
         <span>{city.timezone}</span>
       </div>
-      {day.alternativeId && (
+      {alternative && (
         <div className="notice">
-          <strong>
-            {alternative?.options.map((o) => o.label).join(' ou ')}: escolha ainda aberta.
-          </strong>{' '}
-          Hospedagem e deslocamentos não confirmados.{' '}
-          <Link to="/viagem#alternativas">Ver as duas possibilidades</Link>
+          <strong>{alternative.label}: escolha ainda aberta.</strong> As opções são alternativas
+          entre si.{' '}
+          <Link to={`/viagem?mes=${day.date.slice(0, 7)}&dia=${day.date}`}>
+            Ver opções para este dia
+          </Link>
         </div>
       )}
       <div className="today-grid">
@@ -320,7 +321,7 @@ export function Today({ now }: { now: Date }) {
                 <>
                   <h3>Hospedagem a definir</h3>
                   <p>
-                    {day.alternativeId
+                    {alternativeDestinations
                       ? 'Depende da alternativa escolhida.'
                       : 'A hospedagem desta noite ainda não foi definida.'}
                   </p>
