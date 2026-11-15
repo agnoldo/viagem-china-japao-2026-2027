@@ -3,38 +3,39 @@ cityId: tokyo
 regionId: japan
 summary: Chegada ao Japão e pernoite em Tokyo
 status: planned
-notes: 'Chegada prevista a Tokyo Haneda vindo de Shanghai e pernoite confirmado no Ueno Woo
-  Hotel em dois quartos. Check-in entre 15:00 e 21:00; horário do voo e chegada ao hotel ainda
-  não definidos. Seguir para Echigo-Yuzawa no dia seguinte. Sem passeio: preservar checkout,
-  bagagens, transfer e antecedência de embarque em Shanghai; aeroporto e terminal pendentes.'
+notes: 'Voo MU521 emitido para quatro viajantes: Shanghai Pudong 12:00 → Tokyo Narita 15:55,
+  horários locais. Chegar a Pudong até 10:00 conforme antecedência mínima de 2 horas do comprovante.
+  Checkout e transfer a definir. Ueno Woo Hotel confirmado em dois quartos, check-in 15:00–21:00;
+  prever imigração, bagagem e transfer desde Narita.'
 activities:
   - id: shanghai-airport-buffer
     title: Checkout do Novotel e buffer até o aeroporto
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Checkout e saída antecipada conforme bilhete a definir. Confirmar aeroporto, terminal,
-      trajeto para quatro e antecedência com a companhia; não inferir PVG ou SHA.
+    notes: Checkout antecipado do Novotel e transfer para Pudong a definir, com chegada ao aeroporto até
+      10:00 para o MU521 das 12:00. Terminal não informado.
   - id: arrive-tokyo
     type: flight
     title: Shanghai → Tokyo
     transportId: flight-shanghai-tokyo-2027-01-18
-    status: planned
+    status: confirmed
     timezone: Asia/Shanghai
-    notes: Horários e aeroporto de saída em Shanghai ainda não registrados.
-  - id: haneda-arrival
+    notes: China Eastern Airlines MU521 emitido. PVG 12:00 Asia/Shanghai → NRT 15:55 Asia/Tokyo.
+    time: 12:00
+  - id: narita-arrival
     type: arrival
-    title: Chegada ao Aeroporto de Haneda
-    placeId: tokyo-haneda
-    status: planned
+    title: Chegada ao Aeroporto de Narita
+    placeId: tokyo-narita
+    status: confirmed
     timezone: Asia/Tokyo
+    time: 15:55
   - id: overnight-tokyo
     type: hotel
     title: Check-in e pernoite no Ueno Woo Hotel
     status: confirmed
-    notes: Dois quartos Double Room, sem refeições. Check-in disponível de 15:00 a 21:00; chegada ao
-      hotel ainda não agendada. Confira compatibilidade com o horário do voo assim que for
-      informado.
+    notes: Dois quartos Double Room, sem refeições. Check-in de 15:00 a 21:00. Chegada do MU521 a Narita
+      às 15:55; prever imigração, bagagens e transfer. Horário de chegada ao hotel ainda a definir.
     hotelId: ueno-woo-hotel
     timezone: Asia/Tokyo
 hotelId: ueno-woo-hotel

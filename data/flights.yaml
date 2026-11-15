@@ -226,36 +226,48 @@
     antecedência ainda a definir. Transfer de Pudong ao Novotel ainda não contratado."
 - id: flight-shanghai-tokyo-2027-01-18
   kind: flight
-  status: planned
+  status: confirmed
   from:
     cityId: shanghai
-    placeId: null
+    placeId: shanghai-pudong-airport
     date: 2027-01-18
-    time: null
+    time: 12:00
     timezone: Asia/Shanghai
     terminal: null
-    airportCode: null
-    airportName: null
+    airportCode: PVG
+    airportName:
+      default: Shanghai Pudong International Airport
+      local: null
   to:
     cityId: tokyo
-    placeId: tokyo-haneda
+    placeId: tokyo-narita
     date: 2027-01-18
-    time: null
+    time: 15:55
     timezone: Asia/Tokyo
     terminal: null
-    airportCode: HND
+    airportCode: NRT
     airportName:
-      default: Tokyo Haneda Airport
-      local: 羽田空港
-  airline: null
-  flightNumber: null
+      default: Tokyo Narita International Airport
+      local: null
+  airline: China Eastern Airlines
+  flightNumber: MU521
   bookingReferenceHint: null
-  notes: Chegada a Tokyo Haneda vindo de Shanghai em 18/01/2027. Aeroporto de saída, companhia, número
-    e horários ainda não registrados.
-  offlineInstructions: Confirmar aeroporto de saída e horários no bilhete. Na chegada a Haneda, seguir
-    para o Ueno Woo Hotel, com dois quartos reservados. Check-in de 15:00 a 21:00; conferir
-    compatibilidade com o voo. Transfer até o hotel ainda não definido. A ida a Echigo-Yuzawa está
-    prevista para o dia seguinte.
+  notes: Bilhetes emitidos para os quatro viajantes. Terminais, operadora e franquia de bagagem não
+    informados no comprovante.
+  offlineInstructions: "18/01/2027: China Eastern Airlines MU521, Shanghai Pudong (PVG) às 12:00,
+    Asia/Shanghai → Tokyo Narita (NRT) às 15:55, Asia/Tokyo. Duração de 2h55. Bilhetes emitidos para
+    quatro viajantes. O comprovante recomenda chegar ao aeroporto pelo menos 2 horas antes: 10:00 em
+    Pudong. Confirmar terminais e planejar checkout antecipado e transfer do Novotel. Em Narita,
+    prever desembarque, imigração e bagagem antes do transfer ao Ueno Woo Hotel; chegar dentro da
+    janela de check-in de 15:00 a 21:00. Horário de chegada ao hotel e transfer ainda a definir.
+    Guardar bilhetes e documentos no arquivo privado."
+  cabin: Economy
+  durationMinutes: 175
+  travelerIds:
+    - adult-1
+    - adult-2
+    - teen-1
+    - teen-2
 - id: flight-qr809-2027-01-27
   kind: flight
   status: confirmed

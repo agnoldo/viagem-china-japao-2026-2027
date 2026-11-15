@@ -63,9 +63,8 @@ test('roteiro, locais e endereços acessíveis sem assets externos', async ({ pa
   await page.goto(base + '#/trecho/flight-shanghai-tokyo-2027-01-18');
   await expect(page.getByText('Asia/Shanghai', { exact: true })).toBeVisible();
   await expect(page.getByText('Asia/Tokyo', { exact: true })).toBeVisible();
-  await expect(
-    page.getByRole('heading', { name: 'Aeroporto a definir', exact: true }),
-  ).toBeVisible();
+  await expect(page.getByRole('heading', { name: /NRT.*Narita/ })).toBeVisible();
+  await expect(page.locator('body')).toContainText('MU521');
   await page.goto(base + '#/viagem');
   await page.getByRole('button', { name: 'Lista', exact: true }).click();
   await expect(page.locator('.trip-day')).toHaveCount(content.days.length);
@@ -102,6 +101,13 @@ test('reabre sem rede e navega por todos os dias e cidades registrados', async (
   for (const { id } of content.trip.cities) {
     await reopened.goto(base + `#/cidades/${id}`);
     await expect(reopened.locator('h1')).toBeVisible();
+  }
+  await reopened.goto(base + '#/logistica?tipo=train');
+  for (const route of content.trains.filter((t) => t.reservationStatus)) {
+    const row = reopened.locator(`a[href="#/trecho/${route.id}"]`);
+    await expect(row).toContainText(route.reservationStatus!);
+    await expect(row).toContainText(route.from.time!);
+    await expect(row).not.toContainText('Planejado');
   }
   for (const route of content.trains.filter((t) => t.from.timezone === 'Asia/Shanghai')) {
     await reopened.goto(base + `#/trecho/${route.id}`);

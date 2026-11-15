@@ -34,7 +34,7 @@ test('mostra propostas, reservas e trânsito sem inventar hospedagens', async ({
   const summary = page.getByRole('region', { name: 'Resumo do dia selecionado' });
   await calendar.getByRole('button', { name: /18 de janeiro.*Tokyo/ }).click();
   await expect(summary).toContainText('Ueno Woo Hotel');
-  await expect(summary.locator('.calendar-route .status')).toHaveText('Planejado');
+  await expect(summary.locator('.calendar-route .status')).toHaveText('Confirmado');
   await expect(summary.locator('.calendar-stay .status')).toHaveText('Confirmado');
   await expect(calendar.getByRole('heading', { name: 'dezembro de 2026' })).toBeVisible();
   await expect(calendar.locator('.calendar-day')).toHaveCount(31);

@@ -39,8 +39,13 @@ export function TransportRow({ route }: { route: Transport }) {
               ? 'Aeroporto de saída a definir'
               : 'Estação de embarque a definir')}
         </span>
+        {'reservationStatus' in route && route.reservationStatus && (
+          <span>{route.reservationStatus}</span>
+        )}
       </div>
-      <StatusBadge status={route.status} />
+      {!('reservationStatus' in route && route.reservationStatus) && (
+        <StatusBadge status={route.status} />
+      )}
       <ArrowUpRight className="row-arrow" size={18} aria-hidden="true" />
     </Link>
   );
@@ -207,7 +212,11 @@ export function TransportDetail() {
               : 'Deslocamento'
         }
       />
-      <StatusBadge status={route.status} />
+      {'reservationStatus' in route && route.reservationStatus ? (
+        <span className="status status-planned">{route.reservationStatus}</span>
+      ) : (
+        <StatusBadge status={route.status} />
+      )}
       {route.status === 'example' && <ExampleNotice />}
       {'flightNumber' in route && <FlightConnection flight={route} />}
       <div className="route-detail">

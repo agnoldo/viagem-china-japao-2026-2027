@@ -99,15 +99,20 @@ describe('plano atual com dados incompletos', () => {
     invalid.hotels.find((h) => h.id === hotel.id)!.checkInUntil = '14:00';
     expect(() => validateContent(invalid)).toThrow(/Janela de check-in/);
   });
-  it('preserva Haneda, deixando aeroporto de Shanghai e horários em aberto', () => {
+  it('registra MU521 emitido com horários locais e chegada por Narita', () => {
     const flight = content.flights.find((f) => f.id === 'flight-shanghai-tokyo-2027-01-18')!;
-    expect(flight.status).toBe('planned');
-    expect(flight.from.placeId).toBeNull();
-    expect(flight.from.airportCode).toBeNull();
-    expect(flight.to.airportCode).toBe('HND');
-    expect(flight.to.placeId).toBe('tokyo-haneda');
-    expect(flight.from.time).toBeNull();
-    expect(flight.to.time).toBeNull();
+    expect(flight.status).toBe('confirmed');
+    expect(flight.flightNumber).toBe('MU521');
+    expect(flight.from.placeId).toBe('shanghai-pudong-airport');
+    expect(flight.from.airportCode).toBe('PVG');
+    expect(flight.to.airportCode).toBe('NRT');
+    expect(flight.to.placeId).toBe('tokyo-narita');
+    expect(flight.from.time).toBe('12:00');
+    expect(flight.to.time).toBe('15:55');
+    expect(flight.durationMinutes).toBe(175);
+    expect(flight.from.terminal).toBeNull();
+    expect(flight.to.terminal).toBeNull();
+    expect(flight.travelerIds).toHaveLength(4);
   });
   it('não preenche estação de Tokyo nem antecipa trem para o dia 18', () => {
     const train = content.trains[0];

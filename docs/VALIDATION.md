@@ -11,12 +11,12 @@ Atualização em 01/11/2026 a partir dos dados fornecidos pelo mantenedor.
 - Recibo integral, número de passageiro frequente e códigos tarifários não armazenados.
 - Pan Pacific Beijing: 5 noites, de 31/12/2026 a 05/01/2027; check-in a partir das 15h e checkout até 12h, fuso Asia/Shanghai. Endereço/telefone da reserva correspondem ao [site oficial](https://www.panpacific.com/zh/hotels-and-resorts/pp-beijing/the-hotel.html), usado para nome e endereço em chinês.
 - Hotel associado somente às cinco noites; 05/01 tem checkout sem pernoite presumido. Transfer de Daxing não definido; continuação confirmada por voo 3U8894 para Chengdu em 05/01, PEK T2 11h40 → CTU T1 14h40. Valores, política financeira e contato privado excluídos.
-- Dia 18/01: voo Shanghai → Haneda e pernoite confirmado no Ueno Woo Hotel, dois quartos Double Room, sem refeições. Check-in 15h–21h; checkout até 11h de 19/01. Endereço/telefone conferidos no [site do hotel](https://ueno-woo-hotel.mydirectstay.com/contact-us.html). Nome da hóspede, valores e dados de pagamento não publicados.
+- Dia 18/01: voo MU521 Shanghai Pudong → Narita e pernoite confirmado no Ueno Woo Hotel, dois quartos Double Room, sem refeições. Check-in 15h–21h; checkout até 11h de 19/01. Endereço/telefone conferidos no [site do hotel](https://ueno-woo-hotel.mydirectstay.com/contact-us.html). Nome da hóspede, valores e dados de pagamento não publicados.
 - Dia 19/01: Joetsu Shinkansen e início de resort reservado.
 - Purpose Resort Echigo-Yuzawa Kura confirmado de 19 a 21/01: duas noites, apartamento de dois quartos, quatro camas, sem refeições. Check-in 15h até meia-noite (fim preservado nas notas porque atravessa o dia); checkout até 10h. Endereço local conferido em https://www.purposeresort.com/echigoyuzawa/.
 - Hotel Regina Kawaguchiko confirmado de 21 a 23/01: duas noites, quarto quádruplo com vista para o Fuji, não fumantes; café da manhã para quatro em 22 e 23/01, 7h–10h. Check-in 15h–20h; checkout 7h–11h. Comprovantes privados lidos localmente; PDFs, códigos, hóspedes e valores não incorporados.
 - Dias 20–23 registrados; retorno a Tokyo em 23/01 com Monterey Hanzomon confirmado e transporte a definir. Compromissos de 23 e 24 preservados sem inventar detalhes. Passeios na região do Fuji pendentes.
-- Aeroporto em Shanghai, estação de Tokyo, horários de 18–19/01 e programação dos dias sem registro permanecem desconhecidos.
+- Estação de Tokyo e horário do trem de 19/01 e programação dos dias sem registro permanecem desconhecidos.
 - Nenhum horário de demonstração, hotel fictício, retorno presumido ou alternativa antiga entra no conteúdo publicado.
 - A fixture anterior fica isolada em `tests/fixtures/` e não é importada pela aplicação.
 
@@ -170,3 +170,7 @@ Verificação desta atualização: lint, validação de conteúdo, 95 testes uni
 Atualização de 15/11/2026. Dois trens solicitados em 1ª classe para quatro viajantes, com emissão pendente: Chengdu East → Chongqing North em 08/01 às 11:18 e Chongqing East → Zhangjiajie West em 11/01 às 08:08. Números e chegadas ausentes. Voo Juneyao Airlines HO1222 em 14/01, Hehua T2 11:20 → Pudong T2 13:25, pago com emissão pendente até 16/11/2026 às 03:45 de Beijing. Horários de transporte em Asia/Shanghai. Checkout antecipado em Chengdu e revisão da programação após a chegada a Zhangjiajie indicados. Dados privados e PDFs fora do app.
 
 Verificação desta atualização: lint, validação, 99 testes unitários e build aprovados. Quatro testes E2E de calendário e reabertura offline em subpasta aprovados em Chromium e WebKit com viewport de iPhone, percorrendo os dias e cidades registrados e os trechos atualizados. iPhone físico não testado. Perda total do armazenamento exige conexão para reinstalar o conteúdo offline.
+
+Correção em 15/11/2026: status de solicitação dos trens visível na lista e no detalhe da Logística, com regressão offline. MU521 emitido para quatro viajantes em 18/01: PVG 12:00 Asia/Shanghai → NRT 15:55 Asia/Tokyo, duração 175 min. Terminais, operadora e bagagem ausentes no comprovante e mantidos desconhecidos. Antecedência mínima de duas horas indicada. Dados pessoais, bilhetes, códigos e valores privados excluídos.
+
+Verificações da correção: lint, validação, 99 testes unitários e build aprovados. Lista de trens conferida visualmente em 320 px e desktop, sem rolagem horizontal. Regressão E2E cobre estado da reserva na Logística offline e MU521 com fusos distintos; expectativa de confirmação do calendário atualizada.
