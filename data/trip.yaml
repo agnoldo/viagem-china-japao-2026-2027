@@ -12,7 +12,7 @@ countries:
   - JP
 defaultLocale: pt-BR
 defaultTimeZone: America/Sao_Paulo
-contentVersion: 2026-11-14
+contentVersion: 2026-11-15
 travelers:
   - id: adult-1
     label: Adulto 1

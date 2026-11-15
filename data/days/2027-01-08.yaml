@@ -3,36 +3,33 @@ cityId: chongqing
 regionId: china
 summary: Chengdu → Chongqing e panorama noturno
 status: planned
-notes: 'SEYA Jiefangbei Flagship confirmado para as noites de 08 e 09/01, checkout em 10/01
-  antes de 12h. Trem de Chengdu e passeios seguem planejados. Manhã de buffer para checkout
-  antecipado, malas, percurso e antecedência na estação. Preferência não confirmada: Chengdu
-  East por volta de 10:30 → Chongqing North, mais próxima do SEYA; ajustar após emissão.'
+notes: SEYA Jiefangbei Flagship confirmado para as noites de 08 e 09/01, checkout em 10/01 antes de
+  12h. Trem solicitado às 11:18, emissão pendente. Passeios planejados.
 activities:
   - id: chengdu-hotel-checkout
-    title: Checkout do Kaiman Top Floor High Altitude Hotel até as 12:00
+    title: Checkout antecipado do Kaiman para o trem das 11:18
     type: hotel
     status: confirmed
-    time: 12:00
     timezone: Asia/Shanghai
     hotelId: chengdu-hotel
-    notes: Horário geral publicado; não é horário de saída para Chongqing.
+    notes: Checkout geral até 12:00. Sair antes para embarcar em Chengdu East às 11:18; horário de saída
+      e transfer a definir.
   - id: chengdu-station-buffer
     title: Buffer de checkout, bagagens e acesso à estação
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Sair antes do limite de checkout das 12:00 se a preferência de trem das 10:30 for viável;
-      duração total ainda a definir.
+    notes: Planejar checkout, bagagens e acesso a Chengdu East antes do trem solicitado às 11:18;
+      emissão pendente e duração total do transfer a definir.
   - id: chengdu-chongqing-train
     title: Trem Chengdu → Chongqing
     type: train
     status: planned
     transportId: chengdu-chongqing-2027-01-08
-    notes: 'Preferência não confirmada: Chengdu East (成都东) por volta de 10:30 → Chongqing North
-      (重庆北), pela proximidade do SEYA Jiefangbei. Estações, número e horários continuam a
-      definir no 12306/Trip.com. Venda estimada por volta de 25/12/2026; confirmar abertura.
-      Checkout antecipado, percurso e antecedência na estação devem ser ajustados ao bilhete.'
+    notes: Chengdu East → Chongqing North, 1ª classe para quatro viajantes. Solicitação enviada, emissão
+      pendente. Chegada e número não informados.
     timezone: Asia/Shanghai
+    time: 11:18
   - id: chongqing-arrival-transfer
     title: Chegada, transfer e check-in no SEYA
     type: transfer
@@ -46,8 +43,8 @@ activities:
     time: 18:00
     timezone: Asia/Shanghai
     placeId: chongqing-hongyadong
-    notes: Jiefangbei e Hongyadong ao anoitecer apenas após check-in, se operação, lotação e
-      segurança permitirem. Horário sugerido, ajustar ao trem real.
+    notes: Jiefangbei e Hongyadong ao anoitecer apenas após check-in, se operação, lotação e segurança
+      permitirem. Horário sugerido, ajustar ao trem real.
   - id: chongqing-hotpot
     title: Hot pot de Chongqing
     type: meal

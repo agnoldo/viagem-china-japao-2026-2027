@@ -38,11 +38,9 @@
     - teen-2
   nextFlightId: flight-qr774-2026-12-30
   bookingReferenceHint: null
-  notes:
-    'Conexão em Guarulhos: 9h35, da chegada no terminal 2 à partida no terminal 3 na madrugada de
+  notes: 'Conexão em Guarulhos: 9h35, da chegada no terminal 2 à partida no terminal 3 na madrugada de
     30/12.'
-  offlineInstructions:
-    'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
+  offlineInstructions: 'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
     Conexão em Guarulhos: 9h35, da chegada no terminal 2 à partida no terminal 3 na madrugada de
     30/12. Confira portão e eventuais alterações no bilhete atualizado ou com a companhia.'
 - id: flight-qr774-2026-12-30
@@ -84,8 +82,7 @@
   nextFlightId: flight-qr892-2026-12-31
   bookingReferenceHint: null
   notes: 'Conexão em Doha: 4h25. O voo para Beijing parte às 02:05 de 31/12.'
-  offlineInstructions:
-    'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
+  offlineInstructions: 'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
     Conexão em Doha: 4h25. O voo para Beijing parte às 02:05 de 31/12. Confira portão e eventuais
     alterações no bilhete atualizado ou com a companhia.'
 - id: flight-qr892-2026-12-31
@@ -126,8 +123,7 @@
     - teen-2
   nextFlightId: null
   bookingReferenceHint: null
-  notes:
-    Chegada à China pelo Aeroporto de Beijing Daxing (PKX). Hospedagem confirmada no Pan Pacific
+  notes: Chegada à China pelo Aeroporto de Beijing Daxing (PKX). Hospedagem confirmada no Pan Pacific
     Beijing de 31/12 a 05/01. Transporte do aeroporto ao hotel ainda não definido.
   offlineInstructions: Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
     Na chegada a Daxing, consultar o nome e endereço em chinês do Pan Pacific Beijing na seção
@@ -184,36 +180,50 @@
     Documentos e localizador permanecem no arquivo privado.'
 - id: zhangjiajie-shanghai-2027-01-14
   kind: flight
-  status: planned
+  status: confirmed
   from:
     cityId: zhangjiajie
-    placeId: null
+    placeId: zhangjiajie-hehua
     date: 2027-01-14
-    time: null
+    time: 11:20
     timezone: Asia/Shanghai
-    terminal: null
-    airportCode: null
-    airportName: null
+    terminal: "2"
+    airportCode: DYG
+    airportName:
+      default: Zhangjiajie Hehua International Airport
+      local: null
   to:
     cityId: shanghai
-    placeId: null
+    placeId: shanghai-pudong-airport
     date: 2027-01-14
-    time: null
+    time: 13:25
     timezone: Asia/Shanghai
-    terminal: null
-    airportCode: null
-    airportName: null
-  airline: null
-  flightNumber: null
+    terminal: "2"
+    airportCode: PVG
+    airportName:
+      default: Shanghai Pudong International Airport
+      local: null
+  airline: Juneyao Airlines
+  flightNumber: HO1222
   operatedBy: null
-  cabin: null
+  cabin: Economy
   baggage: null
-  durationMinutes: null
-  travelerIds: []
+  durationMinutes: 125
+  travelerIds:
+    - adult-1
+    - adult-2
+    - teen-1
+    - teen-2
   nextFlightId: null
   bookingReferenceHint: null
-  notes: Voo doméstico proposto; aeroportos, companhia e horário ainda não definidos.
-  offlineInstructions: Confirmar aeroporto, terminal, horário e bilhete antes da viagem.
+  notes: "Pagamento confirmado para quatro viajantes; emissão pendente, em processamento. Prazo
+    informado pela Trip.com: 16/11/2026 às 03:45, horário de Beijing (Asia/Shanghai). Franquia de
+    bagagem e operadora não informadas no anexo."
+  offlineInstructions: "14/01/2027: Juneyao Airlines HO1222, Zhangjiajie Hehua T2 às 11:20 → Shanghai
+    Pudong T2 às 13:25, horários locais Asia/Shanghai. Pagamento confirmado; emissão pendente
+    conforme o comprovante. Conferir emissão na Trip.com e guardar bilhetes no arquivo privado.
+    Planejar checkout antecipado do Wyndham e transfer ao aeroporto; horários de saída e
+    antecedência ainda a definir. Transfer de Pudong ao Novotel ainda não contratado."
 - id: flight-shanghai-tokyo-2027-01-18
   kind: flight
   status: planned
@@ -240,11 +250,9 @@
   airline: null
   flightNumber: null
   bookingReferenceHint: null
-  notes:
-    Chegada a Tokyo Haneda vindo de Shanghai em 18/01/2027. Aeroporto de saída, companhia, número
+  notes: Chegada a Tokyo Haneda vindo de Shanghai em 18/01/2027. Aeroporto de saída, companhia, número
     e horários ainda não registrados.
-  offlineInstructions:
-    Confirmar aeroporto de saída e horários no bilhete. Na chegada a Haneda, seguir
+  offlineInstructions: Confirmar aeroporto de saída e horários no bilhete. Na chegada a Haneda, seguir
     para o Ueno Woo Hotel, com dois quartos reservados. Check-in de 15:00 a 21:00; conferir
     compatibilidade com o voo. Transfer até o hotel ainda não definido. A ida a Echigo-Yuzawa está
     prevista para o dia seguinte.
@@ -288,8 +296,7 @@
   bookingReferenceHint: null
   notes: 'Conexão curta em Doha: 45 minutos. Chegada às 23:40 de 27/01 e partida às 00:25 de 28/01.
     Confirmar a conexão e as orientações com a Qatar Airways.'
-  offlineInstructions:
-    'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
+  offlineInstructions: 'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
     Conexão curta em Doha: 45 minutos. Chegada às 23:40 de 27/01 e partida às 00:25 de 28/01.
     Confirmar a conexão e as orientações com a Qatar Airways. Confira portão e eventuais alterações
     no bilhete atualizado ou com a companhia.'
@@ -329,11 +336,9 @@
     - teen-2
   nextFlightId: flight-qr4834-2027-01-28
   bookingReferenceHint: null
-  notes:
-    'Conexão em Guarulhos: 1h45, da chegada no terminal 3 à partida no terminal 2. Confirmar com
+  notes: 'Conexão em Guarulhos: 1h45, da chegada no terminal 3 à partida no terminal 2. Confirmar com
     Qatar/LATAM as etapas de conexão e o procedimento da bagagem.'
-  offlineInstructions:
-    'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
+  offlineInstructions: 'Horários locais em cada aeroporto. Todos os quatro viajantes seguem este voo.
     Conexão em Guarulhos: 1h45, da chegada no terminal 3 à partida no terminal 2. Confirmar com
     Qatar/LATAM as etapas de conexão e o procedimento da bagagem. Confira portão e eventuais
     alterações no bilhete atualizado ou com a companhia.'

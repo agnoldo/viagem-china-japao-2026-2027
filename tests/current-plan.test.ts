@@ -223,7 +223,7 @@ describe('plano atual com dados incompletos', () => {
       ),
     ).toBe(false);
   });
-  it('incorpora a sequência chinesa como proposta sem confirmar bilhetes ou hotéis pendentes', () => {
+  it('preserva a sequência chinesa e registra reservas internas com emissão pendente', () => {
     expect(
       content.trip.cities
         .filter((c) => c.country === 'CN')
@@ -242,17 +242,19 @@ describe('plano atual com dados incompletos', () => {
     ]);
     for (const t of trains) {
       expect(t.status).toBe('planned');
-      expect(t.from.placeId).toBeNull();
-      expect(t.to.placeId).toBeNull();
-      expect(t.from.time).toBeNull();
+      expect(t.from.placeId).toBeTruthy();
+      expect(t.to.placeId).toBeTruthy();
+      expect(t.from.time).toBe(t.from.cityId === 'chengdu' ? '11:18' : '08:08');
+      expect(t.reservationStatus).toContain('emissão pendente');
       expect(t.to.time).toBeNull();
       expect(t.trainNumber).toBeNull();
     }
     const flight = content.flights.find((f) => f.id === 'zhangjiajie-shanghai-2027-01-14')!;
-    expect(flight.status).toBe('planned');
-    expect(flight.from.airportCode).toBeNull();
-    expect(flight.to.airportCode).toBeNull();
-    expect(flight.flightNumber).toBeNull();
+    expect(flight.status).toBe('confirmed');
+    expect(flight.notes).toContain('emissão pendente');
+    expect(flight.from.airportCode).toBe('DYG');
+    expect(flight.to.airportCode).toBe('PVG');
+    expect(flight.flightNumber).toBe('HO1222');
     expect(content.hotels.filter((h) => h.status === 'confirmed').map((h) => h.id)).toEqual([
       'echigo-yuzawa-resort',
       'pan-pacific-beijing',

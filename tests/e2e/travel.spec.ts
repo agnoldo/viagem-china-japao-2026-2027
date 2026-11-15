@@ -105,15 +105,14 @@ test('reabre sem rede e navega por todos os dias e cidades registrados', async (
   }
   for (const route of content.trains.filter((t) => t.from.timezone === 'Asia/Shanghai')) {
     await reopened.goto(base + `#/trecho/${route.id}`);
-    await expect(
-      reopened.getByRole('heading', { name: 'Estação a definir', exact: true }),
-    ).toHaveCount(2);
+    await expect(reopened.locator('body')).toContainText(route.from.station!.default!);
+    await expect(reopened.locator('body')).toContainText(route.to.station!.default!);
+    await expect(reopened.locator('body')).toContainText(/emissão pendente/i);
     await expect(reopened.locator('.status-planned')).toBeVisible();
   }
   await reopened.goto(base + '#/trecho/zhangjiajie-shanghai-2027-01-14');
-  await expect(
-    reopened.getByRole('heading', { name: 'Aeroporto a definir', exact: true }),
-  ).toHaveCount(2);
+  await expect(reopened.locator('body')).toContainText('HO1222');
+  await expect(reopened.locator('body')).toContainText(/emissão pendente/i);
   await reopened.goto(base + '#/local/chengdu-panda-base');
   await expect(reopened.getByRole('link', { name: 'Baidu Maps', exact: true })).toHaveAttribute(
     'href',

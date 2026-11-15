@@ -1772,3 +1772,189 @@
   officialUrl: https://www.shanghaimuseum.net/
   notes: Alternativa de 17/01 com Pudong/Lujiazui; confirmar reservas, abertura e
     deslocamento. Não somar Disneyland ou Zhujiajiao.
+- id: chengdu-east
+  cityId: chengdu
+  name:
+    default: Chengdudong (Chengdu East)
+    local: null
+  category: station
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: Chengdudong (Chengdu East)
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: null
+  notes: Nome informado no comprovante Trip.com. Endereço e acesso ainda não registrados.
+- id: chongqing-north
+  cityId: chongqing
+  name:
+    default: Chongqingbei (Chongqing North)
+    local: null
+  category: station
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: Chongqingbei (Chongqing North)
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: null
+  notes: Nome informado no comprovante Trip.com. Endereço e acesso ainda não registrados.
+- id: chongqing-east
+  cityId: chongqing
+  name:
+    default: Chongqing East
+    local: null
+  category: station
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: Chongqing East
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: null
+  notes: Nome informado no comprovante Trip.com. Endereço e acesso ainda não registrados.
+- id: zhangjiajie-west
+  cityId: zhangjiajie
+  name:
+    default: Zhangjiajiexi (Zhangjiajie West)
+    local: null
+  category: station
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: Zhangjiajiexi (Zhangjiajie West)
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: null
+  notes: Nome informado no comprovante Trip.com. Endereço e acesso ainda não registrados.
+- id: zhangjiajie-hehua
+  cityId: zhangjiajie
+  name:
+    default: Zhangjiajie Hehua International Airport
+    local: null
+  category: airport
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: Zhangjiajie Hehua International Airport
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: null
+  notes: Nome informado no comprovante Trip.com. Endereço e acesso ainda não registrados.
+- id: shanghai-pudong-airport
+  cityId: shanghai
+  name:
+    default: Shanghai Pudong International Airport
+    local: null
+  category: airport
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: Shanghai Pudong International Airport
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: null
+  notes: Nome informado no comprovante Trip.com. Endereço e acesso ainda não registrados.

@@ -3,26 +3,27 @@ cityId: shanghai
 regionId: china
 summary: Zhangjiajie → Shanghai e Bund
 status: planned
-notes: Quatro noites confirmadas no Novotel Shanghai Atlantis, com checkout em 18/01. Horário de
-  chegada ainda não definido; voo doméstico e passeios continuam planejados. Dia reservado a
-  checkout, malas, transfer e margem aeroportuária. Sem ingresso com horário rígido; Bund
-  somente se chegada real permitir.
+notes: Quatro noites confirmadas no Novotel Shanghai Atlantis, com checkout em 18/01. Voo HO1222
+  pago, emissão pendente; chegada a Pudong T2 às 13:25. Transfer ao hotel a definir; passeios
+  planejados.
 activities:
   - id: zhangjiajie-departure-buffer
     title: Checkout e buffer de saída para Shanghai
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Checkout Wyndham antes de 12h conforme reserva; combinar bagagens e transporte ao
-      aeroporto após definir bilhete, aeroporto, terminal e antecedência. Sem passeio com
-      ingresso rígido.
+    notes: Planejar checkout antecipado do Wyndham, bagagens e transfer para Hehua T2 antes do HO1222
+      das 11:20. Emissão pendente; horário de saída e antecedência a definir.
   - id: zhangjiajie-shanghai-flight
     title: Deslocamento Zhangjiajie → Shanghai
     type: flight
-    status: planned
+    status: confirmed
     transportId: zhangjiajie-shanghai-2027-01-14
-    notes: Voo doméstico é a proposta-base; aeroporto e horário ainda não definidos.
+    notes: Juneyao Airlines HO1222, Zhangjiajie Hehua T2 → Shanghai Pudong T2. Pagamento confirmado para
+      quatro viajantes; emissão pendente. Checkout antecipado do Wyndham e transfer a definir.
     timezone: Asia/Shanghai
+    time: 11:20
+    endTime: 13:25
   - id: shanghai-arrival-rest
     title: Transfer, check-in no Novotel e descanso
     type: free-time
