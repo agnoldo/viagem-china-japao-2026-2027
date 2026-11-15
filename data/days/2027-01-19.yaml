@@ -4,31 +4,42 @@ regionId: japan
 summary: Tokyo → Echigo-Yuzawa e check-in no Purpose Resort
 status: planned
 hotelId: echigo-yuzawa-resort
-notes: Duas noites confirmadas no Purpose Resort Echigo-Yuzawa Kura, de 19 a 21/01. Trem e chegada
-  ao hotel ainda sem horário definido.
+notes: Ueno 08:54 → Echigo-Yuzawa 10:20, Toki 309 planejado, sem bilhete. Meta de chegada ao Purpose
+  Resort às 11:00 para tentar early check-in; autorização e guarda de malas pendentes. Check-in
+  contratado permanece às 15:00.
 activities:
   - id: ueno-woo-checkout
     type: hotel
-    title: Checkout do Ueno Woo Hotel até as 11:00
+    title: Checkout antecipado do Ueno Woo para o Shinkansen
     hotelId: ueno-woo-hotel
     status: confirmed
-    time: 11:00
     timezone: Asia/Tokyo
-    notes: Horário limite, não uma saída agendada. Ajustar saída do hotel ao trem para Echigo-Yuzawa
-      quando estação e horário estiverem definidos.
+    notes: Limite contratado até 11:00, mas sair antes do trem das 08:54. Horário de saída, trajeto até
+      JR Ueno e antecedência a definir.
   - id: tokyo-echigo-yuzawa
     type: train
-    title: Tokyo → Echigo-Yuzawa
+    title: Ueno → Echigo-Yuzawa · Toki 309
     transportId: tokyo-echigo-yuzawa-2027-01-19
     status: planned
     timezone: Asia/Tokyo
-    notes: Joetsu Shinkansen; estação de embarque e horários a definir.
+    notes: Trem direto planejado, sem bilhete. Fonte JR East consultada; reconfirmar ao reservar.
+    time: 08:54
+    endTime: 10:20
+  - id: yuzawa-early-checkin-request
+    type: hotel
+    title: Meta de chegada e tentativa de early check-in no Purpose Resort
+    status: planned
+    time: 11:00
+    timezone: Asia/Tokyo
+    hotelId: echigo-yuzawa-resort
+    notes: Meta de chegada estimada, condicionada ao transfer. Pedir early check-in antecipadamente;
+      aceite e guarda de bagagem ainda pendentes. Se indisponível, check-in contratado a partir de
+      15:00.
   - id: resort-checkin
     type: hotel
     title: Check-in no Purpose Resort Echigo-Yuzawa Kura
     hotelId: echigo-yuzawa-resort
     status: confirmed
-    notes:
-      Disponível das 15:00 até meia-noite; não é chegada agendada. Avisar previamente o horário de
+    notes: Disponível das 15:00 até meia-noite; não é chegada agendada. Avisar previamente o horário de
       chegada. Apartamento de dois quartos, quatro camas, sem refeições.
     timezone: Asia/Tokyo

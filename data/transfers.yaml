@@ -1,1 +1,37 @@
-[]
+- id: ueno-shinjuku-2027-01-21
+  kind: metro
+  status: planned
+  from:
+    cityId: tokyo
+    placeId: ueno-station
+    date: 2027-01-21
+    time: null
+    timezone: Asia/Tokyo
+    terminal: null
+    station:
+      default: Ueno Station (JR)
+      local: 上野駅
+  to:
+    cityId: tokyo
+    placeId: shinjuku-station
+    date: 2027-01-21
+    time: null
+    timezone: Asia/Tokyo
+    terminal: null
+    station:
+      default: Shinjuku Station (JR)
+      local: 新宿駅
+  bookingReferenceHint: null
+  durationMinutes: 65
+  safetyBufferMinutes: 20
+  notes: "Conexão urbana estimada em 65 min, mais 20 min de margem de planejamento. Janela total entre
+    trens: 09:57–11:34 (97 min). Inclui saída do Shinkansen, caminhada JR Ueno → Ueno-okachimachi
+    (上野御徒町, E09), Oedo via Iidabashi → Shinjuku-nishiguchi (新宿西口, E01) e caminhada até JR Shinjuku.
+    Percurso de metrô em torno de 17 min; duração total é estimativa para quatro pessoas com malas,
+    não horário de serviço. Fonte da rede: https://www.kotsu.metro.tokyo.jp/eng/subway_stations/"
+  offlineInstructions: Ao desembarcar em Ueno às 09:57, seguir sem parada longa até Ueno-okachimachi
+    (E09). Oedo no sentido Hongo-sanchome / Iidabashi / Tochomae, descendo em Shinjuku-nishiguchi
+    (E01). Seguir placas JR Shinjuku e confirmar plataforma do Fuji Excursion 93 das 11:34. Meta de
+    plataforma às 11:10; reservar tempo para elevadores, espera e orientação. Horários do metrô e
+    caminhos acessíveis a reconfirmar. Em atraso relevante ou interrupção, consultar equipe JR antes
+    de perder a conexão e reorganizar o bilhete seguinte.

@@ -107,7 +107,7 @@ test('reabre sem rede e navega por todos os dias e cidades registrados', async (
     const row = reopened.locator(`a[href="#/trecho/${route.id}"]`);
     await expect(row).toContainText(route.reservationStatus!);
     await expect(row).toContainText(route.from.time!);
-    await expect(row).not.toContainText('Planejado');
+    await expect(row.locator('.status')).toHaveCount(0);
   }
   for (const route of content.trains.filter((t) => t.from.timezone === 'Asia/Shanghai')) {
     await reopened.goto(base + `#/trecho/${route.id}`);
@@ -116,6 +116,12 @@ test('reabre sem rede e navega por todos os dias e cidades registrados', async (
     await expect(reopened.locator('body')).toContainText(/emissão pendente/i);
     await expect(reopened.locator('.status-planned')).toBeVisible();
   }
+  await reopened.goto(base + '#/trecho/ueno-shinjuku-2027-01-21');
+  await expect(reopened.locator('body')).toContainText('Ueno-okachimachi');
+  await expect(reopened.locator('body')).toContainText('Shinjuku-nishiguchi');
+  await reopened.goto(base + '#/hoje/2027-01-21');
+  await expect(reopened.locator('body')).toContainText('Fuji Excursion 93');
+  await expect(reopened.locator('body')).toContainText('13:31');
   await reopened.goto(base + '#/trecho/zhangjiajie-shanghai-2027-01-14');
   await expect(reopened.locator('body')).toContainText('HO1222');
   await expect(reopened.locator('body')).toContainText(/emissão pendente/i);

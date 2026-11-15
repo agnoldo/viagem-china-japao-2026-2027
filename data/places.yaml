@@ -1958,3 +1958,99 @@
   mapLinks: {}
   officialUrl: null
   notes: Nome informado no comprovante Trip.com. Endereço e acesso ainda não registrados.
+- id: ueno-station
+  cityId: tokyo
+  name:
+    default: Ueno Station (JR)
+    local: 上野駅
+  category: station
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 上野駅
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: https://timetables.jreast.co.jp/en/2611/train/050/052391.html
+  notes: Estação do plano ferroviário de janeiro. Endereço e coordenadas ainda não registrados;
+    confirmar acesso, elevadores e plataforma no dia.
+- id: shinjuku-station
+  cityId: tokyo
+  name:
+    default: Shinjuku Station (JR)
+    local: 新宿駅
+  category: station
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 新宿駅
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: https://www.fujikyu-railway.jp/news/info.php?no=829
+  notes: Estação do plano ferroviário de janeiro. Endereço e coordenadas ainda não registrados;
+    confirmar acesso, elevadores e plataforma no dia.
+- id: kawaguchiko-station
+  cityId: fujikawaguchiko
+  name:
+    default: Kawaguchiko Station
+    local: 河口湖駅
+  category: station
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 河口湖駅
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  officialUrl: https://www.fujikyu-railway.jp/news/info.php?no=829
+  notes: Estação do plano ferroviário de janeiro. Endereço e coordenadas ainda não registrados;
+    confirmar acesso, elevadores e plataforma no dia.

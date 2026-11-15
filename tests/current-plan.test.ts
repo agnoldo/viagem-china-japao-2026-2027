@@ -94,7 +94,7 @@ describe('plano atual com dados incompletos', () => {
       content.days
         .find((d) => d.date === '2027-01-19')!
         .activities.find((a) => a.hotelId === hotel.id)!.time,
-    ).toBe('11:00');
+    ).toBeUndefined();
     const invalid = structuredClone(content);
     invalid.hotels.find((h) => h.id === hotel.id)!.checkInUntil = '14:00';
     expect(() => validateContent(invalid)).toThrow(/Janela de check-in/);
@@ -114,14 +114,28 @@ describe('plano atual com dados incompletos', () => {
     expect(flight.to.terminal).toBeNull();
     expect(flight.travelerIds).toHaveLength(4);
   });
-  it('não preenche estação de Tokyo nem antecipa trem para o dia 18', () => {
+  it('planeja embarque em Ueno no dia 19 sem antecipar a reserva', () => {
     const train = content.trains[0];
     expect(train.from.date).toBe('2027-01-19');
-    expect(train.from.placeId).toBeNull();
-    expect(train.from.station).toBeNull();
+    expect(train.from.placeId).toBe('ueno-station');
+    expect(train.from.station?.local).toBe('上野駅');
+    expect(train.from.time).toBe('08:54');
+    expect(train.to.time).toBe('10:20');
+    expect(train.status).toBe('planned');
     expect(train.service?.line).toBe('Joetsu Shinkansen');
     expect(train.to.placeId).toBe('echigo-yuzawa-station');
     expect(train.recommendedArrivalMinutes).toBeNull();
+    const onward = content.trains.filter((t) => t.from.date === '2027-01-21');
+    expect(onward.map((t) => [t.trainNumber, t.from.time, t.to.time, t.status])).toEqual([
+      ['Toki 308', '08:43', '09:57', 'planned'],
+      ['Fuji Excursion 93', '11:34', '13:31', 'planned'],
+    ]);
+    expect(content.transfers[0]).toMatchObject({ durationMinutes: 65, safetyBufferMinutes: 20 });
+    const early = content.days
+      .find((d) => d.date === '2027-01-19')!
+      .activities.find((a) => a.id === 'yuzawa-early-checkin-request')!;
+    expect(early).toMatchObject({ time: '11:00', status: 'planned' });
+    expect(content.hotels.find((h) => h.id === 'echigo-yuzawa-resort')!.checkIn).toBe('15:00');
   });
   it('associa somente as noites reservadas em Yuzawa e Kawaguchiko, preservando retorno a Tokyo', () => {
     const snow = content.hotels.find((h) => h.id === 'echigo-yuzawa-resort')!;
@@ -221,7 +235,7 @@ describe('plano atual com dados incompletos', () => {
       expect(alternative.options.every((option) => option.status === 'optional')).toBe(true);
       expect(content.days.some((day) => day.alternativeId === alternative.id)).toBe(true);
     }
-    expect(content.transfers).toEqual([]);
+    expect(content.transfers.map((t) => t.id)).toEqual(['ueno-shinjuku-2027-01-21']);
     expect(
       [...content.flights, ...content.trains, ...content.hotels].some(
         (v) => v.status === 'example',
