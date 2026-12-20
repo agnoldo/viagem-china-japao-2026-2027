@@ -345,7 +345,6 @@ describe('plano atual com dados incompletos', () => {
   });
   it('mantém opções como opções e permite mapas chineses sem inventar endereços ou coordenadas', () => {
     for (const id of [
-      'leshan-option',
       'chongqing-elsewhere',
       '2027-01-07-sanxingdui',
       'shanghai-east-museum-option',

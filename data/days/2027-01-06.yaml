@@ -1,83 +1,68 @@
 date: 2027-01-06
 cityId: chengdu
 regionId: china
-summary: 'Chengdu: Dujiangyan; Leshan como alternativa'
-status: planned
-notes: Trocado com os pandas em 20/12/2026, a pedido da família; dia 05 é leve e o passeio que
-  mais depende do clima fica antes, com 07/01 de reserva (destrocar se chover). Plano principal Dujiangyan. Horários de visita abaixo são referências flexíveis, não
-  reservas; reconfirmar funcionamento e trens de ida/volta. Leshan substitui o dia inteiro;
-  centro de Chengdu é alternativa leve. Levar casaco quente, gorro e luvas. Não incluir Jinsha.
+summary: 'Chengdu: excursão reservada a Dujiangyan, Panda Valley e Nanqiao'
+status: confirmed
+notes: 'Pacote reservado pela família na Trip.com em 20/12/2026 (produto 49509530), grupo pequeno
+  de até 8 pessoas em van, com busca e entrega na porta do Kaiman e ingressos incluídos, sem
+  necessidade de reserva própria. Inclui, segundo a página, Dujiangyan com guia, Panda Valley,
+  Yangtianwo, cidade antiga de Guanxian, livraria Zhongshuge, ópera de Sichuan e as luzes azuis
+  de Nanqiao, opção para estrangeiros. A ordem e os horários são do guia; horário de volta não
+  informado, provavelmente depois das 20h por causa das luzes. Cancelamento grátis até 19h da
+  véspera. Conferir a notificação de viagem no app na véspera, pois o horário de busca pode
+  mudar. https://www.trip.com/things-to-do/detail/49509530/'
 activities:
-  - id: dujiangyan-outbound
-    title: Trem de Xipu para Dujiangyan
-    type: train
-    status: planned
+  - id: dujiangyan-tour-pickup
+    title: Busca da excursão no Kaiman
+    type: transfer
+    status: confirmed
+    time: 07:50
     timezone: Asia/Shanghai
-    notes: 'Proposta: partir da estação Xipu, cerca de 25 min de trem conforme serviço; conferir
-      estação de chegada, número, horário e compra no 12306/Trip.com. Reservar trajeto
-      hotel–Xipu, antecedência e transfer local. https://www.12306.cn/'
+    notes:
+      Busca na porta do hotel às 07:50, excursão compartilhada; o horário pode mudar, conferir a
+      notificação no app da Trip.com. Levar passaportes, casaco, gorro, luvas e lanche.
   - id: 2027-01-06-dujiangyan
-    title: Sistema de irrigação de Dujiangyan
+    title: Sistema de irrigação de Dujiangyan, com guia
     type: attraction
-    status: planned
+    status: confirmed
     timezone: Asia/Shanghai
     placeId: dujiangyan-irrigation
-    notes: Visita pela manhã; fechamento de referência às 18:00, a confirmar para janeiro.
-  - id: 2027-01-06-erwang
-    title: Erwang Temple, se houver margem
+    notes: Incluído no pacote, com guia e ingresso. Pontos clássicos, Baopingkou, Yuzui e a ponte
+      suspensa Anlan; o roteiro exato é do guia.
+  - id: 2027-01-06-panda-valley
+    title: Panda Valley de Dujiangyan
     type: attraction
-    status: optional
+    status: confirmed
     timezone: Asia/Shanghai
-    placeId: dujiangyan-erwang-temple
-    notes: Dentro do circuito de irrigação, conforme acesso e condições de inverno.
-  - id: dujiangyan-lunch
-    title: Almoço na área histórica
-    type: meal
-    status: planned
-    timezone: Asia/Shanghai
-    notes: ''
+    notes:
+      Incluído no pacote. Centro de pandas em área de montanha perto de Dujiangyan, com recintos
+      grandes e menos lotado que a base de Chengdu; substitui a visita aos pandas de 07/01.
   - id: 2027-01-06-zhongshuge
-    title: Dujiangyan Zhongshuge
+    title: Livraria Zhongshuge e cidade antiga de Guanxian
     type: attraction
-    status: planned
+    status: confirmed
     timezone: Asia/Shanghai
     placeId: dujiangyan-zhongshuge
-    notes: Parada por volta de 14:30; abertura de referência 10:00–21:00, confirmar.
-  - id: dujiangyan-old-town
-    title: Passeio no centro antigo de Dujiangyan
-    type: walk
-    status: planned
+    notes:
+      Incluídos no pacote, junto com a praça Yangtianwo; refeições provavelmente por conta própria,
+      conferir no voucher.
+  - id: 2027-01-06-sichuan-opera
+    title: Ópera de Sichuan
+    type: attraction
+    status: confirmed
     timezone: Asia/Shanghai
-    placeId: dujiangyan-irrigation
-    notes: Ajustar ao frio e ao deslocamento para Nanqiao.
+    notes: Incluída no pacote; a troca de máscaras (变脸) é o número que os meninos não podem perder.
   - id: 2027-01-06-nanqiao
-    title: 'Nanqiao: luzes azuis ao anoitecer'
+    title: 'Nanqiao: luzes azuis'
     type: walk
-    status: planned
+    status: confirmed
     timezone: Asia/Shanghai
     placeId: dujiangyan-nanqiao
-    notes: Referência por volta de 17:30, acendimento ao anoitecer até 22:00 a confirmar. Evitar
-      noite com chuva forte; preservar trem de retorno.
-  - id: dujiangyan-return
-    title: Retorno a Chengdu com margem para o último trem
-    type: train
-    status: planned
+    notes: Incluída no pacote. As luzes costumam acender por volta de 19:30.
+  - id: dujiangyan-tour-dropoff
+    title: Volta ao Kaiman com a van
+    type: transfer
+    status: confirmed
     timezone: Asia/Shanghai
-    notes: Buscar retorno até cerca de 20:30; últimos trens por volta de 21:00 são apenas referência
-      informada. Estações, número, horários e bilhetes de ida/volta a confirmar no
-      12306/Trip.com; não contar com último serviço sem emissão.
-  - id: leshan-option
-    title: Buda Gigante de Leshan
-    type: attraction
-    status: optional
-    timezone: Asia/Shanghai
-    placeId: leshan-buddha
-    notes: Alternativa de dia inteiro, substitui Dujiangyan e Nanqiao; nunca combinar.
-  - id: chengdu-flexible-afternoon
-    title: 'Centro de Chengdu: alternativa leve para o dia'
-    type: free-time
-    status: optional
-    timezone: Asia/Shanghai
-    notes: Substitui o bate-volta caso clima, bilhetes ou disposição não permitam.
+    notes: Entrega na porta do hotel; horário não informado. Sem compromisso cedo em 07/01.
 hotelId: chengdu-hotel
-alternativeId: chengdu-jan06-day
