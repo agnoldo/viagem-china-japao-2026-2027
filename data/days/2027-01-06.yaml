@@ -9,63 +9,103 @@ notes: Trocado com os pandas em 20/12/2026, a pedido da família; dia 05 é leve
   centro de Chengdu é alternativa leve. Levar casaco quente, gorro e luvas. Não incluir Jinsha.
 activities:
   - id: dujiangyan-outbound
-    title: Trem de Xipu para Dujiangyan
+    title: Metrô até Xipu e trem para Lidui Park
     type: train
     status: planned
+    time: 07:30
+    endTime: 09:30
     timezone: Asia/Shanghai
-    notes: 'Proposta: partir da estação Xipu, cerca de 25 min de trem conforme serviço; conferir
-      estação de chegada, número, horário e compra no 12306/Trip.com. Reservar trajeto
-      hotel–Xipu, antecedência e transfer local. https://www.12306.cn/'
+    notes: 'Sair do Kaiman às 07:30, metrô Linha 2 de Chunxi Road até Xipu, sem baldeação, cerca de
+      45–50 min e poucos yuan. Em Xipu, trem intermunicipal até Lidui Park (离堆公园), cerca de
+      25–30 min, ¥10 por pessoa na 2ª classe; mirar um trem por volta de 08:30–09:00. Descer em
+      Lidui Park, não em Dujiangyan, que fica mais longe da área histórica. Bilhetes nominais com
+      passaporte no app Trip.com ou 12306; vendas abrem cerca de 15 dias antes, perto de 22/12.
+      Horários exatos a conferir na compra. https://www.trip.com/blog/dujiangyan-travel-guide'
+  - id: dujiangyan-walk-to-gate
+    title: Caminhada pela cidade antiga até o Portão Sul
+    type: walk
+    status: planned
+    time: 09:30
+    endTime: 09:45
+    timezone: Asia/Shanghai
+    placeId: dujiangyan-nanqiao
+    notes:
+      Saída D da estação Lidui Park, praça Yangtianwo, cidade antiga de Guanxian, ponte Nanqiao e
+      Portão Sul do parque, cerca de 10–15 min a pé (500 m a 1,8 km conforme a fonte). Táxi ou DiDi
+      leva cerca de 5 min se estiver frio ou chovendo.
   - id: 2027-01-06-dujiangyan
     title: Sistema de irrigação de Dujiangyan
     type: attraction
     status: planned
+    time: 09:45
+    endTime: 13:00
     timezone: Asia/Shanghai
     placeId: dujiangyan-irrigation
-    notes: Visita pela manhã; fechamento de referência às 18:00, a confirmar para janeiro.
+    notes: 'Ingresso nominal com horário, comprar online com passaporte (Trip.com). Inverno, de
+      01/11 a 15/03, cerca de ¥60 adulto e ¥30 para 6–18 anos; em janeiro abre 08:00–17:00 segundo
+      o guia da Trip.com (outra fonte diz 09:00–17:30), conferir na compra. Rota sugerida, cerca
+      de 3 h, Portão Sul e parque Lidui → Baopingkou (boca da garrafa, onde o canal entra na
+      planície) → ônibus turístico de Beiting até Yuzui, o dique em forma de bico de peixe que
+      divide o rio (¥10 só ida) → ponte suspensa Anlan → Templo Erwang. Escada rolante de
+      Buyunlang (¥20) é opcional. Voltar a pé pela margem ou de ônibus turístico até a cidade
+      antiga.'
   - id: 2027-01-06-erwang
-    title: Erwang Temple, se houver margem
+    title: Templo Erwang, no fim do circuito
     type: attraction
     status: optional
     timezone: Asia/Shanghai
     placeId: dujiangyan-erwang-temple
-    notes: Dentro do circuito de irrigação, conforme acesso e condições de inverno.
+    notes: Dentro do circuito, perto da ponte Anlan; muitos degraus. Pular se o frio ou o cansaço
+      apertarem.
   - id: dujiangyan-lunch
-    title: Almoço na área histórica
+    title: Almoço na cidade antiga de Guanxian
     type: meal
     status: planned
+    time: 13:00
+    endTime: 14:30
     timezone: Asia/Shanghai
-    notes: ''
+    notes: Rua Oeste (西街), que sai da ponte Nanqiao, tem casas de chá e comida de rua de Sichuan.
   - id: 2027-01-06-zhongshuge
-    title: Dujiangyan Zhongshuge
+    title: Livraria Zhongshuge
     type: attraction
     status: planned
+    time: 14:45
+    endTime: 15:45
     timezone: Asia/Shanghai
     placeId: dujiangyan-zhongshuge
-    notes: Parada por volta de 14:30; abertura de referência 10:00–21:00, confirmar.
+    notes: Fica no shopping Rongchuanmao, na Zhizhen Road, fora da cidade antiga; táxi ou DiDi de
+      cerca de 10 min. Entrada grátis, 10:00–21:00. Teto espelhado e estantes em espiral, boa para
+      fotos.
   - id: dujiangyan-old-town
-    title: Passeio no centro antigo de Dujiangyan
+    title: Cidade antiga, chá e jantar cedo
     type: walk
     status: planned
+    time: 16:00
+    endTime: 19:15
     timezone: Asia/Shanghai
     placeId: dujiangyan-irrigation
-    notes: Ajustar ao frio e ao deslocamento para Nanqiao.
+    notes: Voltar de táxi à cidade antiga, descansar numa casa de chá e jantar por volta de 18:00.
+      Escurece perto de 18:20, mas as luzes azuis da ponte só acendem por volta de 19:30.
   - id: 2027-01-06-nanqiao
-    title: 'Nanqiao: luzes azuis ao anoitecer'
+    title: 'Nanqiao: luzes azuis'
     type: walk
     status: planned
+    time: 19:30
+    endTime: 20:00
     timezone: Asia/Shanghai
     placeId: dujiangyan-nanqiao
-    notes: Referência por volta de 17:30, acendimento ao anoitecer até 22:00 a confirmar. Evitar
-      noite com chuva forte; preservar trem de retorno.
+    notes: Luzes acendem por volta de 19:30 e ficam até cerca de 23:00, segundo o guia da Trip.com.
+      Meia hora basta. Com chuva forte, pular e pegar um trem mais cedo.
   - id: dujiangyan-return
-    title: Retorno a Chengdu com margem para o último trem
+    title: Trem de volta Lidui Park → Xipu e metrô ao hotel
     type: train
     status: planned
+    time: 20:15
     timezone: Asia/Shanghai
-    notes: Buscar retorno até cerca de 20:30; últimos trens por volta de 21:00 são apenas referência
-      informada. Estações, número, horários e bilhetes de ida/volta a confirmar no
-      12306/Trip.com; não contar com último serviço sem emissão.
+    notes: Caminhar 10–15 min até a estação e pegar trem por volta de 20:15–20:45; chegada ao Kaiman
+      perto de 22:00. Último trem de Lidui Park por volta de 21:55 segundo uma fonte, outras falam
+      em 21:00–21:30; comprar a volta junto com a ida e não contar com o último. Dormir cedo, pois
+      07/01 começa às 07:15 para os pandas.
   - id: leshan-option
     title: Buda Gigante de Leshan
     type: attraction

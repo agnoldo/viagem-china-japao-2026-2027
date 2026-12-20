@@ -206,3 +206,6 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   ids com data renomeados.
 - Pandas em 07/01: pedido em lista de espera na Trip.com (2 adultos + 2 estudantes, manhã), resultado até
   25/12; status mantido como planned até a emissão. Localizador não publicado.
+- 06/01 Dujiangyan detalhado com horários: metrô Linha 2 até Xipu, trem até Lidui Park, rota no parque,
+  Zhongshuge, cidade antiga, Nanqiao às 19:30 e volta por volta de 20:15–20:45. Fontes: guia da Trip.com
+  (14/12/2026), chinatrain12306, travelchinaguide.
