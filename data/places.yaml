@@ -263,10 +263,9 @@
   description: 'O palácio dos imperadores da China por quase 500 anos (1420–1912), com cerca de 980 prédios. Pessoas comuns eram proibidas de entrar, daí o nome. Vale reparar nos telhados amarelos (cor reservada ao imperador) e nos bichinhos de cerâmica nas pontas dos telhados: quanto mais bichos, mais importante o prédio.'
   officialUrl: https://www.dpm.org.cn/
   notes: 'Quatro reservas nominais oficiais, com os passaportes usados na compra.
-    Janela de referência para 01/01: 25/12/2026 às 20:00 em Beijing (09:00 de
-    Brasília); confirmar calendário de Ano-Novo 2027 e disponibilidade para os
-    quatro. Se não houver vagas, trocar com Templo do Céu em 01/01 e tentar
-    Cidade Proibida em 03/01. https://ticket.dpm.org.cn/subject_booking/'
+    Plano em 02/01, venda a partir de 26/12/2026 às 20:00 em Beijing (09:00 de
+    Brasília); se não houver vagas, tentar 03/01 em 27/12 e trocar com o
+    Palácio de Verão. Fecha às segundas. https://ticket.dpm.org.cn/subject_booking/'
 - id: great-wall-mutianyu
   cityId: beijing
   name:
@@ -298,7 +297,7 @@
   mapLinks: {}
   description: 'Trecho restaurado da Grande Muralha em montanhas cobertas de floresta, mais tranquilo que Badaling. Sobe-se de teleférico ou chairlift e, quando funciona, desce-se num tobogã de metal serpenteando pela encosta. As torres de vigia têm vista para quilômetros de muralha.'
   officialUrl: https://en.mutianyugreatwall.com/
-  notes: Principal em 04/01 (segunda), troca com 02/01 conforme previsão. Transporte
+  notes: Principal em 04/01 (segunda), troca com 03/01 conforme previsão. Transporte
     privado para quatro ainda não contratado; confirmar ingresso, clima e
     operação. Neve, gelo, vento ou baixa visibilidade podem impedir visita.
 - id: temple-of-heaven
@@ -1240,8 +1239,7 @@
   mapLinks: {}
   description: 'Rua comercial antiga ao sul da Praça da Paz Celestial, com lojas centenárias de chá, seda e sapatos de pano e um bondinho turístico. Bom lugar para provar lanches de Beijing e ver como era o comércio antigo.'
   officialUrl: null
-  notes:
-    Caminhada de 03/01 depois do Templo do Céu; Shichahai opcional no fim da tarde pela Linha 8.
+  notes: Opcional em 01/01, depois do Templo do Céu, se houver energia.
     Caminhada conforme frio e disposição.
 - id: beijing-summer-palace
   cityId: beijing
@@ -1274,7 +1272,7 @@
   mapLinks: {}
   description: 'Jardim imperial de verão às margens do Lago Kunming, com o Longo Corredor de 728 m todo pintado à mão e um barco de mármore que nunca navegou. No inverno o lago costuma congelar e vira pista de patinação e trenó no gelo, quando liberada.'
   officialUrl: null
-  notes: Plano de 02/01; troca de dia com Mutianyu conforme previsão. Confirmar
+  notes: Plano de 03/01; troca de dia com Mutianyu conforme previsão. Confirmar
     abertura, ingressos e gelo.
 - id: dujiangyan-irrigation
   cityId: chengdu

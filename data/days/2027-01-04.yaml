@@ -4,11 +4,11 @@ regionId: china
 summary: 'Beijing: Mutianyu como plano principal'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: 'Segunda-feira, primeiro dia útil após o feriado de Ano-Novo: menos público que no sábado
-  02/01. Cidade Proibida e vários museus fecham às segundas; Mutianyu abre todos os dias
+notes: 'Segunda-feira, primeiro dia útil após o feriado de Ano-Novo: menos público que no domingo
+  03/01. Cidade Proibida e vários museus fecham às segundas; Mutianyu abre todos os dias
   (inverno, 16/11–15/03: 08:00–17:30, venda até 16:30, segundo o site oficial). Sair do hotel
   por volta das 08:00, cerca de 1h30 de estrada. Voltar até 15:00–15:30 para escapar do pico das
-  17h–19h e preparar o voo cedo de 05/01. Se a previsão for ruim, trocar com 02/01.'
+  17h–19h e preparar o voo cedo de 05/01. Se a previsão for ruim, trocar com 03/01.'
 activities:
   - id: mutianyu-private-transfer
     title: Carro privado Trip.com para Mutianyu (reservado)
@@ -30,7 +30,7 @@ activities:
     placeId: great-wall-mutianyu
     notes: 'Ingresso nominal com passaporte. Teleférico ou chairlift: cerca de ¥100 só ida e ¥140
       ida e volta por pessoa; tobogã depende de operação no inverno. Condicionado a clima e
-      operação; com neve, gelo, vento forte ou baixa visibilidade, usar 02/01 se ainda houver
+      operação; com neve, gelo, vento forte ou baixa visibilidade, usar 03/01 se ainda houver
       tempo de trocar. https://en.mutianyugreatwall.com/'
   - id: beijing-flight-prep
     title: Preparar checkout antecipado e transfer para PEK T2

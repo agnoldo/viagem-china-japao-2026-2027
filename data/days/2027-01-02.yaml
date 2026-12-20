@@ -1,30 +1,49 @@
 date: 2027-01-02
 cityId: beijing
 regionId: china
-summary: 'Beijing: Summer Palace; troca com Mutianyu conforme previsão'
+summary: 'Beijing: Cidade Proibida, Jingshan e Shichahai opcional'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: 'Sábado dentro do feriado de Ano-Novo (01–03/01/2027, sem dia de trabalho compensatório),
-  com mais público local. Mutianyu passou para segunda 04/01, dia útil e com menos gente; a
-  Cidade Proibida fecha às segundas, então 04/01 é o dia natural para a excursão longa. Decidir
-  em 31/12 ou 01/01 pela previsão: se 04/01 tiver vento forte, neve ou gelo e 02/01 estiver
-  melhor, trocar os dois dias inteiros (Summer Palace abre às segundas). Não visitar Mutianyu
-  duas vezes. Feriado: https://www.gov.cn/zhengce/content/202611/content_7085101.htm'
+notes: 'Sábado dentro do feriado de Ano-Novo (01–03/01/2027, sem dia de trabalho compensatório).
+  Os três lugares ficam lado a lado e se faz tudo a pé. Ir de metrô Linha 1 até Tiananmen East
+  ou de táxi até o portão sul (Meridian Gate); a saída é pelo portão norte, de frente para
+  Jingshan. Feriado: https://www.gov.cn/zhengce/content/202611/content_7085101.htm'
 activities:
-  - id: 2027-01-02-summer-palace
-    title: Summer Palace / Palácio de Verão
+  - id: 2027-01-02-forbidden-city
+    title: Palace Museum / Cidade Proibida
     type: attraction
     status: planned
+    time: 08:30
+    endTime: 12:30
     timezone: Asia/Shanghai
-    placeId: beijing-summer-palace
-    notes: Chegar cedo por causa do feriado. Lago Kunming pode estar congelado; patinação só se
-      estiver aberta oficialmente. Confirmar ingresso nominal e abertura de inverno.
-  - id: 2027-01-02-mutianyu-swap
-    title: 'Mutianyu: troca com 04/01 se a previsão pedir'
-    type: attraction
+    placeId: forbidden-city
+    notes: 'Pedido feito pela família na Trip.com em 20/12/2026, sessão da manhã de 02/01, dois
+      adultos e dois estudantes, ingresso com Treasure Hall e Clock Hall. Status na Trip.com,
+      "Confirming"; a Trip.com tenta comprar quando a venda oficial abrir (26/12/2026, 20:00 de
+      Beijing, 09:00 de Brasília) e informa o resultado até 18:30 de 01/01/2027, no máximo.
+      Ainda não é ingresso emitido; conferir o app logo depois de 26/12. Se falhar, tentar 03/01
+      em 27/12 no mesmo horário e trocar este dia com o Palácio de Verão. Entrada nominal com os
+      quatro passaportes usados na compra. Número da reserva fica só no app. Fecha às segundas.
+      https://ticket.dpm.org.cn/subject_booking/'
+  - id: 2027-01-02-jingshan
+    title: Jingshan após a Cidade Proibida
+    type: walk
+    status: planned
+    timezone: Asia/Shanghai
+    placeId: beijing-jingshan
+    notes:
+      Saída norte da Cidade Proibida, atravessar a rua e subir o morro (cerca de 20 min) para a vista
+      dos telhados dourados. Ingresso de poucos yuan.
+  - id: 2027-01-02-shichahai
+    title: 'Shichahai: lagos, hutongs e patinação no gelo'
+    type: walk
     status: optional
     timezone: Asia/Shanghai
-    placeId: great-wall-mutianyu
-    notes: Somente se 04/01 tiver previsão ruim e 02/01 estiver melhor. Nesse caso, Summer Palace
-      vai para 04/01 e o transporte privado é remarcado (as opções abaixo permitem cancelar sem
-      custo com 24 h ou mais de antecedência).
+    placeId: beijing-shichahai
+    notes:
+      'Opcional, no fim da tarde, se houver energia. De Jingshan, cerca de 15 min a pé até o lago
+      Qianhai (saída norte do parque). Passeio gratuito pelos lagos Qianhai e Houhai, ponte Yinding e vielas como
+      Yandai Xiejie. Patinação no gelo depende do lago congelar; em 2026 a pista de Houhai só
+      abriu em 20/01 (08:00–17:00; área geral ¥100 por pessoa, área de velocidade ¥40 em fim de
+      semana), então no início de janeiro pode não haver pista. Conferir no dia.
+      https://english.beijing.gov.cn/consuminginbeijing/onlyinbeijing/iceandsnow/updatesoficeandsnow/202601/t20260122_4455415.html'
