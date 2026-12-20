@@ -12,8 +12,9 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Planejar checkout antecipado do Wyndham, bagagens e transfer para Hehua T2 antes do HO1222
-      das 11:20. Emissão pendente; horário de saída e antecedência a definir.
+    notes: Sugestão, checkout às 08:00 e carro (DiDi de 6 lugares, táxi ou o mesmo motorista de
+      11/01) às 08:15 para Hehua T2, cerca de 1 h, chegando por volta de 09:20 para o HO1222 das
+      11:20. Emissão pendente; conferir antecedência no bilhete.
   - id: zhangjiajie-shanghai-flight
     title: Deslocamento Zhangjiajie → Shanghai
     type: flight
@@ -29,7 +30,10 @@ activities:
     type: free-time
     status: planned
     timezone: Asia/Shanghai
-    notes: Reservar margem de chegada e malas antes de considerar Bund.
+    notes: 'Reservar margem de chegada e malas antes de considerar Bund. De Pudong T2 ao Novotel
+      (728 Pudong Avenue), DiDi ou táxi cerca de ¥140–260 e 50–70 min. Alternativa, Maglev até
+      Longyang Road (¥50, ou ¥40 com cartão de embarque do dia no balcão) e metrô, com
+      baldeação. https://chinafortravelers.com/guides/pvg-airport-guide/'
   - id: 2027-01-14-shanghai-bund
     title: Bund e skyline de Pudong
     type: attraction

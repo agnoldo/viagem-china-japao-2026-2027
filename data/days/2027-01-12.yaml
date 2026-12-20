@@ -7,6 +7,12 @@ notes: Dia inteiro de mirantes no alto, cerca de 7–8 horas. Reservar o dia de 
   visibilidade para este circuito; pode trocar com 13/01 conforme clima e disponibilidade dos
   ingressos. Confirmar horários de inverno e últimos transportes internos. Golden Whip Stream
   curto substitui o circuito de altitude em caso de mau tempo; não é complemento obrigatório.
+  Revisão de 20/12/2026, ingresso de 4 dias ¥240 com ônibus internos, Bailong ¥65 por trecho e
+  teleférico Tianzi ¥72 por trecho; cada entrada exige reserva de portão e horário com
+  passaporte. Atenção, em 2026 o teleférico Tianzi parou para manutenção anual de 05 a
+  16/01; se 2027 repetir, comprar Bailong ida e volta e ligar Yuanjiajie e Tianzi pelos ônibus
+  internos. Parque abre 07:30 e fecha por volta de 17:00 no inverno.
+  https://chinasurvivalkit.com/blog/zhangjiajie-national-forest-park-tickets
 activities:
   - id: 2027-01-12-wulingyuan-yuanjiajie
     title: Entrada leste, Bailong e Yuanjiajie
@@ -36,7 +42,8 @@ activities:
     timezone: Asia/Shanghai
     notes: Mirantes da região de He Long Park → teleférico Tianzi para descer → ônibus interno →
       entrada leste. Sem acrescentar Yangjiajie. Confirmar inclusão e operação do teleférico,
-      com margem para último ônibus.
+      com margem para último ônibus. Se o Tianzi estiver em manutenção, voltar de ônibus
+      interno até Bailong e descer pelo elevador.
     placeId: wulingyuan-tianzi
   - id: 2027-01-13-golden-whip
     title: 'Golden Whip Stream: alternativa de baixa altitude'

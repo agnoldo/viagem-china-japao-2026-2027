@@ -37,7 +37,9 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Após pouso às 14:40; transporte para quatro a definir.
+    notes: Não reservado. Após pouso às 14:40, carro DiDi de 6 lugares (六座) ou táxi da fila
+      oficial do T1 até o Kaiman em Taikoo Li, cerca de 20 km e 40 min conforme trânsito.
+      Metrô é mais barato, mas exige baldeação com malas. Conferir preço no app.
   - id: chengdu-hotel-checkin
     title: Check-in no Kaiman Top Floor High Altitude Hotel
     type: hotel

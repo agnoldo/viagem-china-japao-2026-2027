@@ -13,8 +13,9 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Checkout antecipado do Novotel e transfer para Pudong a definir, com chegada ao aeroporto até
-      10:00 para o MU521 das 12:00. Terminal não informado.
+    notes: Sugestão, checkout às 07:45 e DiDi de 6 lugares ou táxi às 08:00 para Pudong (50–70
+      min, cerca de ¥140–260), chegando por volta de 09:10, antes do limite de 10:00 do MU521 das
+      12:00. Segunda de manhã tem trânsito. Terminal não informado; conferir na China Eastern.
   - id: arrive-tokyo
     type: flight
     title: Shanghai → Tokyo
