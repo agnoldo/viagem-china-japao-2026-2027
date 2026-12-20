@@ -190,3 +190,14 @@ Revisão de transportes em 20/12/2026, após a família informar bagagem leve (m
 Descrições para a família em 20/12/2026: campo opcional `description` nos locais, exibido como "Sobre" no programa do dia, no cartão da próxima atividade e na página do local. 50 locais descritos, 11 locais japoneses novos ligados às atividades de 20, 22, 25 e 26/01, e links oficiais conferidos para Shibuya Sky e teamLab Planets. Teste novo exige descrição em toda atração ligada a local. Verificado em Chromium 390 px; não verificado em iPhone físico.
 
 Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (fonte oficial de Beijing), fechamento dos salões às segundas desde 01/09/2026, Shichahai opcional pela Linha 8 com aviso de que a pista de gelo abriu só em 20/01 em 2026. Qianmen continua em 03/01, não em 04/01.
+
+## 2026-12-20 — serviços de apoio em Zhangjiajie
+
+- Pesquisa no GetYourGuide (páginas lidas em 18–20/12/2026) e na Trip.com para 11–13/01.
+- Notas atualizadas: transfer da estação West com Tianmen (Trip.com 117675291, GetYourGuide t1177981),
+  tour em grupo pequeno do Forest Park (GetYourGuide t984961), ingresso do Grand Canyon e tour de 2 dias
+  como plano B. Nada reservado; status mantidos.
+- Filas VIP do Forest Park suspensas desde 04/08/2026 (travelchinawith.me); preços da Trip.com não
+  visíveis sem o app.
+- 04/01: carro privado da Trip.com (produto 108169759) marcado como confirmado, informado pela
+  família em 20/12/2026; detalhes do pacote e horário de busca a conferir no voucher.

@@ -11,26 +11,17 @@ notes: 'Segunda-feira, primeiro dia útil após o feriado de Ano-Novo: menos pú
   17h–19h e preparar o voo cedo de 05/01. Se a previsão for ruim, trocar com 02/01.'
 activities:
   - id: mutianyu-private-transfer
-    title: Transporte privado para Mutianyu
+    title: Carro privado Trip.com para Mutianyu (reservado)
     type: transfer
-    status: planned
+    status: confirmed
     timezone: Asia/Shanghai
-    notes: 'Não reservado. Recomendação para a família, DiDi ida e volta (cerca de ¥200–300 por
-      trecho para os quatro, cerca de 1h30, pago no Alipay), muito mais barato que carro com
-      motorista. Na volta, pedir o carro na área de desembarque da vila antes das 17h e recusar
-      táxis informais. Ônibus público é possível, mas lento, 916 Express de Dongzhimen até
-      Huairou e outro transporte até Mutianyu, cerca de 2h30 por trecho e ¥30 por pessoa,
-      placas só em chinês. Se preferirem tudo resolvido, opções pesquisadas em 20/12/2026 para
-      quatro, com retirada no hotel e espera no local: (1) GetYourGuide "Mutianyu Great Wall Private Trip with English
-      Driver" (Jenny''s Guide & Driver Service, nota 5 com 3.141 avaliações): US$ 260,44 no
-      total para 04/01, saída 08:00, cerca de 8 h, inclui ingresso de entrada e ônibus interno;
-      teleférico/tobogã, refeições e gorjeta à parte; cancelamento grátis até 24 h antes e
-      pagamento depois. https://www.getyourguide.com/beijing-l186/beijing-mutianyu-great-wall-private-trip-with-entry-fee-t683562/
-      (2) Trip.com "Mutianyu private chartered tour, one car per family" (produto 108169759,
-      nota 4,9): pacote carro Comfort de 5 lugares para 4 pessoas com ingresso e transfer, cerca
-      de R$ 203 por pessoa (R$ 814 no total) com desconto temporário; cancelamento grátis até a
-      véspera. https://www.trip.com/things-to-do/detail/108169759/ Preços variam por data;
-      conferir no momento da compra. https://mychina.guide/questions/what-best-way-travel-between-beijing-mutianyu-great-wall-how-handle-transport'
+    notes: 'Reservado pela família em 20/12/2026 na Trip.com, produto 108169759 "Mutianyu private
+      chartered tour", um carro por família com motorista, até 10 h, busca e entrega na porta do
+      hotel (dentro do 5º anel). Sugestão de saída às 08:00 e volta até 15:00–15:30. Conferir no
+      voucher do app o pacote escolhido (se inclui ingresso e ônibus interno), o horário de busca
+      e o contato do motorista; cancelamento grátis até a véspera. Teleférico ou tobogã e
+      refeições não estão incluídos, salvo se o voucher disser o contrário.
+      https://www.trip.com/things-to-do/detail/108169759/'
   - id: 2027-01-04-mutianyu
     title: Mutianyu Great Wall
     type: attraction
