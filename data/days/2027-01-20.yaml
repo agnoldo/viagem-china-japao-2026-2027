@@ -13,6 +13,7 @@ activities:
     type: attraction
     status: optional
     timezone: Asia/Tokyo
+    placeId: gala-yuzawa
     notes: 'Pistas de 19/12/2026 a 05/05/2027, conforme neve. Acesso pela estação GALA Yuzawa
       (Shinkansen, só no inverno) ou ônibus/táxi. Por pessoa: passe de 1 dia cerca de ¥5.900
       comprado na web; aluguel de esqui ou prancha ¥6.500 e de jaqueta e calça ¥5.500 (reserva
@@ -27,6 +28,7 @@ activities:
     type: attraction
     status: optional
     timezone: Asia/Tokyo
+    placeId: yuzawa-kogen
     notes: 'Sem esquiar. Base a cerca de 800 m da estação Echigo-Yuzawa. Trenó, snow tubing e
       snowmobile no parque de neve, com subida de ropeway para ver as montanhas. Pacote parque +
       ropeway válido de 25/12/2026 a 28/03/2027, cerca de US$ 26,58 por adulto na WAmazing
@@ -38,4 +40,5 @@ activities:
     type: walk
     status: optional
     timezone: Asia/Tokyo
+    placeId: ponshukan
     notes: Fim de tarde na estação, com lojas e comida local. Degustação de saquê só para adultos.

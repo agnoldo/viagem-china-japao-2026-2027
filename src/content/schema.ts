@@ -62,6 +62,7 @@ const basePlace = {
   mapLinks,
   aliases: z.array(text).default([]),
   notes: z.string().default(''),
+  description: z.string().default(''),
   officialUrl: safeUrl.nullable().default(null),
 };
 export const regionSchema = z

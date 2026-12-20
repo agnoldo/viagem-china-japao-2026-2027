@@ -18,7 +18,7 @@ Responder em português, sem enfeites. Linguagem direta. Entregar resultado, ver
 - Dia: editar/criar `data/days/YYYY-MM-DD.yaml`. Nome deve coincidir com `date`; `itineraryCoverage: partial` permite mostrar somente os dias registrados, mesmo com limites conhecidos; `complete` exige todos os dias do intervalo.
 - Pernoite em trânsito: `overnightInTransit: true` no dia dispensa hospedagem; não associar `hotelId` da noite. Sem a opção e sem hotel, a hospedagem continua pendente. Não inferir trânsito somente pela existência de voo.
 - Hotel: copiar item de `hotels.yaml`, preencher endereço local real, horários e status, associar `hotelId` nos dias da mesma cidade.
-- Local: adicionar em `places.yaml`; aeroportos e estações são entidades próprias, com IDs distintos da cidade.
+- Local: adicionar em `places.yaml`; aeroportos e estações são entidades próprias, com IDs distintos da cidade. `description` traz um resumo curto para a família (exibido como "Sobre" no dia e no local); `officialUrl` só com site oficial conferido.
 - Voo/trem: adicionar no arquivo próprio, com cidades obrigatórias, local de aeroporto/estação nullable se desconhecido, datas/horários/fusos independentes e instrução offline. Não substituir estação por nome de cidade.
 - Conexões: usar `nextFlightId`, no mesmo aeroporto; duração calculada pelos fusos. `airline` é comercializadora, `operatedBy` é operadora. Não presumir peso da bagagem quando só há número de volumes.
 - Atividade: ID único, título, tipo e status obrigatórios. Horário pode ser omitido. `travelBufferMinutes` inclui trajeto e antecedência total até a atividade.

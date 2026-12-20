@@ -33,6 +33,10 @@ function activityHref(a: Activity): string | undefined {
         ? `/hotel/${a.hotelId}`
         : undefined;
 }
+function placeDescription(a: Activity): string {
+  if (!a.placeId) return '';
+  return places.get(a.placeId)?.description ?? '';
+}
 function ActivityIcon({ type }: { type: Activity['type'] }) {
   const Icon =
     type === 'flight'
@@ -213,6 +217,9 @@ export function Today({ now }: { now: Date }) {
                   </p>
                 )}
                 {featured.notes && <p>{featured.notes}</p>}
+                {placeDescription(featured) && (
+                  <p className="featured-about">{placeDescription(featured)}</p>
+                )}
                 {activityHref(featured) && (
                   <Link className="button button-light" to={activityHref(featured)!}>
                     Ver detalhes
@@ -279,6 +286,11 @@ export function Today({ now }: { now: Date }) {
                       </h3>
                       {a.time && <span className="timezone">{a.timezone ?? city.timezone}</span>}
                       {a.notes && <p>{a.notes}</p>}
+                      {placeDescription(a) && (
+                        <p className="activity-about">
+                          <strong>Sobre:</strong> {placeDescription(a)}
+                        </p>
+                      )}
                     </div>
                   </li>
                 );

@@ -260,6 +260,7 @@
     baiduKeyword: 故宫
     baiduCity: 北京
   mapLinks: {}
+  description: 'O palácio dos imperadores da China por quase 500 anos (1420–1912), com cerca de 980 prédios. Pessoas comuns eram proibidas de entrar, daí o nome. Vale reparar nos telhados amarelos (cor reservada ao imperador) e nos bichinhos de cerâmica nas pontas dos telhados: quanto mais bichos, mais importante o prédio.'
   officialUrl: https://www.dpm.org.cn/
   notes: 'Quatro reservas nominais oficiais, com os passaportes usados na compra.
     Janela de referência para 01/01: 25/12/2026 às 20:00 em Beijing (09:00 de
@@ -295,8 +296,9 @@
     baiduKeyword: 慕田峪长城
     baiduCity: 北京
   mapLinks: {}
-  officialUrl: https://www.mutianyugreatwall.com/cnInformation
-  notes: Principal em 02/01, alternativa meteorológica em 04/01. Transporte
+  description: 'Trecho restaurado da Grande Muralha em montanhas cobertas de floresta, mais tranquilo que Badaling. Sobe-se de teleférico ou chairlift e, quando funciona, desce-se num tobogã de metal serpenteando pela encosta. As torres de vigia têm vista para quilômetros de muralha.'
+  officialUrl: https://en.mutianyugreatwall.com/
+  notes: Principal em 04/01 (segunda), troca com 02/01 conforme previsão. Transporte
     privado para quatro ainda não contratado; confirmar ingresso, clima e
     operação. Neve, gelo, vento ou baixa visibilidade podem impedir visita.
 - id: temple-of-heaven
@@ -328,6 +330,7 @@
     baiduKeyword: 天坛
     baiduCity: 北京
   mapLinks: {}
+  description: 'Onde o imperador rezava por boas colheitas. O Salão de Oração, redondo e azul, foi construído sem pregos. De manhã cedo o parque se enche de moradores fazendo tai chi, dançando, jogando cartas e peteca chinesa, um retrato vivo de Beijing.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: beijing-hutongs
@@ -390,6 +393,7 @@
     baiduKeyword: 成都大熊猫繁育研究基地
     baiduCity: 成都
   mapLinks: {}
+  description: 'Centro de pesquisa e reprodução de pandas-gigantes, com dezenas de pandas em áreas que imitam a floresta de bambu, além dos pandas-vermelhos. De manhã eles comem e brincam; à tarde quase todos dormem. Às vezes dá para ver filhotes no berçário.'
   officialUrl: https://www.panda.org.cn/en/service/ticket/
   notes: Reserva nominal para dois adultos e dois adolescentes; levar passaportes.
     Janela de referência para 06/01 por volta de 23/12/2026, sujeita à regra
@@ -455,6 +459,7 @@
     baiduKeyword: 宽窄巷子
     baiduCity: 成都
   mapLinks: {}
+  description: 'Três vielas da dinastia Qing restauradas (Larga, Estreita e Poço), cheias de casas de chá, lanches de Sichuan, artistas de rua e, com sorte, apresentação de troca de máscaras da ópera de Sichuan.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: chengdu-taikoo-li
@@ -486,6 +491,7 @@
     baiduKeyword: 成都太古里
     baiduCity: 成都
   mapLinks: {}
+  description: 'Bairro de compras ao ar livre com casas no estilo tradicional em volta do templo budista Daci, de 1.600 anos. Ao lado fica o shopping IFS, com o famoso panda gigante de 15 m escalando a fachada.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: leshan-buddha
@@ -517,6 +523,7 @@
     baiduKeyword: 乐山大佛
     baiduCity: 乐山
   mapLinks: {}
+  description: 'Buda esculpido na rocha de um penhasco, com 71 m de altura, o maior do mundo do tipo; só a unha do pé é maior que uma pessoa. Foi feito há 1.200 anos para acalmar as águas onde três rios se encontram.'
   officialUrl: null
   notes: Alternativa de dia inteiro em 07/01; substitui Dujiangyan, nunca
     combinar. Confirmar ingresso, transporte e operação.
@@ -549,6 +556,7 @@
     baiduKeyword: 洪崖洞
     baiduCity: 重庆
   mapLinks: {}
+  description: 'Prédio de 11 andares em estilo de casas sobre palafitas, grudado no penhasco à beira do rio Jialing. À noite, todo iluminado, muita gente diz que lembra o filme A Viagem de Chihiro. O térreo fica no topo, e a rua do 11º andar também é rua: Chongqing é uma cidade em 3D.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: chongqing-liziba
@@ -580,6 +588,7 @@
     baiduKeyword: 李子坝站
     baiduCity: 重庆
   mapLinks: {}
+  description: 'Estação de monotrilho onde o trem da Linha 2 atravessa o meio de um prédio residencial de 19 andares. Há um mirante embaixo para ver e filmar o trem entrando no prédio.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: chongqing-ciqikou
@@ -673,6 +682,7 @@
     baiduKeyword: 袁家界
     baiduCity: 张家界
   mapLinks: {}
+  description: 'As colunas de pedra de até 200 m que inspiraram as montanhas flutuantes do filme Avatar, uma delas rebatizada Montanha Aleluia. Sobe-se pelo Elevador Bailong, de 326 m, grudado do lado de fora do penhasco, um dos mais altos do mundo. A Primeira Ponte Sob o Céu é um arco natural de pedra entre dois pilares.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: wulingyuan-tianzi
@@ -704,6 +714,7 @@
     baiduKeyword: 天子山
     baiduCity: 张家界
   mapLinks: {}
+  description: 'Planalto com mirantes sobre uma floresta de pilares de pedra, muitas vezes no meio das nuvens, chamado de rei das florestas de picos. Tem o Jardim do Marechal He Long e uma descida de teleférico com vista dos pilares.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: tianmen-mountain
@@ -735,6 +746,7 @@
     baiduKeyword: 天门山
     baiduCity: 张家界
   mapLinks: {}
+  description: 'Montanha com um buraco natural gigante no topo, o Portão do Céu, alcançado por 999 degraus. Tem a estrada das 99 curvas, passarelas de vidro coladas no penhasco a mais de 1.400 m de altitude e escadas rolantes que atravessam a montanha por dentro.'
   officialUrl: null
   notes: 11/01 condicionado à chegada real, bagagem, ingresso, clima e operação de
     inverno. Confirmar rota e transportes disponíveis; retirar se não houver
@@ -768,6 +780,7 @@
     baiduKeyword: 外滩
     baiduCity: 上海
   mapLinks: {}
+  description: 'Calçadão à beira do rio Huangpu com 52 prédios históricos dos anos 1920–30, de bancos e hotéis europeus. Do outro lado do rio, os arranha-céus de Pudong, como a Shanghai Tower (632 m, uma das mais altas do mundo) e a Pérola Oriental. À noite tudo se acende.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: shanghai-yu-garden
@@ -799,6 +812,7 @@
     baiduKeyword: 豫园
     baiduCity: 上海
   mapLinks: {}
+  description: 'Jardim clássico chinês de mais de 400 anos, com pedras esculpidas, pavilhões e lagos com carpas. Em volta, o bazar Yuyuan, com telhados curvos, lojas de lembranças e lanches; a ponte em zigue-zague serve para despistar maus espíritos, que segundo a tradição só andam em linha reta.'
   officialUrl: null
   notes: Jardim e bazar no mesmo bloco da cidade antiga; confirmar ingresso e
     abertura do jardim, distintos do bazar.
@@ -862,6 +876,7 @@
     baiduKeyword: 上海博物馆
     baiduCity: 上海
   mapLinks: {}
+  description: 'Um dos melhores museus da China, com bronzes antigos, cerâmicas, pinturas e moedas. O prédio tem forma de um caldeirão de bronze antigo.'
   officialUrl: https://www.shanghaimuseum.net/
   notes: Alternativa ao bloco da cidade antiga de 15/01; confirmar reserva,
     abertura e exposições na unidade People’s Square.
@@ -894,6 +909,7 @@
     baiduKeyword: 新天地
     baiduCity: 上海
   mapLinks: {}
+  description: 'Quarteirões de casas shikumen, o estilo de sobrado com portão de pedra típico da antiga Shanghai, transformados em restaurantes, cafés e lojas. Foi ali que o Partido Comunista Chinês fez sua primeira reunião, em 1921.'
   officialUrl: null
   notes: Local proposto; confirmar operação e endereço antes da viagem.
 - id: shanghai-disney
@@ -925,6 +941,7 @@
     baiduKeyword: 上海迪士尼度假区
     baiduCity: 上海
   mapLinks: {}
+  description: 'A Disney da China tem o maior castelo de todos os parques Disney, a montanha-russa TRON, em que se anda deitado numa moto, uma área de Zootopia e um navio pirata de Piratas do Caribe com efeitos que só existem aqui.'
   officialUrl: https://www.shanghaidisneyresort.com/en/
   notes: Opção principal para 17/01 somente após publicação e conferência do
     calendário oficial, ingressos nominais e logística para os quatro; nenhum
@@ -989,6 +1006,7 @@
     baiduKeyword: 朱家角古镇
     baiduCity: 上海
   mapLinks: {}
+  description: "Vila d'água com 1.700 anos, canais, barquinhos a remo e 36 pontes de pedra, a cerca de 1 h de Shanghai. É a Veneza chinesa, com ruas estreitas cheias de lanches."
   officialUrl: null
   notes: Alternativa de dia inteiro em 17/01; substitui Disney ou Museum
     East/Pudong. Confirmar operação, transporte e clima.
@@ -1087,6 +1105,7 @@
     baiduKeyword: 七十二奇楼
     baiduCity: 张家界
   mapLinks: {}
+  description: 'Complexo de prédios no estilo tradicional Tujia, um deles com 72 m de altura, à beira do rio no centro de Zhangjiajie. À noite fica iluminado e tem apresentações folclóricas e comida de rua.'
   officialUrl: null
   notes: Noite de 11/01 somente com energia, operação, bagagem resolvida e
     transfer final para Wulingyuan; retirar se houver atraso ou cansaço.
@@ -1119,6 +1138,7 @@
     baiduKeyword: 张家界大峡谷玻璃桥
     baiduCity: 张家界
   mapLinks: {}
+  description: 'Ponte de vidro de 430 m de comprimento a cerca de 300 m de altura sobre um cânion, uma das mais longas do mundo; o piso é transparente. Depois, desce-se o cânion por escadas, passando por cachoeiras, e sai-se de barco por um lago verde.'
   officialUrl: null
   notes: Linha B ou B1 conforme oferta e condição do dia; confirmar o que cada
     ingresso inclui, operação e última entrada. Não combinar com Golden Whip
@@ -1152,6 +1172,7 @@
     baiduKeyword: 金鞭溪
     baiduCity: 张家界
   mapLinks: {}
+  description: 'Trilha plana de cerca de 7 km ao longo de um riacho no fundo do vale, entre os pilares de pedra. Fácil, com macacos pelo caminho (não alimente nem deixe comida à mostra) e boa opção quando o alto está na neblina.'
   officialUrl: null
   notes: Trecho curto como alternativa de baixa altitude ao circuito
     Yuanjiajie/Tianzi por mau tempo. Confirmar gelo e ônibus; não somar ao Grand
@@ -1185,6 +1206,7 @@
     baiduKeyword: 景山公园
     baiduCity: 北京
   mapLinks: {}
+  description: 'Colina artificial feita com a terra escavada do fosso da Cidade Proibida. Do pavilhão no topo se vê o mar de telhados dourados do palácio inteiro, a melhor foto panorâmica de Beijing.'
   officialUrl: null
   notes: Após a Cidade Proibida, se houver margem; confirmar abertura e condições
     de gelo/visibilidade.
@@ -1217,6 +1239,7 @@
     baiduKeyword: 前门大栅栏
     baiduCity: 北京
   mapLinks: {}
+  description: 'Rua comercial antiga ao sul da Praça da Paz Celestial, com lojas centenárias de chá, seda e sapatos de pano e um bondinho turístico. Bom lugar para provar lanches de Beijing e ver como era o comércio antigo.'
   officialUrl: null
   notes: Único bairro histórico escolhido para 03/01; não somar Shichahai.
     Caminhada conforme frio e disposição.
@@ -1249,8 +1272,9 @@
     baiduKeyword: 颐和园
     baiduCity: 北京
   mapLinks: {}
+  description: 'Jardim imperial de verão às margens do Lago Kunming, com o Longo Corredor de 728 m todo pintado à mão e um barco de mármore que nunca navegou. No inverno o lago costuma congelar e vira pista de patinação e trenó no gelo, quando liberada.'
   officialUrl: null
-  notes: Plano flexível de 04/01; cede o dia a Mutianyu se necessário. Confirmar
+  notes: Plano de 02/01; troca de dia com Mutianyu conforme previsão. Confirmar
     abertura, ingressos e gelo.
 - id: dujiangyan-irrigation
   cityId: chengdu
@@ -1281,6 +1305,7 @@
     baiduKeyword: 都江堰
     baiduCity: 都江堰
   mapLinks: {}
+  description: 'Sistema de irrigação construído há mais de 2.200 anos que ainda funciona, sem barragem: uma ilha em forma de boca de peixe divide o rio. É Patrimônio da Humanidade e impressiona pela engenharia antiga; a ponte suspensa Anlan balança sobre o rio.'
   officialUrl: null
   notes: Bate-volta a partir de Chengdu, não combinar com Leshan. Fechamento às
     18:00 informado como referência; confirmar horário de inverno, ingresso e
@@ -1314,6 +1339,7 @@
     baiduKeyword: 二王庙
     baiduCity: 都江堰
   mapLinks: {}
+  description: 'Templo em homenagem a Li Bing e seu filho, os engenheiros que criaram Dujiangyan, construído na encosta acima do rio, com escadarias e vista do sistema de irrigação.'
   officialUrl: null
   notes: Dentro do passeio de Dujiangyan, somente se houver margem; confirmar
     acesso, escadas e operação em caso de gelo.
@@ -1346,6 +1372,7 @@
     baiduKeyword: 钟书阁都江堰
     baiduCity: 都江堰
   mapLinks: {}
+  description: 'Livraria da rede Zhongshuge, conhecida pelos interiores que parecem cenário de filme, com espelhos e estantes que se repetem até o infinito. Ótima para fotos e para descansar no café.'
   officialUrl: null
   notes: Parada sugerida às 14:30. Funcionamento de referência 10:00–21:00, a
     confirmar; conferir unidade e deslocamento desde a área histórica.
@@ -1378,6 +1405,7 @@
     baiduKeyword: 南桥
     baiduCity: 都江堰
   mapLinks: {}
+  description: 'Ponte coberta de madeira sobre o rio, iluminada ao anoitecer. Os restaurantes e as luzes ao longo da margem deixam o fim de dia bonito antes do trem de volta.'
   officialUrl: null
   notes: Luzes azuis Blue Tears ao anoitecer, referência até 22:00; confirmar
     operação e retorno. Levar casaco, gorro e luvas; evitar noite com chuva
@@ -1411,6 +1439,7 @@
     baiduKeyword: 三星堆博物馆
     baiduCity: 广汉
   mapLinks: {}
+  description: 'Museu de uma civilização de 3.000 anos que ninguém conhecia até 1986. As máscaras de bronze têm olhos saltados e orelhas enormes, tão estranhas que muita gente brinca que parecem alienígenas. Há também uma árvore sagrada de bronze de quase 4 m.'
   officialUrl: https://www.sxd.cn/en
   notes: 'Opcional em Guanghan: substitui a tarde Kuanzhai/Taikoo Li, sem somar
     todos os passeios. Trem Chengdu East → Guanghan North + táxi; cerca de 1h30
@@ -1478,6 +1507,7 @@
     baiduKeyword: 重庆中国三峡博物馆
     baiduCity: 重庆
   mapLinks: {}
+  description: 'Museu sobre as Três Gargantas do rio Yangtzé, a história de Chongqing e a construção da maior hidrelétrica do mundo, com um panorama circular da antiga Chongqing. Fica de frente para o Grande Salão do Povo, prédio que parece o Templo do Céu em versão gigante.'
   officialUrl: https://www.3gmuseum.cn/
   notes: Confirmar reserva nominal para os quatro, horário de inverno e abertura
     em 09/01.
@@ -1510,6 +1540,7 @@
     baiduKeyword: 鹅岭公园
     baiduCity: 重庆
   mapLinks: {}
+  description: 'Parque no alto da península com uma torre-mirante. Dali se vê o encontro dos rios Yangtzé e Jialing e os arranha-céus de Chongqing subindo morro acima, quando a neblina deixa.'
   officialUrl: null
   notes: Mirantes sujeitos à neblina, chuva e segurança dos acessos; não garantir
     visibilidade.
@@ -1542,6 +1573,7 @@
     baiduKeyword: 大足石刻
     baiduCity: 重庆
   mapLinks: {}
+  description: 'Milhares de esculturas budistas talhadas em penhascos há cerca de 800–1.300 anos, incluindo uma deusa com mil braços folheados a ouro. Patrimônio da Humanidade, a cerca de 2 h de Chongqing.'
   officialUrl: null
   notes: Alternativa de dia inteiro em 09/01; substitui museu/Liziba/Eling e exige
     retorno com margem para jantar de aniversário. Confirmar ingresso e
@@ -1575,6 +1607,7 @@
     baiduKeyword: 芙蓉镇
     baiduCity: 永顺
   mapLinks: {}
+  description: "Vila antiga construída sobre um penhasco com uma cachoeira de 60 m caindo bem no meio da cidade, de onde dá para passar por trás da queda d'água. As casas de madeira ficam penduradas na beira do precipício."
   officialUrl: null
   notes: 'Alternativa de dia inteiro: substitui Grand Canyon em 13/01 ou exige uma
     noite adicional, com revisão de hotel e saída. Não é complemento de Tianmen
@@ -1608,6 +1641,7 @@
     baiduKeyword: 大壶春
     baiduCity: 上海
   mapLinks: {}
+  description: 'Casa tradicional de shengjianbao, pãozinho recheado de carne e caldo, frito no fundo e cozido no vapor. Cuidado na primeira mordida: o caldo sai muito quente.'
   officialUrl: null
   notes: 'Shengjianbao: escolher e conferir unidade no corredor cidade antiga/Bund
     antes de sair; funcionamento e fila a confirmar, sem reserva.'
@@ -1640,6 +1674,7 @@
     baiduKeyword: 南京东路
     baiduCity: 上海
   mapLinks: {}
+  description: "Rua de pedestres de mais de 1 km cheia de lojas, letreiros de neon e a enorme loja da M&M's. Liga a Praça do Povo ao Bund."
   officialUrl: null
   notes: Caminhada com Bund iluminado em 15/01, conforme clima, lotação e energia.
 - id: shanghai-haus-nowhere
@@ -1671,6 +1706,7 @@
     baiduKeyword: HAUS NOWHERE 上海 / NUDAKE
     baiduCity: 上海
   mapLinks: {}
+  description: 'Loja-galeria da Gentle Monster (óculos) com instalações de arte, robôs e esculturas futuristas, e a confeitaria Nudake, com doces que parecem obras de arte. Mais experiência visual que loja.'
   officialUrl: https://www.gentlemonster.com/au/en/stores/detail/779149670609076624
   notes: Bloco Huaihai Road com Xintiandi em 16/01. Confirmar acesso, operação e
     oferta da NUDAKE; sem reserva.
@@ -1703,6 +1739,7 @@
     baiduKeyword: 路易号
     baiduCity: 上海
   mapLinks: {}
+  description: 'Prédio em forma de navio transatlântico criado pela Louis Vuitton no bairro histórico de Zhangyuan, com exposição sobre a história da marca, loja e café. Vale mais pela arquitetura e pelas fotos do que pelas compras.'
   officialUrl: null
   notes: Único bloco adicional selecionado para 16/01, em West Nanjing
     Road/Jing’an, após Huaihai Road. Entrada interna exige reserva; café tem
@@ -1737,6 +1774,7 @@
     baiduKeyword: 滴水洞
     baiduCity: 上海
   mapLinks: {}
+  description: 'Restaurante de comida de Hunan, apimentada e defumada, famoso pelas costelas com cominho. Bom para quem já se acostumou com a pimenta de Sichuan.'
   officialUrl: null
   notes: Opção de jantar no bloco central de 16/01, sem compromisso. Confirmar
     unidade, funcionamento, deslocamento e tolerância à pimenta para os quatro.
@@ -1769,6 +1807,7 @@
     baiduKeyword: 上海博物馆东馆
     baiduCity: 上海
   mapLinks: {}
+  description: 'Nova unidade do Shanghai Museum, aberta em 2024 em Pudong, com prédio moderno e acervo de arte e arqueologia chinesa. Fica perto dos arranha-céus de Lujiazui.'
   officialUrl: https://www.shanghaimuseum.net/
   notes: Alternativa de 17/01 com Pudong/Lujiazui; confirmar reservas, abertura e
     deslocamento. Não somar Disneyland ou Zhujiajiao.
@@ -2054,3 +2093,355 @@
   officialUrl: https://www.fujikyu-railway.jp/news/info.php?no=829
   notes: Estação do plano ferroviário de janeiro. Endereço e coordenadas ainda não registrados;
     confirmar acesso, elevadores e plataforma no dia.
+- id: gala-yuzawa
+  cityId: echigo-yuzawa
+  name:
+    default: 'GALA Yuzawa'
+    local: ガーラ湯沢
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: ガーラ湯沢
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Estação de esqui com estação própria do trem-bala: desce-se do Shinkansen e já se está no prédio dos teleféricos. Pistas fáceis para iniciantes, aluguel de equipamento e roupa no local.'
+  officialUrl: https://gala.co.jp/en/winter/
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: yuzawa-kogen
+  cityId: echigo-yuzawa
+  name:
+    default: 'Yuzawa Kogen Ropeway'
+    local: 湯沢高原ロープウェイ
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 湯沢高原ロープウェイ
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Teleférico gigante, para mais de 100 pessoas, perto da estação Echigo-Yuzawa, que sobe a montanha coberta de neve. Lá embaixo e no alto há área de brincar na neve com trenó, boia e snowmobile.'
+  officialUrl: null
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: ponshukan
+  cityId: echigo-yuzawa
+  name:
+    default: 'Ponshukan Echigo-Yuzawa'
+    local: ぽんしゅ館 越後湯沢
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: ぽんしゅ館 越後湯沢
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Área dentro da estação com degustação de saquê da região de Niigata (para os adultos), lojas de produtos locais e o bakudan onigiri, um bolinho de arroz enorme.'
+  officialUrl: null
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: chureito-pagoda
+  cityId: fujikawaguchiko
+  name:
+    default: 'Chureito Pagoda (Arakurayama Sengen Park)'
+    local: 忠霊塔（新倉山浅間公園）
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 忠霊塔（新倉山浅間公園）
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Pagode vermelho de cinco andares na encosta, com o Monte Fuji ao fundo: a foto mais famosa do Japão. Sobe-se cerca de 400 degraus até o mirante.'
+  officialUrl: null
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: oishi-park
+  cityId: fujikawaguchiko
+  name:
+    default: 'Oishi Park'
+    local: 大石公園
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 大石公園
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Parque à beira do lago Kawaguchiko com vista aberta do Monte Fuji refletido na água em dias sem vento, e uma casa de artesanato e doces locais.'
+  officialUrl: null
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: kachikachi-ropeway
+  cityId: fujikawaguchiko
+  name:
+    default: 'Mt. Fuji Panoramic Ropeway (Kachi Kachi)'
+    local: 河口湖～富士山パノラマロープウェイ
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 河口湖～富士山パノラマロープウェイ
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Teleférico curto até um mirante no Monte Tenjo, com vista do Fuji e do lago. O nome vem de um conto folclórico japonês sobre um coelho e um texugo, que aparece por toda parte.'
+  officialUrl: null
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: asakusa-sensoji
+  cityId: tokyo
+  name:
+    default: 'Senso-ji (Asakusa)'
+    local: 浅草寺
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 浅草寺
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'O templo mais antigo de Tóquio, fundado no ano de 628. Entra-se pelo Kaminarimon, o Portão do Trovão, com uma lanterna vermelha de 700 kg. A rua Nakamise tem doces e lembranças, e dá para tirar a sorte no omikuji.'
+  officialUrl: https://www.senso-ji.jp/
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: akihabara
+  cityId: tokyo
+  name:
+    default: 'Akihabara'
+    local: 秋葉原
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 秋葉原
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'O bairro dos games, anime, mangá e eletrônicos, com prédios inteiros de lojas, fliperamas de vários andares (como os da GiGO) e máquinas de bonecos.'
+  officialUrl: null
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: shibuya-sky
+  cityId: tokyo
+  name:
+    default: 'Shibuya Sky'
+    local: 渋谷スカイ
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 渋谷スカイ
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Terraço aberto no topo do Shibuya Scramble Square, a 229 m de altura, com vista de 360 graus de Tóquio e, em dia limpo, do Monte Fuji. Lá embaixo fica o cruzamento de Shibuya, onde milhares de pessoas atravessam ao mesmo tempo.'
+  officialUrl: https://www.shibuya-scramble-square.com/sky/
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: teamlab-planets
+  cityId: tokyo
+  name:
+    default: 'teamLab Planets'
+    local: チームラボプラネッツ
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: チームラボプラネッツ
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Museu de arte digital onde se anda descalço, às vezes com água até o joelho, entre peixes de luz, flores que se mexem e uma sala de espelhos com milhares de luzes. Tudo reage a quem passa.'
+  officialUrl: https://www.teamlab.art/e/planets/
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: harajuku-meiji
+  cityId: tokyo
+  name:
+    default: 'Harajuku e Meiji Jingu'
+    local: 原宿・明治神宮
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 原宿・明治神宮
+    amapKeyword: null
+    amapCity: null
+    baiduKeyword: null
+    baiduCity: null
+  mapLinks: {}
+  description: 'Contraste total: a Takeshita Street, com moda jovem, crepes e lojas de doces coloridos, e ao lado a floresta silenciosa do santuário Meiji, com um portão torii de madeira de 12 m.'
+  officialUrl: https://www.meijijingu.or.jp/en/
+  notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.

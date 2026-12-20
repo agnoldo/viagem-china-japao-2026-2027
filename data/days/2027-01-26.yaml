@@ -20,6 +20,7 @@ activities:
     type: attraction
     status: planned
     timezone: Asia/Tokyo
+    placeId: teamlab-planets
     notes: Ingresso com horário marcado; parte do percurso é com água até o joelho, levar roupa que
       possa dobrar. https://teamlabplanets.dmm.com/en
   - id: 2027-01-26-harajuku
@@ -27,6 +28,7 @@ activities:
     type: walk
     status: planned
     timezone: Asia/Tokyo
+    placeId: harajuku-meiji
     notes: Takeshita Street e santuário Meiji à tarde; sem ingresso.
   - id: 2027-01-26-pack
     title: Malas e preparação para Narita

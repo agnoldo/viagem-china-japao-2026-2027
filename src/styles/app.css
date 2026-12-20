@@ -789,6 +789,16 @@ main {
   color: var(--muted);
   margin-top: 5px;
 }
+.featured-about {
+  border-left: 3px solid currentColor;
+  padding-left: 10px;
+  opacity: 0.9;
+}
+.activity-body .activity-about {
+  color: var(--ink);
+  border-left: 3px solid var(--accent);
+  padding-left: 8px;
+}
 .cancelled h3 {
   text-decoration: line-through;
 }
