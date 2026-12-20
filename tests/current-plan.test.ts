@@ -347,7 +347,7 @@ describe('plano atual com dados incompletos', () => {
     for (const id of [
       'leshan-option',
       'chongqing-elsewhere',
-      '2027-01-06-sanxingdui',
+      '2027-01-07-sanxingdui',
       'shanghai-east-museum-option',
       '2027-01-11-tianmen',
       '2027-01-11-72-qilou',

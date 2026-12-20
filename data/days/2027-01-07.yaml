@@ -1,82 +1,67 @@
 date: 2027-01-07
 cityId: chengdu
 regionId: china
-summary: 'Chengdu: Dujiangyan; Leshan como alternativa'
+summary: 'Chengdu: pandas e centro da cidade'
 status: planned
-notes: Plano principal Dujiangyan. Horários de visita abaixo são referências flexíveis, não
-  reservas; reconfirmar funcionamento e trens de ida/volta. Leshan substitui o dia inteiro;
-  centro de Chengdu é alternativa leve. Levar casaco quente, gorro e luvas. Não incluir Jinsha.
+notes: 'Trocado com Dujiangyan em 20/12/2026, a pedido da família. Na véspera a volta de
+  Nanqiao fica por volta de 21h, então dormir cedo e sair do Kaiman perto de 07:15. Pandas pela manhã; Kuanzhai/Taikoo Li à tarde como base. Sanxingdui é alternativa
+  opcional que substitui a tarde inteira. Jinsha excluído: fechado até 30/04/2027 conforme
+  https://www.jinshasitemuseum.com/site-75/info/4720'
 activities:
-  - id: dujiangyan-outbound
-    title: Trem de Xipu para Dujiangyan
-    type: train
-    status: planned
-    timezone: Asia/Shanghai
-    notes: 'Proposta: partir da estação Xipu, cerca de 25 min de trem conforme serviço; conferir
-      estação de chegada, número, horário e compra no 12306/Trip.com. Reservar trajeto
-      hotel–Xipu, antecedência e transfer local. https://www.12306.cn/'
-  - id: 2027-01-07-dujiangyan
-    title: Sistema de irrigação de Dujiangyan
+  - id: 2027-01-07-chengdu-panda-base
+    title: Base de pesquisa e reprodução de pandas
     type: attraction
     status: planned
+    time: 08:00
+    endTime: 12:00
     timezone: Asia/Shanghai
-    placeId: dujiangyan-irrigation
-    notes: Visita pela manhã; fechamento de referência às 18:00, a confirmar para janeiro.
-  - id: 2027-01-07-erwang
-    title: Erwang Temple, se houver margem
-    type: attraction
-    status: optional
-    timezone: Asia/Shanghai
-    placeId: dujiangyan-erwang-temple
-    notes: Dentro do circuito de irrigação, conforme acesso e condições de inverno.
-  - id: dujiangyan-lunch
-    title: Almoço na área histórica
+    placeId: chengdu-panda-base
+    travelBufferMinutes: 60
+    notes: Pedido feito pela família na Trip.com em 20/12/2026, sessão da manhã de 07/01 para dois
+      adultos e dois estudantes, em lista de espera. A Trip.com envia o pedido ao parque quando as
+      vendas abrirem, à 00:00 de 25/12, e informa o resultado até 10h de 25/12 (horário local
+      indicado na Trip.com). Ainda não é ingresso emitido; conferir o resultado no app. Número da
+      reserva fica só no app, fora do roteiro público. Levar os quatro passaportes.
+      Horário de inverno no site oficial, entrada da manhã 08:00–12:00 e da tarde 12:00–16:30.
+      Reservar a entrada da manhã e chegar às 08:00, quando os pandas estão mais ativos; quinta
+      é dia útil. Do Kaiman, DiDi ou táxi para chegar na abertura; metrô Linha 3 até Panda
+      Avenue é mais barato, mas a base fica longe da estação.
+      https://www.panda.org.cn/en/service/opentime/
+      Confirmar horários de inverno. https://www.panda.org.cn/en/service/ticket/
+  - id: chengdu-lunch
+    title: Almoço em Chengdu
     type: meal
     status: planned
+    time: 13:00
     timezone: Asia/Shanghai
-    notes: ''
-  - id: 2027-01-07-zhongshuge
-    title: Dujiangyan Zhongshuge
+    notes: Atividade proposta; confirmar antes da viagem.
+  - id: 2027-01-07-chengdu-kuanzhai
+    title: Kuanzhai Alley
     type: attraction
     status: planned
+    time: 15:00
+    endTime: 17:30
     timezone: Asia/Shanghai
-    placeId: dujiangyan-zhongshuge
-    notes: Parada por volta de 14:30; abertura de referência 10:00–21:00, confirmar.
-  - id: dujiangyan-old-town
-    title: Passeio no centro antigo de Dujiangyan
+    placeId: chengdu-kuanzhai
+    notes: Atividade proposta; confirmar antes da viagem.
+  - id: 2027-01-07-chengdu-taikoo-li
+    title: Taikoo Li e IFS
     type: walk
     status: planned
+    time: 18:00
     timezone: Asia/Shanghai
-    placeId: dujiangyan-irrigation
-    notes: Ajustar ao frio e ao deslocamento para Nanqiao.
-  - id: 2027-01-07-nanqiao
-    title: 'Nanqiao: luzes azuis ao anoitecer'
-    type: walk
-    status: planned
-    timezone: Asia/Shanghai
-    placeId: dujiangyan-nanqiao
-    notes: Referência por volta de 17:30, acendimento ao anoitecer até 22:00 a confirmar. Evitar
-      noite com chuva forte; preservar trem de retorno.
-  - id: dujiangyan-return
-    title: Retorno a Chengdu com margem para o último trem
-    type: train
-    status: planned
-    timezone: Asia/Shanghai
-    notes: Buscar retorno até cerca de 20:30; últimos trens por volta de 21:00 são apenas referência
-      informada. Estações, número, horários e bilhetes de ida/volta a confirmar no
-      12306/Trip.com; não contar com último serviço sem emissão.
-  - id: leshan-option
-    title: Buda Gigante de Leshan
+    placeId: chengdu-taikoo-li
+    notes: Atividade proposta; confirmar antes da viagem.
+  - id: 2027-01-07-sanxingdui
+    title: 'Sanxingdui Museum: alternativa à tarde urbana'
     type: attraction
     status: optional
     timezone: Asia/Shanghai
-    placeId: leshan-buddha
-    notes: Alternativa de dia inteiro, substitui Dujiangyan e Nanqiao; nunca combinar.
-  - id: chengdu-flexible-afternoon
-    title: 'Centro de Chengdu: alternativa leve para o dia'
-    type: free-time
-    status: optional
-    timezone: Asia/Shanghai
-    notes: Substitui o bate-volta caso clima, bilhetes ou disposição não permitam.
+    placeId: sanxingdui-museum
+    notes: 'Opcional em Guanghan: substitui a tarde Kuanzhai/Taikoo Li, sem somar todos os passeios.
+      Trem Chengdu East → Guanghan North + táxi; cerca de 1h30 de deslocamento de referência por
+      sentido, a conferir. Ingresso liberado 5 dias antes (referência para 07/01: 02/01);
+      confirmar regra, horário de inverno e última entrada antes de decidir. Passaporte exigido
+      na entrada. https://www.sxd.cn/en'
 hotelId: chengdu-hotel
-alternativeId: chengdu-jan07-day
+alternativeId: chengdu-jan07-afternoon
