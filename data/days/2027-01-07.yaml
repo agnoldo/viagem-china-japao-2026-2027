@@ -1,33 +1,30 @@
 date: 2027-01-07
 cityId: chengdu
 regionId: china
-summary: 'Chengdu: pandas e centro da cidade'
+summary: 'Chengdu: manhã livre e compras leves no centro'
 status: planned
-notes: 'Trocado com Dujiangyan em 20/12/2026, a pedido da família. Na véspera a volta de
-  Nanqiao fica por volta de 21h, então dormir cedo e sair do Kaiman perto de 07:15. Pandas pela manhã; Kuanzhai/Taikoo Li à tarde como base. Sanxingdui é alternativa
-  opcional que substitui a tarde inteira. Jinsha excluído: fechado até 30/04/2027 conforme
-  https://www.jinshasitemuseum.com/site-75/info/4720'
+notes: 'Dia leve depois da excursão longa de 06/01. Visita à base de pandas cancelada em 20/12/2026,
+  porque o pacote de 06/01 inclui o Panda Valley; cancelar o pedido em lista de espera no app da
+  Trip.com. Manhã livre e compras perto do hotel; Kuanzhai à tarde como base. Sanxingdui é
+  alternativa opcional que substitui a tarde inteira. Jinsha excluído, fechado até 30/04/2027
+  conforme https://www.jinshasitemuseum.com/site-75/info/4720'
 activities:
-  - id: 2027-01-07-chengdu-panda-base
-    title: Base de pesquisa e reprodução de pandas
-    type: attraction
+  - id: 2027-01-07-chengdu-shopping
+    title: Compras leves no Chunxi Road, IFS e Taikoo Li
+    type: walk
     status: planned
-    time: 08:00
-    endTime: 12:00
+    time: 10:00
+    endTime: 12:30
     timezone: Asia/Shanghai
-    placeId: chengdu-panda-base
-    travelBufferMinutes: 60
-    notes: Pedido feito pela família na Trip.com em 20/12/2026, sessão da manhã de 07/01 para dois
-      adultos e dois estudantes, em lista de espera. A Trip.com envia o pedido ao parque quando as
-      vendas abrirem, à 00:00 de 25/12, e informa o resultado até 10h de 25/12 (horário local
-      indicado na Trip.com). Ainda não é ingresso emitido; conferir o resultado no app. Número da
-      reserva fica só no app, fora do roteiro público. Levar os quatro passaportes.
-      Horário de inverno no site oficial, entrada da manhã 08:00–12:00 e da tarde 12:00–16:30.
-      Reservar a entrada da manhã e chegar às 08:00, quando os pandas estão mais ativos; quinta
-      é dia útil. Do Kaiman, DiDi ou táxi para chegar na abertura; metrô Linha 3 até Panda
-      Avenue é mais barato, mas a base fica longe da estação.
-      https://www.panda.org.cn/en/service/opentime/
-      Confirmar horários de inverno. https://www.panda.org.cn/en/service/ticket/
+    placeId: chengdu-taikoo-li
+    notes:
+      'Tudo a pé do Kaiman, abrindo por volta das 10h. Ideias para os meninos, (1) panda gigante
+      escalando a fachada do IFS, com acesso pelo terraço do 7º andar; (2) lojas POP MART de
+      bonecos colecionáveis em caixas-surpresa no IFS e no Taikoo Li; (3) Gòucìyuán K88
+      (购次元K88), shopping de anime e produtos de personagens (谷子) aberto em 2025 no próprio
+      Chunxi Road; (4) lembranças de panda e máscaras da ópera nas lojas do Chunxi Road. Mais
+      longe, Tianfu Hong (天府红), outro shopping de anime perto da estação Tianfu Square.
+      https://my.trip.com/guide/shopping/chengdu-shopping.html'
   - id: chengdu-lunch
     title: Almoço em Chengdu
     type: meal

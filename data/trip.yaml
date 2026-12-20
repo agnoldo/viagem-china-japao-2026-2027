@@ -156,8 +156,9 @@ cities:
     startDate: 2027-01-05
     endDate: 2027-01-08
     status: confirmed
-    notes: Três noites confirmadas no Kaiman. Pandas em 07/01; Sanxingdui opcional substitui a tarde
-      urbana. Dujiangyan principal em 06/01, Leshan alternativo; não combinar. Jinsha fechado
+    notes:
+      Três noites confirmadas no Kaiman. Excursão reservada a Dujiangyan e Panda Valley em 06/01;
+      07/01 livre para compras leves, Sanxingdui opcional. Jinsha fechado
       até 30/04/2027.
     mapPosition:
       lat: 30.66
@@ -279,31 +280,6 @@ cities:
       vista para o Monte Fuji. Passeios e transportes ainda não definidos. Retorno a Tokyo em
       23/01 para programação já informada; 23 e 24/01 não disponíveis para passeio ao Fuji.
 alternatives:
-  - id: chengdu-jan06-day
-    kind: alternative
-    status: undecided
-    label: '06/01: Dujiangyan, Leshan ou centro'
-    startDate: 2027-01-06
-    endDate: 2027-01-06
-    options:
-      - id: dujiangyan-day
-        label: Dujiangyan
-        status: optional
-        cityIds:
-          - chengdu
-        notes: Plano principal, com trens e operação a confirmar.
-      - id: leshan-day
-        label: Leshan
-        status: optional
-        cityIds:
-          - chengdu
-        notes: Alternativa de dia inteiro, não combinar com Dujiangyan.
-      - id: chengdu-center-day
-        label: Centro de Chengdu
-        status: optional
-        cityIds:
-          - chengdu
-        notes: Alternativa leve se clima ou bilhetes impedirem bate-volta.
   - id: chengdu-jan07-afternoon
     kind: alternative
     status: undecided

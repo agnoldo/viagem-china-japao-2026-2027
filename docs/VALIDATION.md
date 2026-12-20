@@ -209,3 +209,6 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
 - 06/01 Dujiangyan detalhado com horários: metrô Linha 2 até Xipu, trem até Lidui Park, rota no parque,
   Zhongshuge, cidade antiga, Nanqiao às 19:30 e volta por volta de 20:15–20:45. Fontes: guia da Trip.com
   (14/12/2026), chinatrain12306, travelchinaguide.
+- 06/01 substituído pela excursão reservada na Trip.com (produto 49509530: Dujiangyan, Panda Valley,
+  Zhongshuge, ópera e Nanqiao), busca às 07:50; dados pessoais e localizador fora do repositório.
+  Alternativa Leshan/centro de 06/01 removida. 07/01 sem a base de pandas, com compras leves no centro.
