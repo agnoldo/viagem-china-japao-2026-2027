@@ -4,7 +4,9 @@ regionId: japan
 summary: Estadia em Tokyo
 status: planned
 hotelId: hotel-monterey-hanzomon
-notes: Hospedagem confirmada. Passeios e horários ainda não definidos.
+notes: 'Terça-feira, último dia inteiro antes do voo de 27/01. Proposta sem reserva: teamLab
+  Planets (aberto até o fim de 2027; fechamentos pontuais em 14/01 e 04/02/2027) e Harajuku à
+  tarde. O Ghibli Museum costuma fechar às terças.'
 activities:
   - id: monterey-breakfast-26
     type: meal
@@ -13,3 +15,22 @@ activities:
     hotelId: hotel-monterey-hanzomon
     timezone: Asia/Tokyo
     notes: Incluído para dois hóspedes por quarto, quatro no total. Horário ainda não informado.
+  - id: 2027-01-26-teamlab-planets
+    title: teamLab Planets (Toyosu)
+    type: attraction
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Ingresso com horário marcado; parte do percurso é com água até o joelho, levar roupa que
+      possa dobrar. https://teamlabplanets.dmm.com/en
+  - id: 2027-01-26-harajuku
+    title: Harajuku, Meiji Jingu e Omotesando
+    type: walk
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Takeshita Street e santuário Meiji à tarde; sem ingresso.
+  - id: 2027-01-26-pack
+    title: Malas e preparação para Narita
+    type: note
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Organizar malas na noite de 26/01 para o voo de 27/01 em Narita T2.

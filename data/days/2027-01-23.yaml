@@ -27,9 +27,10 @@ activities:
     title: Retorno Fujikawaguchiko → Tokyo
     status: planned
     timezone: Asia/Tokyo
-    notes:
-      Meio de transporte, estações e horários a definir conforme compromisso em Tokyo. Sem reserva
-      registrada.
+    notes: 'Sem reserva. Duas opções, ambas com cerca de 2 h: trem Fuji Excursion
+      (Kawaguchiko → Shinjuku, assento reservado na JR East) ou ônibus expresso Kawaguchiko →
+      Shinjuku ou Tokyo Station, que leva malas no bagageiro. Sábado tende a lotar: reservar
+      quando o horário do compromisso estiver definido. Do Shinjuku ao Hanzomon, metrô ou táxi.'
   - id: monterey-checkin
     type: hotel
     title: Check-in no Hotel Monterey Hanzomon

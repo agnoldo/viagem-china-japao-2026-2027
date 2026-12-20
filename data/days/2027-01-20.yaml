@@ -1,8 +1,26 @@
 date: 2027-01-20
 cityId: echigo-yuzawa
 regionId: japan
-summary: Estadia em Echigo-Yuzawa
+summary: 'Echigo-Yuzawa: dia na neve em GALA Yuzawa'
 status: planned
 hotelId: echigo-yuzawa-resort
-notes: Pernoite confirmado. Atividades na neve, ingressos e deslocamentos ainda não definidos.
-activities: []
+notes: 'Quarta-feira, dia útil: pistas mais vazias que no fim de semana. Proposta sem reserva.
+  GALA Yuzawa opera pistas de 19/12/2026 a 05/05/2027, conforme neve. Atividades, ingressos e
+  deslocamentos ainda não comprados. https://gala.co.jp/en/winter/'
+activities:
+  - id: 2027-01-20-gala-yuzawa
+    title: GALA Yuzawa — esqui, snowboard ou atividades na neve
+    type: attraction
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Acesso pela estação GALA Yuzawa (Shinkansen, um trecho curto a partir de
+      Echigo-Yuzawa, em operação na temporada de inverno) ou ônibus/táxi, conforme a localização
+      do Purpose Resort. Aluguel de equipamento e roupa no próprio centro; aula para iniciantes se
+      houver vaga. Quem não esquia pode usar o teleférico e as atividades de neve, sujeitas a vento
+      e neve. Conferir horários e preços no site oficial.
+  - id: 2027-01-20-ponshukan
+    title: Ponshukan e lojas da estação Echigo-Yuzawa
+    type: walk
+    status: optional
+    timezone: Asia/Tokyo
+    notes: Fim de tarde na estação, com lojas e comida local. Degustação de saquê só para adultos.

@@ -12,14 +12,16 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Planejar checkout antecipado do Wyndham, bagagens e transfer para Hehua T2 antes do HO1222
+    notes:
+      Planejar checkout antecipado do Wyndham, bagagens e transfer para Hehua T2 antes do HO1222
       das 11:20. Emissão pendente; horário de saída e antecedência a definir.
   - id: zhangjiajie-shanghai-flight
     title: Deslocamento Zhangjiajie → Shanghai
     type: flight
     status: confirmed
     transportId: zhangjiajie-shanghai-2027-01-14
-    notes: Juneyao Airlines HO1222, Zhangjiajie Hehua T2 → Shanghai Pudong T2. Pagamento confirmado para
+    notes:
+      Juneyao Airlines HO1222, Zhangjiajie Hehua T2 → Shanghai Pudong T2. Pagamento confirmado para
       quatro viajantes; emissão pendente. Checkout antecipado do Wyndham e transfer a definir.
     timezone: Asia/Shanghai
     time: 11:20

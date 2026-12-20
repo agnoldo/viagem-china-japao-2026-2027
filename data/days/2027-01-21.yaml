@@ -4,16 +4,17 @@ regionId: japan
 summary: Echigo-Yuzawa → Fujikawaguchiko e check-in no Hotel Regina
 status: planned
 hotelId: hotel-regina-kawaguchiko
-notes: "Plano sem bilhetes: Toki 308 08:43–09:57 até Ueno, caminhada e Oedo via Ueno-okachimachi →
+notes: 'Plano sem bilhetes: Toki 308 08:43–09:57 até Ueno, caminhada e Oedo via Ueno-okachimachi →
   Shinjuku-nishiguchi, Fuji Excursion 93 de JR Shinjuku 11:34–13:31 até Kawaguchiko. Conexão urbana
-  de 1h37. Regina confirmado, check-in 15:00–20:00; transfer final a combinar."
+  de 1h37. Regina confirmado, check-in 15:00–20:00; transfer final a combinar.'
 activities:
   - id: yuzawa-checkout
     type: hotel
     title: Checkout antecipado do Purpose Resort para o Toki 308
     status: confirmed
     timezone: Asia/Tokyo
-    notes: Limite contratado até 10:00; sair antes para o trem das 08:43. Preparar malas e alimentação
+    notes:
+      Limite contratado até 10:00; sair antes para o trem das 08:43. Preparar malas e alimentação
       na véspera. Horário de saída e acesso à estação a definir.
     hotelId: echigo-yuzawa-resort
   - id: yuzawa-ueno-train
@@ -48,6 +49,7 @@ activities:
     title: Check-in no Hotel Regina Kawaguchiko
     status: confirmed
     timezone: Asia/Tokyo
-    notes: Janela contratada 15:00–20:00. Chegada do trem a Kawaguchiko prevista para 13:31; transfer,
+    notes:
+      Janela contratada 15:00–20:00. Chegada do trem a Kawaguchiko prevista para 13:31; transfer,
       bagagem e almoço a combinar. Entrada antecipada no quarto não confirmada.
     hotelId: hotel-regina-kawaguchiko

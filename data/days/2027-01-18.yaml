@@ -13,7 +13,8 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Checkout antecipado do Novotel e transfer para Pudong a definir, com chegada ao aeroporto até
+    notes:
+      Checkout antecipado do Novotel e transfer para Pudong a definir, com chegada ao aeroporto até
       10:00 para o MU521 das 12:00. Terminal não informado.
   - id: arrive-tokyo
     type: flight
@@ -34,7 +35,8 @@ activities:
     type: hotel
     title: Check-in e pernoite no Ueno Woo Hotel
     status: confirmed
-    notes: Dois quartos Double Room, sem refeições. Check-in de 15:00 a 21:00. Chegada do MU521 a Narita
+    notes:
+      Dois quartos Double Room, sem refeições. Check-in de 15:00 a 21:00. Chegada do MU521 a Narita
       às 15:55; prever imigração, bagagens e transfer. Horário de chegada ao hotel ainda a definir.
     hotelId: ueno-woo-hotel
     timezone: Asia/Tokyo

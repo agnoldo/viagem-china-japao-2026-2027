@@ -12,7 +12,8 @@ activities:
     status: confirmed
     timezone: Asia/Shanghai
     hotelId: chengdu-hotel
-    notes: Checkout geral até 12:00. Sair antes para embarcar em Chengdu East às 11:18; horário de saída
+    notes:
+      Checkout geral até 12:00. Sair antes para embarcar em Chengdu East às 11:18; horário de saída
       e transfer a definir.
   - id: chengdu-station-buffer
     title: Buffer de checkout, bagagens e acesso à estação
@@ -26,7 +27,8 @@ activities:
     type: train
     status: planned
     transportId: chengdu-chongqing-2027-01-08
-    notes: Chengdu East → Chongqing North, 1ª classe para quatro viajantes. Solicitação enviada, emissão
+    notes:
+      Chengdu East → Chongqing North, 1ª classe para quatro viajantes. Solicitação enviada, emissão
       pendente. Chegada e número não informados.
     timezone: Asia/Shanghai
     time: 11:18
@@ -43,7 +45,8 @@ activities:
     time: 18:00
     timezone: Asia/Shanghai
     placeId: chongqing-hongyadong
-    notes: Jiefangbei e Hongyadong ao anoitecer apenas após check-in, se operação, lotação e segurança
+    notes:
+      Jiefangbei e Hongyadong ao anoitecer apenas após check-in, se operação, lotação e segurança
       permitirem. Horário sugerido, ajustar ao trem real.
   - id: chongqing-hotpot
     title: Hot pot de Chongqing

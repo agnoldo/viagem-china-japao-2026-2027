@@ -1,7 +1,7 @@
 date: 2027-01-10
 cityId: chongqing
 regionId: china
-summary: "Chongqing: checkout do SEYA e mudança para o Ji junto à estação"
+summary: 'Chongqing: checkout do SEYA e mudança para o Ji junto à estação'
 status: planned
 notes: Checkout do SEYA antes de 12h; Ji confirmado para a noite de 10–11/01. Combinar depósito de
   bagagem no SEYA e recuperá-la antes do deslocamento. Preservar chegada ao Ji no início da noite e
@@ -12,7 +12,8 @@ activities:
     title: Manhã leve e guarda de malas no SEYA
     type: free-time
     status: planned
-    notes: Combinar guarda e retirada das malas; priorizar checkout e mudança para o Ji. Sem excursão de
+    notes:
+      Combinar guarda e retirada das malas; priorizar checkout e mudança para o Ji. Sem excursão de
       dia inteiro.
     timezone: Asia/Shanghai
   - id: seya-checkout
@@ -29,9 +30,10 @@ activities:
     status: planned
     time: 19:00
     timezone: Asia/Shanghai
-    notes: "Horário sugerido, ajustar ao percurso. Destino: metrô Chongqingdong (重庆东站), saída 5; imagem
+    notes:
+      'Horário sugerido, ajustar ao percurso. Destino: metrô Chongqingdong (重庆东站), saída 5; imagem
       da família indica 615 m/9 min a pé até o Ji. Confirmar linhas, conexões, elevadores e
-      funcionamento; Chayuan não é a estação de destino indicada. Táxi como alternativa."
+      funcionamento; Chayuan não é a estação de destino indicada. Táxi como alternativa.'
   - id: ji-checkin
     title: Check-in no Ji e descanso
     type: hotel
@@ -39,6 +41,7 @@ activities:
     time: 20:30
     timezone: Asia/Shanghai
     hotelId: chongqing-ji-east
-    notes: Chegada estimada, hospedagem confirmada. Preparar malas e alimentação para o trem solicitado
+    notes:
+      Chegada estimada, hospedagem confirmada. Preparar malas e alimentação para o trem solicitado
       às 08:08 do dia seguinte; emissão pendente.
 hotelId: chongqing-ji-east

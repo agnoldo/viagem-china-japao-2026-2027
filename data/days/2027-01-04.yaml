@@ -1,30 +1,47 @@
 date: 2027-01-04
 cityId: beijing
 regionId: china
-summary: 'Beijing: Summer Palace flexível ou Mutianyu'
+summary: 'Beijing: Mutianyu como plano principal'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: Dia de ajuste meteorológico e preparação para o voo de 05/01. Mutianyu substitui Summer
-  Palace se a visita de 02/01 não ocorrer; não somar os dois.
+notes: 'Segunda-feira, primeiro dia útil após o feriado de Ano-Novo: menos público que no sábado
+  02/01. Cidade Proibida e vários museus fecham às segundas; Mutianyu abre todos os dias
+  (inverno, 16/11–15/03: 08:00–17:30, venda até 16:30, segundo o site oficial). Sair do hotel
+  por volta das 08:00, cerca de 1h30 de estrada. Voltar até 15:00–15:30 para escapar do pico das
+  17h–19h e preparar o voo cedo de 05/01. Se a previsão for ruim, trocar com 02/01.'
 activities:
-  - id: 2027-01-04-summer-palace
-    title: Summer Palace / Palácio de Verão
+  - id: mutianyu-private-transfer
+    title: Transporte privado para Mutianyu
+    type: transfer
+    status: planned
+    timezone: Asia/Shanghai
+    notes: 'Não reservado. Opções pesquisadas em 20/12/2026 para quatro adultos, com retirada no
+      hotel e espera no local: (1) GetYourGuide "Mutianyu Great Wall Private Trip with English
+      Driver" (Jenny''s Guide & Driver Service, nota 5 com 3.141 avaliações): US$ 260,44 no
+      total para 04/01, saída 08:00, cerca de 8 h, inclui ingresso de entrada e ônibus interno;
+      teleférico/tobogã, refeições e gorjeta à parte; cancelamento grátis até 24 h antes e
+      pagamento depois. https://www.getyourguide.com/beijing-l186/beijing-mutianyu-great-wall-private-trip-with-entry-fee-t683562/
+      (2) Trip.com "Mutianyu private chartered tour, one car per family" (produto 108169759,
+      nota 4,9): pacote carro Comfort de 5 lugares para 4 pessoas com ingresso e transfer, cerca
+      de R$ 203 por pessoa (R$ 814 no total) com desconto temporário; cancelamento grátis até a
+      véspera. https://www.trip.com/things-to-do/detail/108169759/ (3) Mais barato: DiDi ida e
+      volta, cerca de ¥200–300 por trecho, pago no Alipay; pedir a volta na área de desembarque
+      da vila antes das 17h e recusar táxis informais. Preços variam por data; conferir no
+      momento da compra.'
+  - id: 2027-01-04-mutianyu
+    title: Mutianyu Great Wall
     type: attraction
     status: planned
     timezone: Asia/Shanghai
-    placeId: beijing-summer-palace
-    notes: Plano flexível sujeito a clima, acesso e ingresso.
-  - id: 2027-01-04-mutianyu-backup
-    title: 'Mutianyu: alternativa meteorológica'
-    type: attraction
-    status: optional
-    timezone: Asia/Shanghai
     placeId: great-wall-mutianyu
-    notes: Apenas se substituir 02/01; confirmar clima/operação e transporte privado.
+    notes: 'Ingresso nominal com passaporte. Teleférico ou chairlift: cerca de ¥100 só ida e ¥140
+      ida e volta por pessoa; tobogã depende de operação no inverno. Condicionado a clima e
+      operação; com neve, gelo, vento forte ou baixa visibilidade, usar 02/01 se ainda houver
+      tempo de trocar. https://en.mutianyugreatwall.com/'
   - id: beijing-flight-prep
     title: Preparar checkout antecipado e transfer para PEK T2
     type: note
     status: planned
     timezone: Asia/Shanghai
-    notes: Voo confirmado às 11:40 de 05/01; chegar ao aeroporto às 08:40. Saída do hotel e transfer
-      a definir.
+    notes: Voo confirmado às 11:40 de 05/01; chegar ao aeroporto às 08:40. Deixar malas prontas na
+      noite de 04/01 e pedir o carro para cerca de 07:30.

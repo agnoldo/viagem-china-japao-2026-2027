@@ -14,7 +14,8 @@ activities:
     hotelId: ueno-woo-hotel
     status: confirmed
     timezone: Asia/Tokyo
-    notes: Limite contratado até 11:00, mas sair antes do trem das 08:54. Horário de saída, trajeto até
+    notes:
+      Limite contratado até 11:00, mas sair antes do trem das 08:54. Horário de saída, trajeto até
       JR Ueno e antecedência a definir.
   - id: tokyo-echigo-yuzawa
     type: train
@@ -40,6 +41,7 @@ activities:
     title: Check-in no Purpose Resort Echigo-Yuzawa Kura
     hotelId: echigo-yuzawa-resort
     status: confirmed
-    notes: Disponível das 15:00 até meia-noite; não é chegada agendada. Avisar previamente o horário de
+    notes:
+      Disponível das 15:00 até meia-noite; não é chegada agendada. Avisar previamente o horário de
       chegada. Apartamento de dois quartos, quatro camas, sem refeições.
     timezone: Asia/Tokyo

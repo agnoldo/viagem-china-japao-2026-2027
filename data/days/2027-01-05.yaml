@@ -19,8 +19,9 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Planejar checkout e percurso com margem para chegar às 08:40; trajeto e horário de saída
-      ainda não definidos.
+    notes: Não reservado. Sugestão para chegar às 08:40 com malas de quatro pessoas, checkout
+      expresso por volta de 07:15 e carro DiDi de 6 lugares (六座) ou táxi para PEK T2 às 07:30,
+      com margem para trânsito da manhã. Conferir tempo e preço no app na véspera.
   - id: beijing-chengdu-flight
     title: Sichuan Airlines 3U8894 · Beijing Capital → Chengdu Shuangliu
     type: flight

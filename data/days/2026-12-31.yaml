@@ -30,8 +30,11 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Transporte para quatro com malas a definir; não fixar chegada ao hotel a partir do pouso
-      das 14:45.
+    notes: 'Não reservado. Opção recomendada com malas: carro DiDi de 6 lugares (六座) ou táxi da
+      fila oficial até o Pan Pacific, cerca de 1 h e cerca de ¥200 durante o dia. Alternativa
+      barata: Daxing Airport Express (cerca de ¥35 por pessoa, 20 min até Caoqiao) e metrô com
+      baldeação, ruim com bagagem. Não fixar chegada ao hotel a partir do pouso das 14:45.
+      https://chinahighlights.com/beijing/how-to-get-beijing-city-daxing-airport.htm'
   - id: beijing-hotel-checkin
     type: hotel
     title: Check-in no Pan Pacific Beijing

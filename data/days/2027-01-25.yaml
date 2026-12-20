@@ -4,7 +4,8 @@ regionId: japan
 summary: Estadia em Tokyo
 status: planned
 hotelId: hotel-monterey-hanzomon
-notes: Hospedagem confirmada. Passeios e horários ainda não definidos.
+notes: 'Segunda-feira: Tokyo National Museum e muitos museus fecham. Proposta sem reserva: Tokyo
+  tradicional de manhã e vista da cidade ao pôr do sol. Horários e ingressos a confirmar.'
 activities:
   - id: monterey-breakfast-25
     type: meal
@@ -13,3 +14,22 @@ activities:
     hotelId: hotel-monterey-hanzomon
     timezone: Asia/Tokyo
     notes: Incluído para dois hóspedes por quarto, quatro no total. Horário ainda não informado.
+  - id: 2027-01-25-asakusa
+    title: Asakusa — Senso-ji e Nakamise
+    type: attraction
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Chegar cedo, antes das excursões. Metrô a partir de Hanzomon com baldeação.
+  - id: 2027-01-25-akihabara
+    title: Akihabara à tarde
+    type: walk
+    status: optional
+    timezone: Asia/Tokyo
+    notes: Lojas de games, anime e eletrônicos; sem horário rígido.
+  - id: 2027-01-25-shibuya-sky
+    title: Shibuya Sky ao pôr do sol e cruzamento de Shibuya
+    type: attraction
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Horário do pôr do sol esgota primeiro; comprar no site oficial assim que abrir a venda.
+      Terraço fecha com vento ou chuva. https://www.gotokyo.org/en/spot/1749/index.html
