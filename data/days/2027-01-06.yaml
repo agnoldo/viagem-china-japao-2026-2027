@@ -18,6 +18,11 @@ activities:
     travelBufferMinutes: 60
     notes: Reserva nominal para dois adultos e dois adolescentes; levar passaportes. Janela de
       referência para 06/01 por volta de 23/12/2026, sujeita à regra vigente e disponibilidade.
+      Horário de inverno no site oficial, entrada da manhã 08:00–12:00 e da tarde 12:00–16:30.
+      Reservar a entrada da manhã e chegar às 08:00, quando os pandas estão mais ativos; quarta
+      é dia útil. Do Kaiman, DiDi ou táxi para chegar na abertura; metrô Linha 3 até Panda
+      Avenue é mais barato, mas a base fica longe da estação.
+      https://www.panda.org.cn/en/service/opentime/
       Confirmar horários de inverno. https://www.panda.org.cn/en/service/ticket/
   - id: chengdu-lunch
     title: Almoço em Chengdu

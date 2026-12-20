@@ -15,8 +15,13 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: 'Não reservado. Opções pesquisadas em 20/12/2026 para quatro adultos, com retirada no
-      hotel e espera no local: (1) GetYourGuide "Mutianyu Great Wall Private Trip with English
+    notes: 'Não reservado. Recomendação para a família, DiDi ida e volta (cerca de ¥200–300 por
+      trecho para os quatro, cerca de 1h30, pago no Alipay), muito mais barato que carro com
+      motorista. Na volta, pedir o carro na área de desembarque da vila antes das 17h e recusar
+      táxis informais. Ônibus público é possível, mas lento, 916 Express de Dongzhimen até
+      Huairou e outro transporte até Mutianyu, cerca de 2h30 por trecho e ¥30 por pessoa,
+      placas só em chinês. Se preferirem tudo resolvido, opções pesquisadas em 20/12/2026 para
+      quatro, com retirada no hotel e espera no local: (1) GetYourGuide "Mutianyu Great Wall Private Trip with English
       Driver" (Jenny''s Guide & Driver Service, nota 5 com 3.141 avaliações): US$ 260,44 no
       total para 04/01, saída 08:00, cerca de 8 h, inclui ingresso de entrada e ônibus interno;
       teleférico/tobogã, refeições e gorjeta à parte; cancelamento grátis até 24 h antes e
@@ -24,10 +29,8 @@ activities:
       (2) Trip.com "Mutianyu private chartered tour, one car per family" (produto 108169759,
       nota 4,9): pacote carro Comfort de 5 lugares para 4 pessoas com ingresso e transfer, cerca
       de R$ 203 por pessoa (R$ 814 no total) com desconto temporário; cancelamento grátis até a
-      véspera. https://www.trip.com/things-to-do/detail/108169759/ (3) Mais barato: DiDi ida e
-      volta, cerca de ¥200–300 por trecho, pago no Alipay; pedir a volta na área de desembarque
-      da vila antes das 17h e recusar táxis informais. Preços variam por data; conferir no
-      momento da compra.'
+      véspera. https://www.trip.com/things-to-do/detail/108169759/ Preços variam por data;
+      conferir no momento da compra. https://mychina.guide/questions/what-best-way-travel-between-beijing-mutianyu-great-wall-how-handle-transport'
   - id: 2027-01-04-mutianyu
     title: Mutianyu Great Wall
     type: attraction

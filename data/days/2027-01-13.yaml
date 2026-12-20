@@ -5,7 +5,11 @@ summary: Grand Canyon e Glass Bridge; Furong como alternativa de dia inteiro
 status: planned
 notes: Somente Grand Canyon/Glass Bridge no plano principal, linha B ou B1 conforme oferta e
   condições. Não combinar com Golden Whip Stream. Furong substitui o dia inteiro ou exige noite
-  adicional com revisão da saída para Shanghai.
+  adicional com revisão da saída para Shanghai. Revisão de 20/12/2026, se Tianmen não acontecer
+  em 11/01, ele substitui o Grand Canyon hoje (cerca de 1 h de carro de Wulingyuan até o
+  Portão da Montanha). Grand Canyon fica a cerca de 40 min do Wyndham, táxi ou DiDi cerca de
+  ¥100–150 por trecho para os quatro. Há ônibus de manhã saindo da rodoviária de Wulingyuan,
+  mais barato; pedir o horário atual ao hotel na véspera.
 activities:
   - id: 2027-01-13-canyon-transfer
     title: Transfer Wyndham → Grand Canyon
@@ -23,9 +27,11 @@ activities:
     time: 08:30
     endTime: 12:30
     timezone: Asia/Shanghai
-    notes: Linha B ou B1 conforme oferta e condição do dia; confirmar inclusões, operação de
-      inverno, faixa de entrada e compra. Horários sugeridos, sem ingresso reservado; não somar
-      Golden Whip Stream.
+    notes: 'Linha B (ponte de vidro + descida do cânion + barco), cerca de ¥178 por pessoa mais
+      seguro de ¥3, em blog de 2026; leva 3–4 h, boa parte descendo escadas. Ingresso nominal
+      com janela de 2 h; a de 08:00 tem menos fila. Vendas abrem 30 dias antes. Vento forte ou
+      neblina podem fechar a ponte. Horários sugeridos, sem ingresso reservado; não somar Golden
+      Whip Stream. https://www.babagoeschina.com/zhangjiajie-glass-bridge/'
     placeId: zhangjiajie-grand-canyon
   - id: 2027-01-13-lunch-transfer
     title: Almoço e retorno a Wulingyuan

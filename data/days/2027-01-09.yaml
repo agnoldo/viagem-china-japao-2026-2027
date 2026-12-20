@@ -13,7 +13,11 @@ activities:
     status: planned
     timezone: Asia/Shanghai
     placeId: chongqing-three-gorges-museum
-    notes: Confirmar abertura e reserva para os quatro.
+    notes: Entrada gratuita com passaporte; reserva antecipada abolida em 01/10/2025, segundo
+      guia de 2026. Terça a domingo, 09:00–17:00, fechado às segundas. Sábado tem mais fila na
+      segurança; chegar na abertura e usar a fila com atendente, porque as catracas podem não
+      ler passaporte estrangeiro. Cerca de 2–3 h. Conferir no site oficial.
+      https://chinafortravelers.com/guides/three-gorges-museum/
   - id: 2027-01-09-chongqing-liziba
     title: 'Liziba: metrô atravessando o prédio'
     type: attraction

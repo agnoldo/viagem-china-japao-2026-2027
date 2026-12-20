@@ -5,7 +5,13 @@ summary: "Chongqing → Zhangjiajie: chegada com buffer; Tianmen condicional"
 status: planned
 notes: Trem solicitado de Chongqing East às 08:08 para Zhangjiajie West, emissão pendente e chegada
   não informada. Reavaliar horários estimados de Tianmen, guarda-volumes e motorista quando houver
-  bilhete. Wyndham confirmado. Reduzir ou retirar 72 Qilou em caso de atraso, mau tempo ou cansaço.
+  bilhete. Wyndham confirmado. Reduzir ou retirar 72 Qilou em caso de atraso, mau tempo ou
+  cansaço. Revisão de 20/12/2026, os trens da manhã de Chongqing East levam cerca de 2h30–2h50,
+  então a chegada deve ficar perto de 10:30–11:00. Recomendação, fazer Tianmen hoje com um carro
+  privado de dia inteiro que leve as malas de bordo no porta-malas (estação → Tianmen → Wyndham),
+  resolvendo o guarda-volumes. A primeira dezena de dias de janeiro costuma ter céu mais limpo
+  que a segunda metade. Se chover, nevar ou o trem atrasar, ir direto ao Wyndham e fazer Tianmen
+  em 13/01 no lugar do Grand Canyon.
 activities:
   - id: ji-early-checkout
     title: Checkout antecipado do Ji e acesso à estação do bilhete
@@ -30,16 +36,25 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Após chegada real, combinar recepção, depósito e retirada das malas; capacidade e
-      funcionamento do guarda-volumes não confirmados. Se não houver margem para Tianmen, seguir
-      para Wulingyuan.
+    notes: 'Não reservado. Opção prática, contratar carro privado de dia inteiro (Trip.com,
+      busca "Zhangjiajie private car" ou 张家界 包车) com retirada na estação Zhangjiajie West,
+      espera em Tianmen com as malas no carro e entrega no Wyndham. Confirmar tamanho do carro
+      para quatro com malas de bordo (5 lugares deve bastar, mais barato) e motorista de língua chinesa com app de tradução. Preço
+      por carro não verificado nesta revisão; comparar duas cotações. Se não houver margem para
+      Tianmen, seguir direto para Wulingyuan, cerca de 1 h.'
   - id: 2027-01-11-tianmen
     title: Tianmen Mountain
     type: attraction
     status: optional
     timezone: Asia/Shanghai
-    notes: Somente se chegada real, bagagem, ingresso nominal, clima e operação permitirem. Confirmar
-      rota de inverno e margem antes de reservar; cancelar passeio se houver atraso.
+    notes: 'Desde 13/10/2026 só funciona a Linha C, com entrada pelo Portão da Montanha (Shanmen,
+      início da estrada das 99 curvas), não pela estação do teleférico do centro, que está em
+      obras sem data de reabertura. Teleférico expresso de 5 min, caverna Tianmen (999 degraus
+      ou escada rolante por ¥32) e escadas rolantes internas até o cume, com passarelas de vidro.
+      Combo Linha C ¥288 por adulto; ingresso nominal com horário, reservar 1–3 dias antes pelo
+      passaporte. Venda 07:30–16:00, última entrada 16:00, visita de 5–7 h. Passarelas de vidro
+      fecham com chuva ou neve. Telefone do parque 0744-8366666.
+      https://www.chinadiscovery.com/hunan/zhangjiajie/tianmen-mountain/visiting-routes.html'
     placeId: tianmen-mountain
   - id: zhangjiajie-luggage-pickup
     title: Retirada de bagagem e organização do transfer final
