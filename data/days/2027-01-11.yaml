@@ -1,7 +1,7 @@
 date: 2027-01-11
 cityId: zhangjiajie
 regionId: china
-summary: 'Chongqing → Zhangjiajie: chegada com buffer; Tianmen condicional'
+summary: "Chongqing → Zhangjiajie: chegada com buffer; Tianmen condicional"
 status: planned
 notes: Trem solicitado de Chongqing East às 08:08 para Zhangjiajie West, emissão pendente e chegada
   não informada. Reavaliar horários estimados de Tianmen, guarda-volumes e motorista quando houver
@@ -13,8 +13,7 @@ activities:
     status: planned
     timezone: Asia/Shanghai
     hotelId: chongqing-ji-east
-    notes:
-      Saída às 06:00 é estimativa para trem solicitado às 08:08, emissão pendente. Confirmar acesso
+    notes: Saída às 06:00 é estimativa para trem solicitado às 08:08, emissão pendente. Confirmar acesso
       e antecedência; reservar 10–15 min de caminhada com malas. Café não incluído e servido a
       partir de 07h; providenciar alimentação antes.
   - id: chongqing-zhangjiajie-train
@@ -39,8 +38,7 @@ activities:
     type: attraction
     status: optional
     timezone: Asia/Shanghai
-    notes:
-      Somente se chegada real, bagagem, ingresso nominal, clima e operação permitirem. Confirmar
+    notes: Somente se chegada real, bagagem, ingresso nominal, clima e operação permitirem. Confirmar
       rota de inverno e margem antes de reservar; cancelar passeio se houver atraso.
     placeId: tianmen-mountain
   - id: zhangjiajie-luggage-pickup
@@ -48,11 +46,10 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes:
-      Recuperar malas e prever alimentação. Motorista para quatro e bagagens ainda não contratado;
+    notes: Recuperar malas e prever alimentação. Motorista para quatro e bagagens ainda não contratado;
       72 Qilou só se couber antes de seguir ao hotel.
   - id: 2027-01-11-72-qilou
-    title: '72 Qilou: iluminação, apresentações e jantar'
+    title: "72 Qilou: iluminação, apresentações e jantar"
     type: attraction
     status: optional
     timezone: Asia/Shanghai
@@ -64,7 +61,6 @@ activities:
     type: hotel
     status: planned
     timezone: Asia/Shanghai
-    notes:
-      Chegada sem horário fixo; combinar transfer e avisar hotel se for tardia. Reserva confirmada;
+    notes: Chegada sem horário fixo; combinar transfer e avisar hotel se for tardia. Reserva confirmada;
       motorista e recepção tardia a conferir.
 hotelId: zhangjiajie-hotel
