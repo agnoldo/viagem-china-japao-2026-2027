@@ -212,3 +212,7 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
 - 06/01 substituído pela excursão reservada na Trip.com (produto 49509530: Dujiangyan, Panda Valley,
   Zhongshuge, ópera e Nanqiao), busca às 07:50; dados pessoais e localizador fora do repositório.
   Alternativa Leshan/centro de 06/01 removida. 07/01 sem a base de pandas, com compras leves no centro.
+- Beijing reorganizado a pedido da família (20/12/2026) para aliviar o primeiro dia após a viagem:
+  01/01 Templo do Céu de manhã, descanso e jantar com Dong Jian; 02/01 Cidade Proibida, Jingshan e
+  Shichahai opcional (venda a partir de 26/12, plano B 03/01 em 27/12); 03/01 Palácio de Verão, com
+  troca com Mutianyu de 04/01 conforme previsão.
