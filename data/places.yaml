@@ -331,8 +331,8 @@
     baiduCity: 北京
   mapLinks: {}
   description: 'Onde o imperador rezava por boas colheitas. O Salão de Oração, redondo e azul, foi construído sem pregos. De manhã cedo o parque se enche de moradores fazendo tai chi, dançando, jogando cartas e peteca chinesa, um retrato vivo de Beijing.'
-  officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  officialUrl: https://english.beijing.gov.cn/specials/ticketing/parks/202407/t20240719_3753312.html
+  notes: Ingresso combinado com reserva de 1 a 7 dias antes (WeChat "Temple of Heaven" ou Trip.com), passaporte na entrada. Salões fecham às segundas, exceto feriados.
 - id: beijing-hutongs
   cityId: beijing
   name:
@@ -1241,7 +1241,8 @@
   mapLinks: {}
   description: 'Rua comercial antiga ao sul da Praça da Paz Celestial, com lojas centenárias de chá, seda e sapatos de pano e um bondinho turístico. Bom lugar para provar lanches de Beijing e ver como era o comércio antigo.'
   officialUrl: null
-  notes: Único bairro histórico escolhido para 03/01; não somar Shichahai.
+  notes:
+    Caminhada de 03/01 depois do Templo do Céu; Shichahai opcional no fim da tarde pela Linha 8.
     Caminhada conforme frio e disposição.
 - id: beijing-summer-palace
   cityId: beijing
@@ -2445,3 +2446,35 @@
   description: 'Contraste total: a Takeshita Street, com moda jovem, crepes e lojas de doces coloridos, e ao lado a floresta silenciosa do santuário Meiji, com um portão torii de madeira de 12 m.'
   officialUrl: https://www.meijijingu.or.jp/en/
   notes: Proposta sem reserva. Endereço e coordenadas não registrados; usar a busca no mapa.
+- id: beijing-shichahai
+  cityId: beijing
+  name:
+    default: Shichahai (Qianhai e Houhai)
+    local: 什刹海
+  category: attraction
+  status: planned
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: null
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 什刹海 北京
+    amapKeyword: 什刹海
+    amapCity: 北京
+    baiduKeyword: 什刹海
+    baiduCity: 北京
+  mapLinks: {}
+  description: 'Três lagos ligados no coração da velha Beijing, cercados por hutongs (vielas tradicionais), bares, lojinhas e as Torres do Tambor e do Sino. No inverno, quando o gelo engrossa, o lago vira pista pública de patinação e de cadeiras-trenó empurradas com bastões, um programa típico de Beijing. Dá para fazer passeio de riquixá pelos hutongs.'
+  officialUrl: null
+  notes: Estação Shichahai do metrô Linha 8. Lagos e ruas gratuitos; pista de gelo depende do congelamento e tem ingresso próprio.
