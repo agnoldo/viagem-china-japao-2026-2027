@@ -199,3 +199,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   como plano B. Nada reservado; status mantidos.
 - Filas VIP do Forest Park suspensas desde 04/08/2026 (travelchinawith.me); preços da Trip.com não
   visíveis sem o app.
+- 04/01: carro privado da Trip.com (produto 108169759) marcado como confirmado, informado pela
+  família em 20/12/2026; detalhes do pacote e horário de busca a conferir no voucher.
