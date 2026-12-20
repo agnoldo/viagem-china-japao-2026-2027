@@ -30,10 +30,11 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: 'Não reservado. Opção recomendada com malas: carro DiDi de 6 lugares (六座) ou táxi da
-      fila oficial até o Pan Pacific, cerca de 1 h e cerca de ¥200 durante o dia. Alternativa
-      barata: Daxing Airport Express (cerca de ¥35 por pessoa, 20 min até Caoqiao) e metrô com
-      baldeação, ruim com bagagem. Não fixar chegada ao hotel a partir do pouso das 14:45.
+    notes: 'Não reservado. Família com mala de bordo e mochilas. Táxi da fila oficial ou DiDi
+      comum até o Pan Pacific, cerca de 1 h e cerca de ¥200 no total durante o dia. Metrô custa
+      quase o mesmo para quatro (Daxing Airport Express cerca de ¥35 por pessoa até Caoqiao, 20
+      min, depois Linha 10 e Linha 4 até Xidan, cerca de 1h15 no total), então o táxi compensa
+      depois de dois voos longos. Não fixar chegada ao hotel a partir do pouso das 14:45.
       https://chinahighlights.com/beijing/how-to-get-beijing-city-daxing-airport.htm'
   - id: beijing-hotel-checkin
     type: hotel

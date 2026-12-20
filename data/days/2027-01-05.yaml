@@ -19,9 +19,10 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Não reservado. Sugestão para chegar às 08:40 com malas de quatro pessoas, checkout
-      expresso por volta de 07:15 e carro DiDi de 6 lugares (六座) ou táxi para PEK T2 às 07:30,
-      com margem para trânsito da manhã. Conferir tempo e preço no app na véspera.
+    notes: Não reservado. Sugestão para chegar às 08:40, checkout expresso por volta de 07:15 e
+      táxi ou DiDi comum para PEK T2 às 07:30, com margem para trânsito da manhã. Com quatro
+      pessoas o carro custa perto do metrô com Capital Airport Express e evita baldeações cedo.
+      Conferir tempo e preço no app na véspera.
   - id: beijing-chengdu-flight
     title: Sichuan Airlines 3U8894 · Beijing Capital → Chengdu Shuangliu
     type: flight
@@ -37,9 +38,10 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Não reservado. Após pouso às 14:40, carro DiDi de 6 lugares (六座) ou táxi da fila
-      oficial do T1 até o Kaiman em Taikoo Li, cerca de 20 km e 40 min conforme trânsito.
-      Metrô é mais barato, mas exige baldeação com malas. Conferir preço no app.
+    notes: 'Metrô recomendado com bagagem leve, Linha 10 do T1 até Taipingyuan, baldeação para a
+      Linha 3 até Chunxi Road (saídas C ou D), cerca de 30–40 min e ¥5–7 por pessoa; Taikoo Li
+      fica ao lado. Táxi ou DiDi, cerca de ¥50–60 fora do pico e 35–50 min.
+      https://chinatrain12306.com/travel/shuangliu-airport-chunxi-road.htm'
   - id: chengdu-hotel-checkin
     title: Check-in no Kaiman Top Floor High Altitude Hotel
     type: hotel

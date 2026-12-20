@@ -21,8 +21,10 @@ activities:
     status: confirmed
     hotelId: hotel-monterey-hanzomon
     timezone: Asia/Tokyo
-    notes: Limite de checkout; não é saída agendada. Definir transfer para o voo QR809, que parte de
-      Narita T2 às 16:55.
+    notes: Limite de checkout; não é saída agendada. Voo QR809 parte de Narita T2 às 16:55. Sugestão,
+      sair às 11:00 e ir de metrô até Ueno (Hanzomon Line com baldeação, ou outra rota do app) e
+      pegar o Keisei Skyliner em Keisei Ueno até Narita T2 (cerca de 40–45 min), chegando por volta
+      de 13:00. Alternativa, Narita Express a partir de Tokyo Station.
     time: 11:00
   - id: depart-qr809
     type: flight

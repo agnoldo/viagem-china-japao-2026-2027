@@ -12,9 +12,9 @@ activities:
     status: confirmed
     timezone: Asia/Shanghai
     hotelId: chengdu-hotel
-    notes: Checkout geral até 12:00. Sugestão, sair do Kaiman às 10:00 de DiDi ou táxi para
-      Chengdu East (cerca de 30 min) e chegar às 10:30. Estrangeiros entram pelo portão manual
-      com passaporte, o que pede mais margem.
+    notes: Checkout geral até 12:00. Sugestão, sair do Kaiman às 10:00 e pegar o metrô Linha 2
+      em Chunxi Road direto até Chengdu East (sem baldeação, cerca de 25 min), chegando por volta
+      de 10:30. Estrangeiros entram pelo portão manual com passaporte, o que pede mais margem.
   - id: chengdu-station-buffer
     title: Buffer de checkout, bagagens e acesso à estação
     type: transfer
@@ -37,8 +37,9 @@ activities:
     status: planned
     timezone: Asia/Shanghai
     notes: Preservar margem para desembarque, malas e transporte ao hotel antes dos passeios. De
-      Chongqing North ao SEYA em Jiefangbei, carro DiDi de 6 lugares ou táxi, cerca de 30–40
-      min; o metrô exige baldeação com malas. Sexta à noite, Hongyadong lota; as luzes ficam
+      Chongqing North ao SEYA em Jiefangbei, metrô com baldeação ou táxi/DiDi, cerca de 30–40
+      min; conferir a rota no app de mapas, porque Chongqing North tem duas praças com acessos
+      diferentes. Sexta à noite, Hongyadong lota; as luzes ficam
       acesas até tarde, então ir depois do jantar evita o pico.
   - id: 2027-01-08-chongqing-hongyadong
     title: Hongyadong e Jiefangbei

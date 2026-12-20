@@ -13,9 +13,11 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Sugestão, checkout às 07:45 e DiDi de 6 lugares ou táxi às 08:00 para Pudong (50–70
-      min, cerca de ¥140–260), chegando por volta de 09:10, antes do limite de 10:00 do MU521 das
-      12:00. Segunda de manhã tem trânsito. Terminal não informado; conferir na China Eastern.
+    notes: Sugestão, checkout às 07:30 e metrô até Pudong (Linha 2 até o aeroporto, cerca de 1
+      h, ou Maglev a partir de Longyang Road), chegando por volta de 09:00, antes do limite de
+      10:00 do MU521 das 12:00. Táxi ou DiDi às 08:00 também funciona (50–70 min, cerca de
+      ¥140–260), mas segunda de manhã tem trânsito. Terminal não informado; conferir na China
+      Eastern.
   - id: arrive-tokyo
     type: flight
     title: Shanghai → Tokyo
@@ -36,7 +38,10 @@ activities:
     title: Check-in e pernoite no Ueno Woo Hotel
     status: confirmed
     notes: Dois quartos Double Room, sem refeições. Check-in de 15:00 a 21:00. Chegada do MU521 a Narita
-      às 15:55; prever imigração, bagagens e transfer. Horário de chegada ao hotel ainda a definir.
+      às 15:55; prever imigração, bagagens e transfer. Sugestão, Keisei Skyliner de Narita até
+      Keisei Ueno, cerca de 40 min, ¥2.580 (¥2.310 comprando online); opção mais barata, Keisei
+      Limited Express, ¥1.060 e 80–90 min. De Keisei Ueno ao hotel em Higashiueno, cerca de 15 min a pé ou táxi curto.
+      https://tokyocheapo.com/travel/narita-to-ueno
     hotelId: ueno-woo-hotel
     timezone: Asia/Tokyo
 hotelId: ueno-woo-hotel
