@@ -381,3 +381,18 @@ describe('plano atual com dados incompletos', () => {
     expect(() => validateContent(copy)).toThrow(/Checkout/);
   });
 });
+
+describe('descrições dos passeios', () => {
+  it('explica cada atração planejada ou opcional ligada a um local', () => {
+    const ids = new Set(
+      content.days
+        .flatMap((d) => d.activities)
+        .filter((a) => a.type === 'attraction' && a.placeId && a.status !== 'cancelled')
+        .map((a) => a.placeId!),
+    );
+    const missing = [...ids].filter(
+      (id) => !content.places.find((p) => p.id === id)?.description.trim(),
+    );
+    expect(missing).toEqual([]);
+  });
+});

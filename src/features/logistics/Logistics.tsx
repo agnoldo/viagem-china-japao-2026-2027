@@ -352,6 +352,11 @@ export function PlaceDetail({ hotel = false }: { hotel?: boolean }) {
           <p>Telefone: {place.phone ?? 'a preencher'}</p>
         </Section>
       )}
+      {place.description && (
+        <Section title="Sobre">
+          <p>{place.description}</p>
+        </Section>
+      )}
       <Section title="Instruções">
         <p>{place.notes}</p>
         {place.officialUrl && (

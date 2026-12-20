@@ -22,6 +22,7 @@ activities:
     type: attraction
     status: planned
     timezone: Asia/Tokyo
+    placeId: chureito-pagoda
     notes: Logo após o café. Trem Fujikyu até Shimoyoshida e cerca de 400 degraus até o mirante;
       pode haver gelo. Sem ingresso.
   - id: 2027-01-22-oishi-park
@@ -29,6 +30,7 @@ activities:
     type: walk
     status: planned
     timezone: Asia/Tokyo
+    placeId: oishi-park
     notes: Pelo ônibus turístico Red Line a partir da estação Kawaguchiko; almoço na região
       (houtou, prato local).
   - id: 2027-01-22-kachikachi
@@ -36,4 +38,5 @@ activities:
     type: attraction
     status: optional
     timezone: Asia/Tokyo
+    placeId: kachikachi-ropeway
     notes: Mirante do Fuji e do lago; operação depende de vento. Conferir último horário.
