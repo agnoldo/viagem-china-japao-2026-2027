@@ -216,3 +216,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   01/01 Templo do Céu de manhã, descanso e jantar com Dong Jian; 02/01 Cidade Proibida, Jingshan e
   Shichahai opcional (venda a partir de 26/12, plano B 03/01 em 27/12); 03/01 Palácio de Verão, com
   troca com Mutianyu de 04/01 conforme previsão.
+- Cidade Proibida 02/01: pedido na Trip.com em confirmação (manhã, 2 adultos + 2 estudantes, Treasure Hall e
+  Clock Hall), resultado até 01/01 18:30; status planned até a emissão. Localizador não publicado.

@@ -17,11 +17,13 @@ activities:
     endTime: 12:30
     timezone: Asia/Shanghai
     placeId: forbidden-city
-    notes:
-      'Quatro reservas nominais oficiais, com os passaportes usados na compra. Venda abre 7 dias antes às 20:00 de
-      Beijing (09:00 de Brasília), então para 02/01 em 26/12/2026. Se não houver quatro vagas,
-      tentar 03/01 em 27/12 no mesmo horário e trocar este dia inteiro com o Palácio de Verão.
-      Fecha às segundas.
+    notes: 'Pedido feito pela família na Trip.com em 20/12/2026, sessão da manhã de 02/01, dois
+      adultos e dois estudantes, ingresso com Treasure Hall e Clock Hall. Status na Trip.com,
+      "Confirming"; a Trip.com tenta comprar quando a venda oficial abrir (26/12/2026, 20:00 de
+      Beijing, 09:00 de Brasília) e informa o resultado até 18:30 de 01/01/2027, no máximo.
+      Ainda não é ingresso emitido; conferir o app logo depois de 26/12. Se falhar, tentar 03/01
+      em 27/12 no mesmo horário e trocar este dia com o Palácio de Verão. Entrada nominal com os
+      quatro passaportes usados na compra. Número da reserva fica só no app. Fecha às segundas.
       https://ticket.dpm.org.cn/subject_booking/'
   - id: 2027-01-02-jingshan
     title: Jingshan após a Cidade Proibida
