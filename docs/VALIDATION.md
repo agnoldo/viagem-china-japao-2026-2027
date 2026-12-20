@@ -201,3 +201,6 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   visíveis sem o app.
 - 04/01: carro privado da Trip.com (produto 108169759) marcado como confirmado, informado pela
   família em 20/12/2026; detalhes do pacote e horário de busca a conferir no voucher.
+- 06 e 07/01 trocados a pedido da família (20/12/2026): Dujiangyan com Nanqiao em 06/01, pandas na
+  manhã de 07/01 (reserva por volta de 24/12) e tarde urbana ou Sanxingdui em 07/01. Alternativas e
+  ids com data renomeados.
