@@ -1,7 +1,7 @@
 date: 2027-01-01
 cityId: beijing
 regionId: china
-summary: 'Beijing: Cidade Proibida e Jingshan, sujeitos a reserva'
+summary: 'Beijing: Cidade Proibida e Jingshan, sujeitos a reserva; jantar com Dong Jian'
 status: confirmed
 hotelId: pan-pacific-beijing
 notes: 'Quatro reservas nominais oficiais, com os passaportes usados na compra. Janela de
@@ -29,3 +29,9 @@ activities:
     placeId: beijing-jingshan
     notes: Somente após confirmar as quatro entradas e a operação; não acumular o roteiro trocado de
       03/01.
+  - id: 2027-01-01-dinner-dong-jian
+    title: Jantar com Dong Jian
+    type: meal
+    status: confirmed
+    timezone: Asia/Shanghai
+    notes: Compromisso informado pela família. Horário e local ainda não registrados.
