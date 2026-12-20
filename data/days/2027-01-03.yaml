@@ -1,12 +1,16 @@
 date: 2027-01-03
 cityId: beijing
 regionId: china
-summary: 'Beijing: Templo do Céu e Qianmen/Dashilar'
+summary: 'Beijing: Templo do Céu, Qianmen/Dashilar e Shichahai opcional'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: Somente um bairro histórico. Se Cidade Proibida não tiver quatro vagas em 01/01, visitar
+notes: 'Domingo, último dia do feriado de Ano-Novo. Ordem sugerida, Templo do Céu de manhã
+  (moradores fazendo tai chi e dança no parque), almoço e caminhada em Qianmen/Dashilar e, se
+  houver energia, metrô Linha 8 de Qianmen a Shichahai (cerca de 15 min) para o fim de tarde nos
+  lagos. Os salões do Templo do Céu fecham às segundas desde 01/09/2026, por isso ele fica no
+  domingo. Se Cidade Proibida não tiver quatro vagas em 01/01, visitar
   Templo do Céu naquele dia e tentar o Palace Museum em 03/01, com nova reserva nominal oficial;
-  não acumular os dois roteiros.
+  não acumular os dois roteiros.'
 activities:
   - id: 2027-01-03-temple-of-heaven
     title: Temple of Heaven
@@ -14,11 +18,31 @@ activities:
     status: planned
     timezone: Asia/Shanghai
     placeId: temple-of-heaven
-    notes: Confirmar ingresso, abertura e condições de inverno; trocar com 01/01 se necessário.
+    notes: 'Comprar o ingresso combinado (parque + Salão de Oração pelas Boas Colheitas, Muro do
+      Eco e Altar Circular), cerca de ¥34 por adulto; a entrada simples (¥15) não abre os
+      salões. Menores de 18 anos podem ter entrada gratuita com documento; confirmar com o
+      passaporte na bilheteria. Reserva com horário de 1 a 7 dias antes pela conta oficial
+      "Temple of Heaven" no WeChat (opção para estrangeiros, com passaporte), ou no Trip.com;
+      no dia, bilheteria se houver vaga. Parque 06:00–22:00; salões 08:00–18:00, última entrada
+      17:30. Chegar cedo pelo portão leste ou sul. Trocar com 01/01 se necessário.
+      https://english.beijing.gov.cn/specials/ticketing/parks/202407/t20240719_3753312.html'
   - id: 2027-01-03-qianmen
     title: Qianmen e Dashilar
     type: walk
     status: planned
     timezone: Asia/Shanghai
     placeId: beijing-qianmen-dashilar
-    notes: Único bairro histórico do dia, conforme tempo e disposição; sem acrescentar Shichahai.
+    notes: Almoço e caminhada depois do Templo do Céu, a cerca de 2 km ao norte (táxi curto ou
+      metrô). Rua de pedestres de Qianmen, vielas de Dashilar e lanches de Beijing.
+  - id: 2027-01-03-shichahai
+    title: 'Shichahai: lagos, hutongs e patinação no gelo'
+    type: walk
+    status: optional
+    timezone: Asia/Shanghai
+    placeId: beijing-shichahai
+    notes: 'Opcional, no fim da tarde, se houver energia. Metrô Linha 8 de Qianmen até a estação
+      Shichahai. Passeio gratuito pelos lagos Qianhai e Houhai, ponte Yinding e vielas como
+      Yandai Xiejie. Patinação no gelo depende do lago congelar; em 2026 a pista de Houhai só
+      abriu em 20/01 (08:00–17:00; área geral ¥100 por pessoa, área de velocidade ¥40 em fim de
+      semana), então no início de janeiro pode não haver pista. Conferir no dia.
+      https://english.beijing.gov.cn/consuminginbeijing/onlyinbeijing/iceandsnow/updatesoficeandsnow/202601/t20260122_4455415.html'
