@@ -4,7 +4,11 @@ regionId: japan
 summary: Estadia em Fujikawaguchiko — região do Monte Fuji
 status: planned
 hotelId: hotel-regina-kawaguchiko
-notes: Pernoite confirmado. Passeios ainda não definidos; vista do Monte Fuji depende do clima.
+notes: 'Sexta-feira, único dia inteiro em Kawaguchiko. Proposta sem reserva: vistas do Fuji
+  pela manhã, quando o céu costuma estar mais limpo, e lago à tarde. Os fogos de inverno de
+  Kawaguchiko costumam ser só nos fins de semana a partir do fim de janeiro e o Saiko Ice
+  Festival começou em 31/01 em 2026; datas de 2027 não publicadas em 20/12/2026.
+  https://japan-trails.com/media/kawaguchiko-winter/'
 activities:
   - id: regina-breakfast-22
     type: meal
@@ -13,3 +17,23 @@ activities:
     timezone: Asia/Tokyo
     notes: Buffet das 07:00 às 10:00.
     hotelId: hotel-regina-kawaguchiko
+  - id: 2027-01-22-chureito
+    title: Chureito Pagoda (Arakurayama Sengen Park)
+    type: attraction
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Logo após o café. Trem Fujikyu até Shimoyoshida e cerca de 400 degraus até o mirante;
+      pode haver gelo. Sem ingresso.
+  - id: 2027-01-22-oishi-park
+    title: Oishi Park e margem norte do lago
+    type: walk
+    status: planned
+    timezone: Asia/Tokyo
+    notes: Pelo ônibus turístico Red Line a partir da estação Kawaguchiko; almoço na região
+      (houtou, prato local).
+  - id: 2027-01-22-kachikachi
+    title: Kachi Kachi Ropeway ao fim da tarde
+    type: attraction
+    status: optional
+    timezone: Asia/Tokyo
+    notes: Mirante do Fuji e do lago; operação depende de vento. Conferir último horário.

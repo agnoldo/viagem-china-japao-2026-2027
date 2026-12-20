@@ -1,24 +1,30 @@
 date: 2027-01-02
 cityId: beijing
 regionId: china
-summary: 'Beijing: Mutianyu como plano principal'
+summary: 'Beijing: Summer Palace; troca com Mutianyu conforme previsão'
 status: confirmed
 hotelId: pan-pacific-beijing
-notes: Decidir conforme clima/operação. 04/01 permanece reserva meteorológica; não visitar
-  Mutianyu duas vezes.
+notes: 'Sábado dentro do feriado de Ano-Novo (01–03/01/2027, sem dia de trabalho compensatório),
+  com mais público local. Mutianyu passou para segunda 04/01, dia útil e com menos gente; a
+  Cidade Proibida fecha às segundas, então 04/01 é o dia natural para a excursão longa. Decidir
+  em 31/12 ou 01/01 pela previsão: se 04/01 tiver vento forte, neve ou gelo e 02/01 estiver
+  melhor, trocar os dois dias inteiros (Summer Palace abre às segundas). Não visitar Mutianyu
+  duas vezes. Feriado: https://www.gov.cn/zhengce/content/202611/content_7085101.htm'
 activities:
-  - id: mutianyu-private-transfer
-    title: Transporte privado para Mutianyu
-    type: transfer
-    status: planned
-    timezone: Asia/Shanghai
-    notes: Contratar veículo para quatro e combinar ida/volta, bagagens e margem; transporte ainda
-      não reservado.
-  - id: 2027-01-02-mutianyu
-    title: Mutianyu Great Wall
+  - id: 2027-01-02-summer-palace
+    title: Summer Palace / Palácio de Verão
     type: attraction
     status: planned
     timezone: Asia/Shanghai
+    placeId: beijing-summer-palace
+    notes: Chegar cedo por causa do feriado. Lago Kunming pode estar congelado; patinação só se
+      estiver aberta oficialmente. Confirmar ingresso nominal e abertura de inverno.
+  - id: 2027-01-02-mutianyu-swap
+    title: 'Mutianyu: troca com 04/01 se a previsão pedir'
+    type: attraction
+    status: optional
+    timezone: Asia/Shanghai
     placeId: great-wall-mutianyu
-    notes: Condicionado a clima, ingresso e operação. Se houver neve, gelo, vento ou baixa
-      visibilidade, transferir para 04/01 e usar programação urbana flexível.
+    notes: Somente se 04/01 tiver previsão ruim e 02/01 estiver melhor. Nesse caso, Summer Palace
+      vai para 04/01 e o transporte privado é remarcado (as opções abaixo permitem cancelar sem
+      custo com 24 h ou mais de antecedência).
