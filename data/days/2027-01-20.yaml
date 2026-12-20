@@ -1,23 +1,38 @@
 date: 2027-01-20
 cityId: echigo-yuzawa
 regionId: japan
-summary: 'Echigo-Yuzawa: dia na neve em GALA Yuzawa'
+summary: 'Echigo-Yuzawa: dia na neve, esqui ou brincadeiras'
 status: planned
 hotelId: echigo-yuzawa-resort
-notes: 'Quarta-feira, dia útil: pistas mais vazias que no fim de semana. Proposta sem reserva.
-  GALA Yuzawa opera pistas de 19/12/2026 a 05/05/2027, conforme neve. Atividades, ingressos e
-  deslocamentos ainda não comprados. https://gala.co.jp/en/winter/'
+notes: 'Quarta-feira, dia útil, com menos gente que no fim de semana. Escolher uma das duas
+  opções com os adolescentes; nada reservado. Preços em ienes são referência da temporada
+  anterior publicada pela GALA e devem ser conferidos para 2026-27.'
 activities:
-  - id: 2027-01-20-gala-yuzawa
-    title: GALA Yuzawa — esqui, snowboard ou atividades na neve
+  - id: 2027-01-20-gala-ski
+    title: 'Opção A: esqui ou snowboard na GALA Yuzawa'
     type: attraction
-    status: planned
+    status: optional
     timezone: Asia/Tokyo
-    notes: Acesso pela estação GALA Yuzawa (Shinkansen, um trecho curto a partir de
-      Echigo-Yuzawa, em operação na temporada de inverno) ou ônibus/táxi, conforme a localização
-      do Purpose Resort. Aluguel de equipamento e roupa no próprio centro; aula para iniciantes se
-      houver vaga. Quem não esquia pode usar o teleférico e as atividades de neve, sujeitas a vento
-      e neve. Conferir horários e preços no site oficial.
+    notes: 'Pistas de 19/12/2026 a 05/05/2027, conforme neve. Acesso pela estação GALA Yuzawa
+      (Shinkansen, só no inverno) ou ônibus/táxi. Por pessoa: passe de 1 dia cerca de ¥5.900
+      comprado na web; aluguel de esqui ou prancha ¥6.500 e de jaqueta e calça ¥5.500 (reserva
+      online até 23:00 de dois dias antes). Aula em inglês na Canyons, dentro da GALA: particular
+      de 2 h para até 6 pessoas cerca de ¥33.000 no total, ou grupo de 2,5 h cerca de ¥12.000 por
+      pessoa (12 anos ou mais). Estimativa para quatro com passe, aluguel completo e aula
+      particular, cerca de ¥105.000. Luvas e gorro só para compra. Em mau tempo, aulas podem ser
+      canceladas; conferir o site às 06:00. https://gala.co.jp/en/winter/school/
+      https://gala.co.jp/en/winter/rental'
+  - id: 2027-01-20-yuzawa-kogen-snow-play
+    title: 'Opção B: Snow Play Park e ropeway em Yuzawa Kogen'
+    type: attraction
+    status: optional
+    timezone: Asia/Tokyo
+    notes: 'Sem esquiar. Base a cerca de 800 m da estação Echigo-Yuzawa. Trenó, snow tubing e
+      snowmobile no parque de neve, com subida de ropeway para ver as montanhas. Pacote parque +
+      ropeway válido de 25/12/2026 a 28/03/2027, cerca de US$ 26,58 por adulto na WAmazing
+      (cerca de US$ 106 para quatro). Horário de referência 08:30–17:00. Levar roupa
+      impermeável; na GALA também há aluguel de jaqueta e calça e de botas de neve.
+      https://www.wamazing.com/snow/resorts/yuzawa-kogen'
   - id: 2027-01-20-ponshukan
     title: Ponshukan e lojas da estação Echigo-Yuzawa
     type: walk
