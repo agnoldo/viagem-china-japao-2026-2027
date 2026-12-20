@@ -204,3 +204,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
 - 06 e 07/01 trocados a pedido da família (20/12/2026): Dujiangyan com Nanqiao em 06/01, pandas na
   manhã de 07/01 (reserva por volta de 24/12) e tarde urbana ou Sanxingdui em 07/01. Alternativas e
   ids com data renomeados.
+- Pandas em 07/01: pedido em lista de espera na Trip.com (2 adultos + 2 estudantes, manhã), resultado até
+  25/12; status mantido como planned até a emissão. Localizador não publicado.
