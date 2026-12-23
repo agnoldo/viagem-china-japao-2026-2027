@@ -216,9 +216,11 @@
     - teen-2
   nextFlightId: null
   bookingReferenceHint: null
-  notes: "Pagamento confirmado para quatro viajantes; emissão pendente, em processamento. Prazo
-    informado pela Trip.com: 16/11/2026 às 03:45, horário de Beijing (Asia/Shanghai). Franquia de
-    bagagem e operadora não informadas no anexo."
+  notes: "Bilhete emitido para os quatro viajantes (itinerário e recibo recebidos em 23/12/2026,
+    guardados fora do app). Franquia por pessoa, 1 bagagem de mão de até 5 kg (máx. 20x40x55 cm) e
+    20 kg despachados, sem limite de volumes (máx. 40x60x100 cm por volume). Atenção, malas de
+    bordo acima de 5 kg devem ser despachadas; a franquia de 20 kg cobre isso. Operadora não
+    informada."
   offlineInstructions: "14/01/2027: Juneyao Airlines HO1222, Zhangjiajie Hehua T2 às 11:20 → Shanghai
     Pudong T2 às 13:25, horários locais Asia/Shanghai. Pagamento confirmado; emissão pendente
     conforme o comprovante. Conferir emissão na Trip.com e guardar bilhetes no arquivo privado.

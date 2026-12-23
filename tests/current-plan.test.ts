@@ -272,7 +272,7 @@ describe('plano atual com dados incompletos', () => {
     }
     const flight = content.flights.find((f) => f.id === 'zhangjiajie-shanghai-2027-01-14')!;
     expect(flight.status).toBe('confirmed');
-    expect(flight.notes).toContain('emissão pendente');
+    expect(flight.notes).toContain('Bilhete emitido');
     expect(flight.from.airportCode).toBe('DYG');
     expect(flight.to.airportCode).toBe('PVG');
     expect(flight.flightNumber).toBe('HO1222');

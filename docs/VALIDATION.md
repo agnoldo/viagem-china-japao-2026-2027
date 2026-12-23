@@ -220,3 +220,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   Clock Hall), resultado até 01/01 18:30; status planned até a emissão. Localizador não publicado.
 - Trem Chengdu → Chongqing de 08/01: compra da Trip.com falhou em 25/12/2026 e foi estornada; registro
   passou a "Sem bilhete", classe nula, 11:18 só como referência; alternativas em 2ª classe e Shapingba.
+- Voo HO1222 de 14/01: bilhete emitido (23/12/2026); franquia registrada nas notas (mão 5 kg, despacho 20 kg
+  por pessoa). PDFs, nomes, números de bilhete e reserva fora do repositório.
