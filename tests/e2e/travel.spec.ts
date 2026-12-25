@@ -113,7 +113,7 @@ test('reabre sem rede e navega por todos os dias e cidades registrados', async (
     await reopened.goto(base + `#/trecho/${route.id}`);
     await expect(reopened.locator('body')).toContainText(route.from.station!.default!);
     await expect(reopened.locator('body')).toContainText(route.to.station!.default!);
-    await expect(reopened.locator('body')).toContainText(/emissão pendente/i);
+    await expect(reopened.locator('body')).toContainText(route.reservationStatus!);
     await expect(reopened.locator('.status-planned')).toBeVisible();
   }
   await reopened.goto(base + '#/trecho/ueno-shinjuku-2027-01-21');
@@ -124,7 +124,7 @@ test('reabre sem rede e navega por todos os dias e cidades registrados', async (
   await expect(reopened.locator('body')).toContainText('13:31');
   await reopened.goto(base + '#/trecho/zhangjiajie-shanghai-2027-01-14');
   await expect(reopened.locator('body')).toContainText('HO1222');
-  await expect(reopened.locator('body')).toContainText(/emissão pendente/i);
+  await expect(reopened.locator('body')).toContainText('Bilhete emitido');
   await reopened.goto(base + '#/local/chengdu-panda-base');
   await expect(reopened.getByRole('link', { name: 'Baidu Maps', exact: true })).toHaveAttribute(
     'href',
