@@ -264,7 +264,9 @@ describe('plano atual com dados incompletos', () => {
       expect(t.from.placeId).toBeTruthy();
       expect(t.to.placeId).toBeTruthy();
       expect(t.from.time).toBe(t.from.cityId === 'chengdu' ? '11:18' : '08:08');
-      expect(t.reservationStatus).toContain('emissão pendente');
+      expect(t.reservationStatus).toContain(
+        t.from.cityId === 'chengdu' ? 'Sem bilhete' : 'emissão pendente',
+      );
       expect(t.to.time).toBeNull();
       expect(t.trainNumber).toBeNull();
     }

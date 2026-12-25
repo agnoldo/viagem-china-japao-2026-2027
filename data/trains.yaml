@@ -62,20 +62,21 @@
       default: Chongqingbei (Chongqing North)
       local: null
   bookingReferenceHint: null
-  notes: Solicitação para quatro viajantes enviada à Trip.com. Emissão pendente. Abertura de vendas
-    informada para 25/12/2026 às 08:45; fuso da abertura não explicitado no anexo. Número do trem e
-    horário de chegada não informados.
-  offlineInstructions: Partida de Chengdudong (Chengdu East) às 11:18, horário local Asia/Shanghai,
-    com destino a Chongqingbei (Chongqing North). Solicitação em 1ª classe para quatro viajantes;
-    bilhetes ainda aguardam emissão. Conferir resultado da compra na Trip.com e guardar bilhetes no
-    arquivo privado. Confirmar número, chegada e antecedência antes de sair.
+  notes: Sem bilhete. A Trip.com não conseguiu comprar a 1ª classe do trem das 11:18 quando as vendas
+    abriram (25/12/2026) e estornou o valor. 11:18 fica só como horário de referência. Há trens de
+    alta velocidade a cada poucos minutos de Chengdu East para Chongqing North (cerca de 1h20) e
+    Shapingba (cerca de 1h), 2ª classe cerca de ¥148–158 por pessoa. Comprar qualquer trem entre
+    09:30 e 13:00, aceitando 2ª classe, no app Trip.com ou no 12306 com passaporte.
+  offlineInstructions: Sem bilhete emitido. Comprar um trem Chengdu East → Chongqing North ou
+    Shapingba e guardar o bilhete no arquivo privado. Confirmar número, chegada e antecedência antes
+    de sair.
   trainNumber: null
-  class: 1ª classe
+  class: null
   recommendedArrivalMinutes: null
   service:
     type: high-speed rail
     line: null
-  reservationStatus: Solicitação enviada; emissão pendente de abertura de vendas
+  reservationStatus: Sem bilhete; compra da Trip.com falhou em 25/12/2026 e foi estornada
 - id: chongqing-zhangjiajie-2027-01-11
   kind: train
   status: planned

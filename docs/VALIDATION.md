@@ -218,3 +218,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   troca com Mutianyu de 04/01 conforme previsão.
 - Cidade Proibida 02/01: pedido na Trip.com em confirmação (manhã, 2 adultos + 2 estudantes, Treasure Hall e
   Clock Hall), resultado até 01/01 18:30; status planned até a emissão. Localizador não publicado.
+- Trem Chengdu → Chongqing de 08/01: compra da Trip.com falhou em 25/12/2026 e foi estornada; registro
+  passou a "Sem bilhete", classe nula, 11:18 só como referência; alternativas em 2ª classe e Shapingba.
