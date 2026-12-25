@@ -1,20 +1,19 @@
 date: 2027-01-10
 cityId: chongqing
 regionId: china
-summary: "Chongqing: checkout do SEYA e mudança para o Ji junto à estação"
+summary: 'Chongqing: Ciqikou, show Chongqing 1949 e mudança para o Ji'
 status: planned
-notes: Checkout do SEYA antes de 12h; Ji confirmado para a noite de 10–11/01. Combinar depósito de
-  bagagem no SEYA e recuperá-la antes do deslocamento. Preservar chegada ao Ji no início da noite e
-  descanso para trem cedo em 11/01. Metrô é opção informada pela família; linha, conexões e último
-  serviço ainda a conferir.
+notes: 'Checkout do SEYA antes de 12h com as malas guardadas, almoço em Ciqikou, show Chongqing 1949
+  às 16:00 (confirmado) e volta ao SEYA para buscar as malas antes de seguir ao Ji, com chegada
+  por volta das 20h. Tempos de deslocamento aproximados; metrô Linha 1 do SEYA a Ciqikou leva
+  cerca de 40 min. Dormir cedo para o trem das 08:08 de 11/01.'
 activities:
   - id: chongqing-extra-day
-    title: Manhã leve e guarda de malas no SEYA
+    title: Manhã leve e malas guardadas no SEYA
     type: free-time
     status: planned
-    notes: Combinar guarda e retirada das malas; priorizar checkout e mudança para o Ji. Sem excursão de
-      dia inteiro.
     timezone: Asia/Shanghai
+    notes: Arrumar as malas e combinar a guarda na recepção do SEYA até a noite.
   - id: seya-checkout
     title: Checkout do SEYA antes de 12h
     type: hotel
@@ -22,23 +21,66 @@ activities:
     time: 12:00
     timezone: Asia/Shanghai
     hotelId: chongqing-hotel
-    notes: Horário limite do checkout, não horário de saída agendado. Combinar guarda das malas.
-  - id: chongqing-ji-metro
-    title: Recuperar malas e seguir de metrô ao Ji Hotel
+    notes: Horário limite do checkout. Deixar as malas guardadas no hotel.
+  - id: 2027-01-10-to-ciqikou
+    title: Metrô até Ciqikou
     type: transfer
     status: planned
-    time: 19:00
+    time: 12:00
+    endTime: 12:45
     timezone: Asia/Shanghai
-    notes: "Horário sugerido, ajustar ao percurso. Destino: metrô Chongqingdong (重庆东站), saída 5; imagem
-      da família indica 615 m/9 min a pé até o Ji. Confirmar linhas, conexões, elevadores e
-      funcionamento; Chayuan não é a estação de destino indicada. Táxi como alternativa."
+    notes: Metrô Linha 1 até a estação Ciqikou, cerca de 40 min; táxi ou DiDi é alternativa.
+  - id: 2027-01-10-ciqikou
+    title: Almoço e passeio em Ciqikou
+    type: walk
+    status: planned
+    time: 12:45
+    endTime: 15:15
+    timezone: Asia/Shanghai
+    placeId: chongqing-ciqikou
+    notes: Domingo, deve estar cheio. Sair até 15:15 para chegar ao teatro às 15:30, cerca de 10 min
+      de táxi; conferir a distância no app de mapas.
+  - id: 2027-01-10-chongqing-1949
+    title: Show Chongqing 1949
+    type: attraction
+    status: confirmed
+    time: 16:00
+    endTime: 17:15
+    timezone: Asia/Shanghai
+    placeId: chongqing-1949-theater
+    notes:
+      'Reservado na Trip.com, quatro lugares Deluxe na zona B (área giratória), sessão das 16:00.
+      Chegar às 15:30 com os passaportes e o e-ticket para trocar por ingressos de papel na
+      bilheteria. A entrada fecha 5 min depois do início; sem troca nem reembolso. Teatro
+      Chongqing 1949 Grand Theater (重庆1949大剧院), perto de Ciqikou, não o Chongqing Grand
+      Theatre. Término por volta de 17:15. Códigos e reserva ficam só no app.'
+  - id: 2027-01-10-back-to-seya
+    title: Volta ao SEYA para buscar as malas
+    type: transfer
+    status: planned
+    time: 17:30
+    endTime: 18:45
+    timezone: Asia/Shanghai
+    notes: Metrô Linha 1 (cerca de 40 min) ou táxi, depois retirar as malas e jantar leve perto do
+      hotel se der tempo.
+  - id: chongqing-ji-metro
+    title: Táxi com as malas até o Ji Hotel
+    type: transfer
+    status: planned
+    time: 19:15
+    endTime: 20:00
+    timezone: Asia/Shanghai
+    notes: 'Táxi ou DiDi do SEYA ao Ji, junto à estação Chongqing East (重庆东站); tempo aproximado,
+      conferir no app. Metrô também é possível, até Chongqingdong, saída 5, e cerca de 615 m a pé
+      até o Ji.'
   - id: ji-checkin
     title: Check-in no Ji e descanso
     type: hotel
     status: planned
-    time: 20:30
+    time: 20:00
     timezone: Asia/Shanghai
     hotelId: chongqing-ji-east
-    notes: Chegada estimada, hospedagem confirmada. Preparar malas e alimentação para o trem solicitado
-      às 08:08 do dia seguinte; emissão pendente.
+    notes:
+      Hospedagem confirmada, chegada estimada. Preparar malas e alimentação para o trem das 08:08
+      do dia seguinte; emissão pendente.
 hotelId: chongqing-ji-east

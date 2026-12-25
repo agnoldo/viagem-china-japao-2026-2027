@@ -618,8 +618,42 @@
     baiduKeyword: 磁器口古镇
     baiduCity: 重庆
   mapLinks: {}
+  description: 'Vila antiga de mil anos à beira do rio Jialing, que já foi porto de porcelana. Ruelas de pedra cheias de lanches de Chongqing, doces de gergelim, casas de chá e lojinhas.'
   officialUrl: null
-  notes: Local proposto; confirmar operação e endereço antes da viagem.
+  notes: Estação Ciqikou do metrô Linha 1. Lota em feriados e fins de semana.
+- id: chongqing-1949-theater
+  cityId: chongqing
+  name:
+    default: Chongqing 1949 Grand Theater
+    local: 重庆1949大剧院
+  category: attraction
+  status: confirmed
+  aliases: []
+  address:
+    default: null
+    local: null
+  phone: 023-65003888
+  coordinates:
+    wgs84:
+      lat: null
+      lon: null
+    gcj02:
+      lat: null
+      lon: null
+    bd09:
+      lat: null
+      lon: null
+  mapSearch:
+    apple: 重庆1949大剧院
+    amapKeyword: 重庆1949大剧院
+    amapCity: 重庆
+    baiduKeyword: 重庆1949大剧院
+    baiduCity: 重庆
+  mapLinks: {}
+  description: 'Teatro perto de Ciqikou, em Shapingba, feito para o espetáculo Chongqing 1949, que conta a história da cidade no fim da guerra civil com cenários enormes, efeitos e uma plateia que gira. Não confundir com o Chongqing Grand Theatre, que fica longe dali.'
+  officialUrl: null
+  notes: Buscar "重庆1949大剧院" no app de mapas chinês. Telefone de atendimento do teatro indicado no
+    comprovante.
 - id: chongqing-night-view
   cityId: chongqing
   name:
