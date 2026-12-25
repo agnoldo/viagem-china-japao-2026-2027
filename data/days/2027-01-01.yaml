@@ -26,14 +26,19 @@ activities:
       17:30. Chegar por volta de 09:00 pelo portão leste ou sul e ir embora quando bater o cansaço; o parque não tem horário de saída.
       https://english.beijing.gov.cn/specials/ticketing/parks/202407/t20240719_3753312.html'
   - id: 2027-01-01-qianmen
-    title: Qianmen e Dashilar
+    title: 'Qianmen Street e Dashilar: só se houver energia'
     type: walk
     status: optional
+    time: 12:00
+    endTime: 14:00
     timezone: Asia/Shanghai
     placeId: beijing-qianmen-dashilar
     notes:
-      Opcional, almoço e caminhada curta depois do Templo do Céu se houver energia, a cerca de 2 km ao norte (táxi curto ou
-      metrô). Rua de pedestres de Qianmen, vielas de Dashilar e lanches de Beijing.
+      Condicional. Fazer só se a família estiver bem depois do Templo do Céu; senão, almoçar perto
+      e voltar direto ao hotel. Fica a cerca de 2 km ao norte, 10–15 min de táxi. Almoço e caminhada
+      curta pela rua de pedestres de Qianmen, vielas de Dashilar e lanches de Beijing. Feriado, deve
+      estar cheio; rua aberta, sem ingresso, dá para voltar outro dia. Sair até 14:00 para manter o
+      descanso antes do jantar.
   - id: 2027-01-01-rest
     title: Descanso no hotel antes do jantar
     type: free-time

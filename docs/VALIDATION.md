@@ -228,3 +228,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   confirmação da agência. Nomes, localizadores e PDFs fora do repositório.
 - Trem de 08/01 emitido pela Trip.com: G5721, 11:18 → 12:37 Chongqing North, 2ª classe, carro 2; status
   confirmed. Testes unitário e e2e ajustados. Nomes fora do repositório.
+- 01/01: Qianmen Street e Dashilar como opcional condicional (12:00–14:00, só com energia), mantendo o
+  descanso antes do jantar.
