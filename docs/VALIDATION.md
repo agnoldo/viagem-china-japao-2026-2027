@@ -226,3 +226,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   Dujiangyan 06/01 confirmado (contato até 22:00 da véspera); Cidade Proibida 02/01 ainda em confirmação,
   ingressos prometidos até 30/12. Pacote de carro e ingressos de Zhangjiajie (11–14/01) pago, aguardando
   confirmação da agência. Nomes, localizadores e PDFs fora do repositório.
+- Trem de 08/01 emitido pela Trip.com: G5721, 11:18 → 12:37 Chongqing North, 2ª classe, carro 2; status
+  confirmed. Testes unitário e e2e ajustados. Nomes fora do repositório.

@@ -113,8 +113,9 @@ test('reabre sem rede e navega por todos os dias e cidades registrados', async (
     await reopened.goto(base + `#/trecho/${route.id}`);
     await expect(reopened.locator('body')).toContainText(route.from.station!.default!);
     await expect(reopened.locator('body')).toContainText(route.to.station!.default!);
-    await expect(reopened.locator('body')).toContainText(route.reservationStatus!);
-    await expect(reopened.locator('.status-planned')).toBeVisible();
+    if (route.reservationStatus)
+      await expect(reopened.locator('body')).toContainText(route.reservationStatus);
+    await expect(reopened.locator(`.status-${route.status}`)).toBeVisible();
   }
   await reopened.goto(base + '#/trecho/ueno-shinjuku-2027-01-21');
   await expect(reopened.locator('body')).toContainText('Ueno-okachimachi');

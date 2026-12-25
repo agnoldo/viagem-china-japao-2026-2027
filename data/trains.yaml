@@ -40,7 +40,7 @@
     caso o quarto só seja liberado às 15:00."
 - id: chengdu-chongqing-2027-01-08
   kind: train
-  status: planned
+  status: confirmed
   from:
     cityId: chengdu
     placeId: chengdu-east
@@ -55,28 +55,26 @@
     cityId: chongqing
     placeId: chongqing-north
     date: 2027-01-08
-    time: null
+    time: 12:37
     timezone: Asia/Shanghai
     terminal: null
     station:
       default: Chongqingbei (Chongqing North)
       local: null
   bookingReferenceHint: null
-  notes: Sem bilhete. A Trip.com não conseguiu comprar a 1ª classe do trem das 11:18 quando as vendas
-    abriram (25/12/2026) e estornou o valor. 11:18 fica só como horário de referência. Há trens de
-    alta velocidade a cada poucos minutos de Chengdu East para Chongqing North (cerca de 1h20) e
-    Shapingba (cerca de 1h), 2ª classe cerca de ¥148–158 por pessoa. Comprar qualquer trem entre
-    09:30 e 13:00, aceitando 2ª classe, no app Trip.com ou no 12306 com passaporte.
-  offlineInstructions: Sem bilhete emitido. Comprar um trem Chengdu East → Chongqing North ou
-    Shapingba e guardar o bilhete no arquivo privado. Confirmar número, chegada e antecedência antes
-    de sair.
-  trainNumber: null
-  class: null
+  notes: Bilhetes emitidos pela Trip.com para os quatro em 25/12/2026, trem G5721, 2ª classe, carro
+    2, assentos 6A, 6C, 6D e 7A. Portão de embarque informado B10, pode mudar; conferir no painel
+    da estação.
+  offlineInstructions: G5721 sai de Chengdudong (Chengdu East) às 11:18 e chega a Chongqingbei
+    (Chongqing North) às 12:37, horário local. Carro 2, 2ª classe. Portão B10 informado, pode mudar.
+    Entrar pelo portão manual com os passaportes usados na compra.
+  trainNumber: G5721
+  class: 2ª classe
   recommendedArrivalMinutes: null
   service:
     type: high-speed rail
     line: null
-  reservationStatus: Sem bilhete; compra da Trip.com falhou em 25/12/2026 e foi estornada
+  reservationStatus: null
 - id: chongqing-zhangjiajie-2027-01-11
   kind: train
   status: planned

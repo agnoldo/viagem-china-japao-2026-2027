@@ -4,11 +4,10 @@ regionId: china
 summary: Chengdu → Chongqing e panorama noturno
 status: planned
 notes: SEYA Jiefangbei Flagship confirmado para as noites de 08 e 09/01, checkout em 10/01 antes de
-  12h. Trem ainda sem bilhete, a compra da Trip.com para as 11:18 falhou em
-  25/12/2026 e foi estornada. Comprar outro trem entre 09:30 e 13:00. Passeios planejados.
+  12h. Trem G5721 emitido, 11:18 → 12:37 em Chongqing North. Passeios planejados.
 activities:
   - id: chengdu-hotel-checkout
-    title: Checkout do Kaiman conforme o trem comprado
+    title: Checkout antecipado do Kaiman para o trem das 11:18
     type: hotel
     status: confirmed
     timezone: Asia/Shanghai
@@ -24,19 +23,15 @@ activities:
     notes: Chegar a Chengdu East uns 45 min antes do trem comprado (portão manual de passaporte).
       Metrô Linha 2 de Chunxi Road, cerca de 25 min.
   - id: chengdu-chongqing-train
-    title: Trem Chengdu → Chongqing
+    title: Trem G5721 Chengdu → Chongqing
     type: train
-    status: planned
+    status: confirmed
     transportId: chengdu-chongqing-2027-01-08
-    notes: 'Sem bilhete. A Trip.com não conseguiu comprar a 1ª classe das 11:18 em 25/12/2026 e
-      estornou. Vendas para 08/01 já abertas (15 dias antes). Principal, qualquer trem G de Chengdu
-      East para Chongqing North ou Shapingba entre 09:30 e 13:00, aceitando 2ª classe (cerca de
-      ¥148–158 por pessoa, 1h a 1h20). Shapingba é o mais rápido e tem metrô Linha 1 até
-      Jiefangbei. Plano B da planilha da família, G8611 às 10:40 para Shapingba, disponibilidade
-      não verificada. Reserva, lista de espera (候补) no 12306 com passaporte em vários trens, ou
-      "booking assistance" da Trip.com. Horário 11:18 só como referência.'
+    notes: G5721, Chengdu East 11:18 → Chongqing North 12:37, 2ª classe, carro 2, assentos 6A, 6C,
+      6D e 7A. Portão B10 informado, pode mudar. Bilhetes emitidos pela Trip.com em 25/12/2026.
     timezone: Asia/Shanghai
     time: 11:18
+    endTime: 12:37
   - id: chongqing-arrival-transfer
     title: Chegada, transfer e check-in no SEYA
     type: transfer
@@ -44,7 +39,7 @@ activities:
     timezone: Asia/Shanghai
     notes: Preservar margem para desembarque, malas e transporte ao hotel antes dos passeios. De
       Chongqing North ao SEYA em Jiefangbei, metrô com baldeação ou táxi/DiDi, cerca de 30–40
-      min; de Shapingba, metrô Linha 1 até Xiaoshizi ou táxi, cerca de 25–30 min; conferir a rota no app de mapas, porque Chongqing North tem duas praças com acessos
+      min; conferir a rota no app de mapas, porque Chongqing North tem duas praças com acessos
       diferentes. Sexta à noite, Hongyadong lota; as luzes ficam
       acesas até tarde, então ir depois do jantar evita o pico.
   - id: 2027-01-08-chongqing-hongyadong
@@ -56,7 +51,7 @@ activities:
     placeId: chongqing-hongyadong
     notes:
       Jiefangbei e Hongyadong ao anoitecer apenas após check-in, se operação, lotação e segurança
-      permitirem. Horário sugerido; qualquer trem que chegue até cerca de 15:00 mantém a noite.
+      permitirem. Horário sugerido; trem chega 12:37, check-in no SEYA por volta de 13:30.
   - id: chongqing-hotpot
     title: Hot pot de Chongqing
     type: meal
