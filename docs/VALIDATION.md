@@ -230,3 +230,6 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   confirmed. Testes unitário e e2e ajustados. Nomes fora do repositório.
 - 01/01: Qianmen Street e Dashilar como opcional condicional (12:00–14:00, só com energia), mantendo o
   descanso antes do jantar.
+- 10/01: show Chongqing 1949 confirmado (16:00, zona B, chegar 15:30), novo local chongqing-1949-theater,
+  descrição de Ciqikou e dia refeito (Ciqikou, show, malas no SEYA, Ji por volta de 20h). Nomes, reserva e
+  códigos fora do repositório.
