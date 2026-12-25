@@ -12,9 +12,10 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Sugestão, checkout às 08:00 e táxi ou DiDi comum (ou o mesmo motorista de 11/01) às
-      08:15 para Hehua T2, cerca de 1 h, chegando por volta de 09:20 para o HO1222 das
-      11:20. Emissão pendente; conferir antecedência no bilhete.
+    notes:
+      Pacote de carro privado e ingressos (11 a 14/01) pago pela família em 25/12/2026 à agência local; aguardando a agência confirmar o recebimento. Carro da agência do Wyndham para Hehua T2; pedir busca às 08:15
+      para o HO1222 das 11:20 (cerca de 1 h de estrada). Despachar as malas de bordo, franquia de
+      mão de só 5 kg.
   - id: zhangjiajie-shanghai-flight
     title: Deslocamento Zhangjiajie → Shanghai
     type: flight

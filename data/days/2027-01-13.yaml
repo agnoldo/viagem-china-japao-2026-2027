@@ -26,8 +26,10 @@ activities:
     time: 07:30
     endTime: 08:30
     timezone: Asia/Shanghai
-    notes: Saída estimada entre 07h30 e 08h, ajustada ao primeiro ingresso disponível. Combinar
-      motorista e local de busca na saída efetiva do circuito, que pode diferir da entrada.
+    notes:
+      Pacote de carro privado e ingressos (11 a 14/01) pago pela família em 25/12/2026 à agência local; aguardando a agência confirmar o recebimento. O carro da agência leva ao Grand Canyon e traz de volta;
+      ingresso com pacote de tirolesa, tobogã, elevador e barco comprado pela agência (entrada com
+      passaporte). Horário de saída a combinar com a agência.
   - id: 2027-01-13-grand-canyon
     title: Glass Bridge e Grand Canyon
     type: attraction

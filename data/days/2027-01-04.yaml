@@ -6,21 +6,19 @@ status: confirmed
 hotelId: pan-pacific-beijing
 notes: 'Segunda-feira, primeiro dia útil após o feriado de Ano-Novo: menos público que no domingo
   03/01. Cidade Proibida e vários museus fecham às segundas; Mutianyu abre todos os dias
-  (inverno, 16/11–15/03: 08:00–17:30, venda até 16:30, segundo o site oficial). Sair do hotel
-  por volta das 08:00, cerca de 1h30 de estrada. Voltar até 15:00–15:30 para escapar do pico das
-  17h–19h e preparar o voo cedo de 05/01. Se a previsão for ruim, trocar com 03/01.'
+  (inverno, 16/11–15/03: 08:00–17:30, venda até 16:30, segundo o site oficial). Busca no hotel
+  às 09:04 (reserva confirmada), cerca de 1h30 de estrada, chegada por volta de 10:30. Visitar até
+  cerca de 14:30 e voltar por volta de 16:00, antes do pico das 17h–19h e preparar o voo cedo de 05/01. Se a previsão for ruim, trocar com 03/01.'
 activities:
   - id: mutianyu-private-transfer
     title: Carro privado Trip.com para Mutianyu (reservado)
     type: transfer
     status: confirmed
     timezone: Asia/Shanghai
-    notes: 'Reservado pela família em 20/12/2026 na Trip.com, produto 108169759 "Mutianyu private
-      chartered tour", um carro por família com motorista, até 10 h, busca e entrega na porta do
-      hotel (dentro do 5º anel). Sugestão de saída às 08:00 e volta até 15:00–15:30. Conferir no
-      voucher do app o pacote escolhido (se inclui ingresso e ônibus interno), o horário de busca
-      e o contato do motorista; cancelamento grátis até a véspera. Teleférico ou tobogã e
-      refeições não estão incluídos, salvo se o voucher disser o contrário.
+    notes: 'Confirmado na Trip.com (produto 108169759, pacote privado para quatro com ingresso de
+      entrada e transfer, motorista com inglês). Busca na porta do Pan Pacific às 09:04. A equipe
+      entra em contato até 21:00 da véspera (03/01); conferir o app. Teleférico ou tobogã não
+      aparecem no comprovante, contar como pagos à parte. Número da reserva fica só no app.
       https://www.trip.com/things-to-do/detail/108169759/'
   - id: 2027-01-04-mutianyu
     title: Mutianyu Great Wall

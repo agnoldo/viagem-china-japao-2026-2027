@@ -222,3 +222,7 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   passou a "Sem bilhete", classe nula, 11:18 só como referência; alternativas em 2ª classe e Shapingba.
 - Voo HO1222 de 14/01: bilhete emitido (23/12/2026); franquia registrada nas notas (mão 5 kg, despacho 20 kg
   por pessoa). PDFs, nomes, números de bilhete e reserva fora do repositório.
+- Comprovantes de 25/12/2026: Mutianyu 04/01 confirmado com busca às 09:04 (contato até 21:00 da véspera);
+  Dujiangyan 06/01 confirmado (contato até 22:00 da véspera); Cidade Proibida 02/01 ainda em confirmação,
+  ingressos prometidos até 30/12. Pacote de carro e ingressos de Zhangjiajie (11–14/01) pago, aguardando
+  confirmação da agência. Nomes, localizadores e PDFs fora do repositório.
