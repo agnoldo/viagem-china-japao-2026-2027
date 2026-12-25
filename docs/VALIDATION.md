@@ -218,3 +218,13 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
   troca com Mutianyu de 04/01 conforme previsão.
 - Cidade Proibida 02/01: pedido na Trip.com em confirmação (manhã, 2 adultos + 2 estudantes, Treasure Hall e
   Clock Hall), resultado até 01/01 18:30; status planned até a emissão. Localizador não publicado.
+- Trem Chengdu → Chongqing de 08/01: compra da Trip.com falhou em 25/12/2026 e foi estornada; registro
+  passou a "Sem bilhete", classe nula, 11:18 só como referência; alternativas em 2ª classe e Shapingba.
+- Voo HO1222 de 14/01: bilhete emitido (23/12/2026); franquia registrada nas notas (mão 5 kg, despacho 20 kg
+  por pessoa). PDFs, nomes, números de bilhete e reserva fora do repositório.
+- Comprovantes de 25/12/2026: Mutianyu 04/01 confirmado com busca às 09:04 (contato até 21:00 da véspera);
+  Dujiangyan 06/01 confirmado (contato até 22:00 da véspera); Cidade Proibida 02/01 ainda em confirmação,
+  ingressos prometidos até 30/12. Pacote de carro e ingressos de Zhangjiajie (11–14/01) pago, aguardando
+  confirmação da agência. Nomes, localizadores e PDFs fora do repositório.
+- Trem de 08/01 emitido pela Trip.com: G5721, 11:18 → 12:37 Chongqing North, 2ª classe, carro 2; status
+  confirmed. Testes unitário e e2e ajustados. Nomes fora do repositório.

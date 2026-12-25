@@ -4,7 +4,7 @@ regionId: china
 summary: Chengdu → Chongqing e panorama noturno
 status: planned
 notes: SEYA Jiefangbei Flagship confirmado para as noites de 08 e 09/01, checkout em 10/01 antes de
-  12h. Trem solicitado às 11:18, emissão pendente. Passeios planejados.
+  12h. Trem G5721 emitido, 11:18 → 12:37 em Chongqing North. Passeios planejados.
 activities:
   - id: chengdu-hotel-checkout
     title: Checkout antecipado do Kaiman para o trem das 11:18
@@ -20,17 +20,18 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Planejar checkout, bagagens e acesso a Chengdu East antes do trem solicitado às 11:18;
-      emissão pendente e duração total do transfer a definir.
+    notes: Chegar a Chengdu East uns 45 min antes do trem comprado (portão manual de passaporte).
+      Metrô Linha 2 de Chunxi Road, cerca de 25 min.
   - id: chengdu-chongqing-train
-    title: Trem Chengdu → Chongqing
+    title: Trem G5721 Chengdu → Chongqing
     type: train
-    status: planned
+    status: confirmed
     transportId: chengdu-chongqing-2027-01-08
-    notes: Chengdu East → Chongqing North, 1ª classe para quatro viajantes. Solicitação enviada, emissão
-      pendente. Chegada e número não informados.
+    notes: G5721, Chengdu East 11:18 → Chongqing North 12:37, 2ª classe, carro 2, assentos 6A, 6C,
+      6D e 7A. Portão B10 informado, pode mudar. Bilhetes emitidos pela Trip.com em 25/12/2026.
     timezone: Asia/Shanghai
     time: 11:18
+    endTime: 12:37
   - id: chongqing-arrival-transfer
     title: Chegada, transfer e check-in no SEYA
     type: transfer
@@ -48,8 +49,9 @@ activities:
     time: 18:00
     timezone: Asia/Shanghai
     placeId: chongqing-hongyadong
-    notes: Jiefangbei e Hongyadong ao anoitecer apenas após check-in, se operação, lotação e segurança
-      permitirem. Horário sugerido, ajustar ao trem real.
+    notes:
+      Jiefangbei e Hongyadong ao anoitecer apenas após check-in, se operação, lotação e segurança
+      permitirem. Horário sugerido; trem chega 12:37, check-in no SEYA por volta de 13:30.
   - id: chongqing-hotpot
     title: Hot pot de Chongqing
     type: meal

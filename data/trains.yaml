@@ -40,7 +40,7 @@
     caso o quarto só seja liberado às 15:00."
 - id: chengdu-chongqing-2027-01-08
   kind: train
-  status: planned
+  status: confirmed
   from:
     cityId: chengdu
     placeId: chengdu-east
@@ -55,27 +55,26 @@
     cityId: chongqing
     placeId: chongqing-north
     date: 2027-01-08
-    time: null
+    time: 12:37
     timezone: Asia/Shanghai
     terminal: null
     station:
       default: Chongqingbei (Chongqing North)
       local: null
   bookingReferenceHint: null
-  notes: Solicitação para quatro viajantes enviada à Trip.com. Emissão pendente. Abertura de vendas
-    informada para 25/12/2026 às 08:45; fuso da abertura não explicitado no anexo. Número do trem e
-    horário de chegada não informados.
-  offlineInstructions: Partida de Chengdudong (Chengdu East) às 11:18, horário local Asia/Shanghai,
-    com destino a Chongqingbei (Chongqing North). Solicitação em 1ª classe para quatro viajantes;
-    bilhetes ainda aguardam emissão. Conferir resultado da compra na Trip.com e guardar bilhetes no
-    arquivo privado. Confirmar número, chegada e antecedência antes de sair.
-  trainNumber: null
-  class: 1ª classe
+  notes: Bilhetes emitidos pela Trip.com para os quatro em 25/12/2026, trem G5721, 2ª classe, carro
+    2, assentos 6A, 6C, 6D e 7A. Portão de embarque informado B10, pode mudar; conferir no painel
+    da estação.
+  offlineInstructions: G5721 sai de Chengdudong (Chengdu East) às 11:18 e chega a Chongqingbei
+    (Chongqing North) às 12:37, horário local. Carro 2, 2ª classe. Portão B10 informado, pode mudar.
+    Entrar pelo portão manual com os passaportes usados na compra.
+  trainNumber: G5721
+  class: 2ª classe
   recommendedArrivalMinutes: null
   service:
     type: high-speed rail
     line: null
-  reservationStatus: Solicitação enviada; emissão pendente de abertura de vendas
+  reservationStatus: null
 - id: chongqing-zhangjiajie-2027-01-11
   kind: train
   status: planned

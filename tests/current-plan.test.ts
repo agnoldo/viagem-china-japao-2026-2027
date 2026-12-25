@@ -260,17 +260,19 @@ describe('plano atual com dados incompletos', () => {
       ['chongqing', 'zhangjiajie'],
     ]);
     for (const t of trains) {
-      expect(t.status).toBe('planned');
+      const issued = t.from.cityId === 'chengdu';
+      expect(t.status).toBe(issued ? 'confirmed' : 'planned');
       expect(t.from.placeId).toBeTruthy();
       expect(t.to.placeId).toBeTruthy();
-      expect(t.from.time).toBe(t.from.cityId === 'chengdu' ? '11:18' : '08:08');
-      expect(t.reservationStatus).toContain('emissão pendente');
-      expect(t.to.time).toBeNull();
-      expect(t.trainNumber).toBeNull();
+      expect(t.from.time).toBe(issued ? '11:18' : '08:08');
+      if (issued) expect(t.reservationStatus).toBeNull();
+      else expect(t.reservationStatus).toContain('emissão pendente');
+      expect(t.to.time).toBe(issued ? '12:37' : null);
+      expect(t.trainNumber).toBe(issued ? 'G5721' : null);
     }
     const flight = content.flights.find((f) => f.id === 'zhangjiajie-shanghai-2027-01-14')!;
     expect(flight.status).toBe('confirmed');
-    expect(flight.notes).toContain('emissão pendente');
+    expect(flight.notes).toContain('Bilhete emitido');
     expect(flight.from.airportCode).toBe('DYG');
     expect(flight.to.airportCode).toBe('PVG');
     expect(flight.flightNumber).toBe('HO1222');
