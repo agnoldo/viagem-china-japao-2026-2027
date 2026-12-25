@@ -33,7 +33,8 @@ activities:
     endTime: 14:00
     timezone: Asia/Shanghai
     placeId: beijing-qianmen-dashilar
-    notes: Condicional. Fazer só se a família estiver bem depois do Templo do Céu; senão, almoçar perto
+    notes:
+      Condicional. Fazer só se a família estiver bem depois do Templo do Céu; senão, almoçar perto
       e voltar direto ao hotel. Fica a cerca de 2 km ao norte, 10–15 min de táxi. Almoço e caminhada
       curta pela rua de pedestres de Qianmen, vielas de Dashilar e lanches de Beijing. Feriado, deve
       estar cheio; rua aberta, sem ingresso, dá para voltar outro dia. Sair até 14:00 para manter o
