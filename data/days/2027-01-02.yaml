@@ -17,7 +17,8 @@ activities:
     endTime: 12:30
     timezone: Asia/Shanghai
     placeId: forbidden-city
-    notes: 'Confirmado pela Trip.com, comprovante emitido em 26/12/2026, sessão da manhã de 02/01, dois
+    notes:
+      'Confirmado pela Trip.com, comprovante emitido em 26/12/2026, sessão da manhã de 02/01, dois
       adultos e dois estudantes, ingresso com Treasure Hall e Clock Hall. Entrada nominal com os
       quatro passaportes usados na compra; conferir no app o horário exato e o portão. Número da
       reserva fica só no app. Fecha às segundas. https://ticket.dpm.org.cn/subject_booking/'
