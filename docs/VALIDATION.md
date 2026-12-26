@@ -233,3 +233,4 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
 - 10/01: show Chongqing 1949 confirmado (16:00, zona B, chegar 15:30), novo local chongqing-1949-theater,
   descrição de Ciqikou e dia refeito (Ciqikou, show, malas no SEYA, Ji por volta de 20h). Nomes, reserva e
   códigos fora do repositório.
+- Cidade Proibida 02/01 confirmada (aviso da família em 26/12/2026); status confirmed, plano B de 03/01 removido.
