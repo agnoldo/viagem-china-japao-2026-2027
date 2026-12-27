@@ -50,4 +50,14 @@ activities:
     status: planned
     timezone: Asia/Shanghai
     notes: Refeição perto do hotel conforme disposição; sem ingresso ou horário rígido.
+  - id: 2026-12-31-uniqlo-xidan
+    title: 'UNIQLO Xidan Joy City: se houver energia'
+    type: walk
+    status: optional
+    timezone: Asia/Shanghai
+    notes: 'Opcional, depois do check-in e só se o cansaço permitir. Loja no shopping Xidan Joy City
+      (西单大悦城, 131 Xidan North Street / 西单北大街131号), a cerca de 10–15 min a pé do Pan Pacific.
+      O shopping abre 10:00–22:00, inclusive em 31/12 segundo o calendário de fim de ano da Apple
+      no mesmo prédio; conferir o horário da UNIQLO no dia. Véspera de Ano-Novo, Xidan deve
+      estar cheio. Bom para comprar roupa de frio (HEATTECH, casacos leves) logo na chegada.'
 hotelId: pan-pacific-beijing
