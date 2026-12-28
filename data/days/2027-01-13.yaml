@@ -27,9 +27,9 @@ activities:
     endTime: 08:30
     timezone: Asia/Shanghai
     notes:
-      Pacote de carro privado e ingressos (11 a 14/01) pago pela família em 25/12/2026 à agência local; aguardando a agência confirmar o recebimento. O carro da agência leva ao Grand Canyon e traz de volta;
-      ingresso com pacote de tirolesa, tobogã, elevador e barco comprado pela agência (entrada com
-      passaporte). Horário de saída a combinar com a agência.
+      Pacote de carro privado e ingressos (11 a 14/01) confirmado pela agência FX Trip em 28/12/2026; van executiva privativa de 7 lugares. Horário de busca e contato do motorista ainda não informados; a agência vai entrar em contato. A van leva ao Grand Canyon e traz de volta; ingresso da ponte de vidro com o pacote de
+      tirolesa, tobogã, elevador e barco incluído (entrada com passaporte). Horário de saída a
+      combinar com a agência.
   - id: 2027-01-13-grand-canyon
     title: Glass Bridge e Grand Canyon
     type: attraction
@@ -40,8 +40,8 @@ activities:
     notes: 'Linha B (ponte de vidro + descida do cânion + barco), cerca de ¥178 por pessoa mais
       seguro de ¥3, em blog de 2026; leva 3–4 h, boa parte descendo escadas. Ingresso nominal
       com janela de 2 h; a de 08:00 tem menos fila. Vendas abrem 30 dias antes. Vento forte ou
-      neblina podem fechar a ponte. Horários sugeridos, sem ingresso reservado; não somar Golden
-      Whip Stream. https://www.babagoeschina.com/zhangjiajie-glass-bridge/'
+      neblina podem fechar a ponte. Ingresso e pacote de tirolesa, tobogã, elevador e barco incluídos
+      no pacote da agência; horários sugeridos. Não somar Golden Whip Stream. https://www.babagoeschina.com/zhangjiajie-glass-bridge/'
     placeId: zhangjiajie-grand-canyon
   - id: 2027-01-13-lunch-transfer
     title: Almoço e retorno a Wulingyuan
