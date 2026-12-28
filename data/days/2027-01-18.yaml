@@ -37,11 +37,23 @@ activities:
     type: hotel
     title: Check-in e pernoite no Ueno Woo Hotel
     status: confirmed
-    notes: Dois quartos Double Room, sem refeições. Check-in de 15:00 a 21:00. Chegada do MU521 a Narita
+    notes:
+      Dois quartos Double Room, sem refeições. Check-in de 15:00 a 21:00. Chegada do MU521 a Narita
       às 15:55; prever imigração, bagagens e transfer. Sugestão, Keisei Skyliner de Narita até
       Keisei Ueno, cerca de 40 min, ¥2.580 (¥2.310 comprando online); opção mais barata, Keisei
       Limited Express, ¥1.060 e 80–90 min. De Keisei Ueno ao hotel em Higashiueno, cerca de 15 min a pé ou táxi curto.
       https://tokyocheapo.com/travel/narita-to-ueno
     hotelId: ueno-woo-hotel
     timezone: Asia/Tokyo
+  - id: 2027-01-18-uniqlo-ueno
+    title: 'UNIQLO perto de Ueno: se houver energia'
+    type: walk
+    status: optional
+    timezone: Asia/Tokyo
+    notes: 'Opcional. Com pouso às 15:55, a chegada a Ueno deve ficar perto de 17:30–18:00; como
+      o check-in vai só até 21:00, deixar as malas no hotel primeiro. Sugestão, UNIQLO Okachimachi
+      (ユニクロ 御徒町店, prédio Yoshiike, Ueno 3-27-12), loja grande de vários andares, aberta 10:00–21:00,
+      cerca de 10 min a pé de Keisei Ueno e da estação JR Ueno, com tax-free (levar passaporte).
+      Há também uma UNIQLO pequena na ecute Ueno, dentro da área paga da estação JR Ueno; como
+      vocês chegam pela Keisei, só vale se já forem passar pelas catracas da JR.'
 hotelId: ueno-woo-hotel
