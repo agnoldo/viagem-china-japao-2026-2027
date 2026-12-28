@@ -242,7 +242,7 @@ describe('plano atual com dados incompletos', () => {
       ),
     ).toBe(false);
   });
-  it('preserva a sequência chinesa e registra reservas internas com emissão pendente', () => {
+  it('preserva a sequência chinesa e registra trens e voo internos emitidos', () => {
     expect(
       content.trip.cities
         .filter((c) => c.country === 'CN')
@@ -260,16 +260,15 @@ describe('plano atual com dados incompletos', () => {
       ['chongqing', 'zhangjiajie'],
     ]);
     for (const t of trains) {
-      const issued = t.from.cityId === 'chengdu';
-      expect(t.status).toBe(issued ? 'confirmed' : 'planned');
+      expect(t.status).toBe('confirmed');
       expect(t.from.placeId).toBeTruthy();
       expect(t.to.placeId).toBeTruthy();
-      expect(t.from.time).toBe(issued ? '11:18' : '08:08');
-      if (issued) expect(t.reservationStatus).toBeNull();
-      else expect(t.reservationStatus).toContain('emissão pendente');
-      expect(t.to.time).toBe(issued ? '12:37' : null);
-      expect(t.trainNumber).toBe(issued ? 'G5721' : null);
+      expect(t.reservationStatus).toBeNull();
     }
+    expect(trains.map((t) => [t.trainNumber, t.from.time, t.to.time])).toEqual([
+      ['G5721', '11:18', '12:37'],
+      ['T2427', '08:08', '10:42'],
+    ]);
     const flight = content.flights.find((f) => f.id === 'zhangjiajie-shanghai-2027-01-14')!;
     expect(flight.status).toBe('confirmed');
     expect(flight.notes).toContain('Bilhete emitido');

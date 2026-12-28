@@ -236,3 +236,5 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
 - Cidade Proibida 02/01 confirmada (aviso da família em 26/12/2026); status confirmed, plano B de 03/01 removido.
 - 31/12: ida opcional à UNIQLO do Xidan Joy City à noite (10–15 min a pé do Pan Pacific; shopping 10:00–22:00).
 - 18/01: UNIQLO opcional perto de Ueno (Okachimachi, 10:00–21:00; alternativa ecute Ueno dentro da JR), depois do check-in.
+- Trem de 11/01 emitido pela Trip.com: T2427, 08:08 → 10:42 Zhangjiajie West, 1ª classe, carro 5; status
+  confirmed. Teste unitário ajustado. Nomes, passaportes e reserva fora do repositório.

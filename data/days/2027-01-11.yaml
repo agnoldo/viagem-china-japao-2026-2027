@@ -3,11 +3,9 @@ cityId: zhangjiajie
 regionId: china
 summary: 'Chongqing → Zhangjiajie: chegada com buffer; Tianmen condicional'
 status: planned
-notes: Trem solicitado de Chongqing East às 08:08 para Zhangjiajie West, emissão pendente e chegada
-  não informada. Reavaliar horários estimados de Tianmen, guarda-volumes e motorista quando houver
-  bilhete. Wyndham confirmado. Reduzir ou retirar 72 Qilou em caso de atraso, mau tempo ou
-  cansaço. Revisão de 20/12/2026, os trens da manhã de Chongqing East levam cerca de 2h30–2h50,
-  então a chegada deve ficar perto de 10:30–11:00. Carro privado da agência (pago em 25/12/2026, aguardando
+notes: Trem T2427 emitido, Chongqing East 08:08 → Zhangjiajie West 10:42. Confirmar com a agência a
+  busca na estação a partir das 10:42. Wyndham confirmado. Reduzir ou retirar 72 Qilou em caso de atraso, mau tempo ou
+  cansaço. Carro privado da agência (pago em 25/12/2026, aguardando
   confirmação) faz estação → Tianmen → Wyndham com as malas no porta-malas. A primeira dezena de dias de janeiro costuma ter céu mais limpo
   que a segunda metade. Se chover, nevar ou o trem atrasar, ir direto ao Wyndham e fazer Tianmen
   em 13/01 no lugar do Grand Canyon, combinando a troca com a agência.
@@ -19,18 +17,20 @@ activities:
     timezone: Asia/Shanghai
     hotelId: chongqing-ji-east
     notes:
-      Saída às 06:00 é estimativa para trem solicitado às 08:08, emissão pendente. Confirmar acesso
-      e antecedência; reservar 10–15 min de caminhada com malas. Café não incluído e servido a
+      Sugestão, sair do hotel por volta de 06:30, com 10–15 min de caminhada com malas, para estar
+      na estação até 07:08. A Trip.com recomenda chegar 60 min antes do trem das 08:08. Café não incluído e servido a
       partir de 07h; providenciar alimentação antes.
   - id: chongqing-zhangjiajie-train
-    title: Trem cedo Chongqing → Zhangjiajie
+    title: Trem T2427 Chongqing → Zhangjiajie
     type: train
-    status: planned
+    status: confirmed
     timezone: Asia/Shanghai
-    notes: Chongqing East → Zhangjiajie West, 1ª classe para quatro viajantes. Solicitação enviada;
-      emissão pendente. Número e chegada não informados; chegada antes das 10h ainda a verificar.
+    notes:
+      T2427, Chongqing East 08:08 → Zhangjiajie West 10:42, 1ª classe, carro 5, assentos 10A, 10C,
+      13F e 4A. Portão 29B informado, pode mudar. Bilhetes emitidos pela Trip.com em 28/12/2026.
     transportId: chongqing-zhangjiajie-2027-01-11
     time: 08:08
+    endTime: 10:42
   - id: zhangjiajie-luggage
     title: Carro privado da agência, malas no carro e Tianmen
     type: transfer
@@ -39,8 +39,8 @@ activities:
     notes:
       'Pacote de carro privado e ingressos (11 a 14/01) pago pela família em 25/12/2026 à agência local; aguardando a agência confirmar o recebimento. Carro privado busca na estação Zhangjiajie West, leva a
       Tianmen com as malas guardadas no carro e depois ao Wyndham; ingressos comprados pela agência
-      (entrada com passaporte). Combinar com a agência o horário de busca quando o trem for
-      emitido. Ônibus e teleféricos internos são pagos na hora, sem guia.'
+      (entrada com passaporte). Trem chega às 10:42; confirmar com a agência a busca nesse
+      horário. Ônibus e teleféricos internos são pagos na hora, sem guia.'
   - id: 2027-01-11-tianmen
     title: Tianmen Mountain
     type: attraction
