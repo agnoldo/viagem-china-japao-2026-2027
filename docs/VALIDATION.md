@@ -241,3 +241,6 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
 - 11–14/01: pagamento confirmado pela agência; contato com o motorista pelo grupo do WeChat.
 - Trem de 11/01 emitido pela Trip.com: T2427, 08:08 → 10:42 Zhangjiajie West, 1ª classe, carro 5; status
   confirmed. Teste unitário ajustado. Nomes, passaportes e reserva fora do repositório.
+- Trem de 19/01 reservado na JR East: Toki 305, Ueno 07:54 → Echigo-Yuzawa 09:05, carro 10; status confirmed.
+  Substitui o Toki 309 planejado. Early check-in retirado e malas na estação, conforme resposta do hotel.
+  Número da reserva, nomes, valor e cartão fora do repositório.

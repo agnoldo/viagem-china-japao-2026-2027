@@ -4,9 +4,9 @@ regionId: japan
 summary: Tokyo → Echigo-Yuzawa e check-in no Purpose Resort
 status: planned
 hotelId: echigo-yuzawa-resort
-notes: Ueno 08:54 → Echigo-Yuzawa 10:20, Toki 309 planejado, sem bilhete. Meta de chegada ao Purpose
-  Resort às 11:00 para tentar early check-in; autorização e guarda de malas pendentes. Check-in
-  contratado permanece às 15:00.
+notes: Ueno 07:54 → Echigo-Yuzawa 09:05, Toki 305 reservado para os quatro. O Purpose Resort não
+  guarda malas nem libera o quarto antes das 15:00; deixar as malas na estação e aproveitar a
+  cidade até o check-in.
 activities:
   - id: ueno-woo-checkout
     type: hotel
@@ -14,32 +14,38 @@ activities:
     hotelId: ueno-woo-hotel
     status: confirmed
     timezone: Asia/Tokyo
-    notes: Limite contratado até 11:00, mas sair antes do trem das 08:54. Horário de saída, trajeto até
-      JR Ueno e antecedência a definir.
+    notes:
+      Limite contratado até 11:00, mas sair antes do trem das 07:54. Sugestão, sair do hotel por
+      volta de 07:00, para ter folga até a plataforma do Shinkansen em JR Ueno. Deixar os cartões IC
+      já registrados na reserva na véspera.
   - id: tokyo-echigo-yuzawa
     type: train
-    title: Ueno → Echigo-Yuzawa · Toki 309
+    title: Ueno → Echigo-Yuzawa · Toki 305
     transportId: tokyo-echigo-yuzawa-2027-01-19
-    status: planned
+    status: confirmed
     timezone: Asia/Tokyo
-    notes: Trem direto planejado, sem bilhete. Fonte JR East consultada; reconfirmar ao reservar.
-    time: 08:54
-    endTime: 10:20
-  - id: yuzawa-early-checkin-request
-    type: hotel
-    title: Meta de chegada e tentativa de early check-in no Purpose Resort
+    notes:
+      Carro 10, assentos 12-D, 12-E, 13-D e 13-E. Reserva feita em 28/12/2026. Cada pessoa entra
+      com o próprio cartão IC (Suica, PASMO ou similar), que ainda precisa ser registrado na reserva.
+    time: 07:54
+    endTime: 09:05
+  - id: yuzawa-luggage-storage
+    type: note
+    title: Deixar as malas na estação de Echigo-Yuzawa
     status: planned
-    time: 11:00
+    time: 09:05
     timezone: Asia/Tokyo
-    hotelId: echigo-yuzawa-resort
-    notes: Meta de chegada estimada, condicionada ao transfer. Pedir early check-in antecipadamente;
-      aceite e guarda de bagagem ainda pendentes. Se indisponível, check-in contratado a partir de
-      15:00.
+    placeId: echigo-yuzawa-station
+    notes: O hotel informou que não guarda malas e sugeriu a estação. Há armários de moedas na
+      estação. Alternativa, o centro de informações turísticas em frente à estação guarda malas por
+      cerca de ¥1.000 cada, das 08:00 às 18:00 no inverno, segundo um guia de viagem; conferir no
+      local. Buscar as malas antes de ir ao hotel. https://note.com/nichironken/n/nf9aa30e86efc?hl=en
   - id: resort-checkin
     type: hotel
     title: Check-in no Purpose Resort Echigo-Yuzawa Kura
     hotelId: echigo-yuzawa-resort
     status: confirmed
-    notes: Disponível das 15:00 até meia-noite; não é chegada agendada. Avisar previamente o horário de
+    notes:
+      Disponível das 15:00 até meia-noite; não é chegada agendada. Avisar previamente o horário de
       chegada. Apartamento de dois quartos, quatro camas, sem refeições.
     timezone: Asia/Tokyo

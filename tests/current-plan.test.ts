@@ -114,14 +114,16 @@ describe('plano atual com dados incompletos', () => {
     expect(flight.to.terminal).toBeNull();
     expect(flight.travelerIds).toHaveLength(4);
   });
-  it('planeja embarque em Ueno no dia 19 sem antecipar a reserva', () => {
+  it('registra o Toki 305 reservado de Ueno no dia 19 e as malas na estação', () => {
     const train = content.trains[0];
     expect(train.from.date).toBe('2027-01-19');
     expect(train.from.placeId).toBe('ueno-station');
     expect(train.from.station?.local).toBe('上野駅');
-    expect(train.from.time).toBe('08:54');
-    expect(train.to.time).toBe('10:20');
-    expect(train.status).toBe('planned');
+    expect(train.from.time).toBe('07:54');
+    expect(train.to.time).toBe('09:05');
+    expect(train.status).toBe('confirmed');
+    expect(train.trainNumber).toBe('Toki 305');
+    expect(train.reservationStatus).toBeNull();
     expect(train.service?.line).toBe('Joetsu Shinkansen');
     expect(train.to.placeId).toBe('echigo-yuzawa-station');
     expect(train.recommendedArrivalMinutes).toBeNull();
@@ -131,10 +133,12 @@ describe('plano atual com dados incompletos', () => {
       ['Fuji Excursion 93', '11:34', '13:31', 'planned'],
     ]);
     expect(content.transfers[0]).toMatchObject({ durationMinutes: 65, safetyBufferMinutes: 20 });
-    const early = content.days
-      .find((d) => d.date === '2027-01-19')!
-      .activities.find((a) => a.id === 'yuzawa-early-checkin-request')!;
-    expect(early).toMatchObject({ time: '11:00', status: 'planned' });
+    const activities = content.days.find((d) => d.date === '2027-01-19')!.activities;
+    expect(activities.some((a) => a.id === 'yuzawa-early-checkin-request')).toBe(false);
+    expect(activities.find((a) => a.id === 'yuzawa-luggage-storage')).toMatchObject({
+      placeId: 'echigo-yuzawa-station',
+      status: 'planned',
+    });
     expect(content.hotels.find((h) => h.id === 'echigo-yuzawa-resort')!.checkIn).toBe('15:00');
   });
   it('associa somente as noites reservadas em Yuzawa e Kawaguchiko, preservando retorno a Tokyo', () => {
