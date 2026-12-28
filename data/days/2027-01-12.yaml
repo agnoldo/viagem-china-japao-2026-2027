@@ -27,6 +27,16 @@ notes: Dia inteiro de mirantes no alto, cerca de 7–8 horas. Reservar o dia de 
   Por conta própria, reservar data e horário 1–3 dias antes no app Trip.com ou no miniapp oficial
   do WeChat, com os passaportes, e ir a pé do Wyndham ao Portão Leste.
 activities:
+  - id: 2027-01-12-agency-tickets
+    title: Dia sem carro; ingresso do Forest Park pela agência
+    type: note
+    status: confirmed
+    timezone: Asia/Shanghai
+    notes: O pacote da agência FX Trip confirmado em 28/12/2026 inclui o ingresso do Zhangjiajie
+      National Forest Park, mas não tem carro neste dia; ir a pé do Wyndham ao Portão Leste.
+      Confirmar com a agência a data e o horário reservados no portão. Transporte dentro do parque,
+      como elevador Bailong e teleférico Tianzi, é pago na hora. Com o ingresso já comprado, o tour
+      do GetYourGuide citado abaixo duplicaria o ingresso.
   - id: 2027-01-12-wulingyuan-yuanjiajie
     title: Entrada leste, Bailong e Yuanjiajie
     type: attraction
@@ -36,7 +46,7 @@ activities:
     timezone: Asia/Shanghai
     notes: Horários sugeridos, ajustar ao início da operação. Wyndham → entrada leste Wujiayu →
       ônibus interno → elevador Bailong → mirantes de Yuanjiajie, incluindo First Bridge Under
-      Heaven. Ingressos e elevador não reservados.
+      Heaven. Ingresso pela agência; elevador pago na hora.
     placeId: wulingyuan-yuanjiajie
   - id: 2027-01-12-lunch
     title: Almoço e ônibus internos até Tianzi Mountain

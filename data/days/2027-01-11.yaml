@@ -1,12 +1,11 @@
 date: 2027-01-11
 cityId: zhangjiajie
 regionId: china
-summary: 'Chongqing → Zhangjiajie: chegada com buffer; Tianmen condicional'
+summary: 'Chongqing → Zhangjiajie: Tianmen e show do 72 Qilou com a agência'
 status: planned
-notes: Trem T2427 emitido, Chongqing East 08:08 → Zhangjiajie West 10:42. Confirmar com a agência a
-  busca na estação a partir das 10:42. Wyndham confirmado. Reduzir ou retirar 72 Qilou em caso de atraso, mau tempo ou
-  cansaço. Carro privado da agência (pago em 25/12/2026, aguardando
-  confirmação) faz estação → Tianmen → Wyndham com as malas no porta-malas. A primeira dezena de dias de janeiro costuma ter céu mais limpo
+notes:
+  Trem T2427 emitido, Chongqing East 08:08 → Zhangjiajie West 10:42. Wyndham confirmado. Reduzir ou retirar 72 Qilou em caso de atraso, mau tempo ou
+  cansaço. Carro privado da agência FX Trip (confirmado em 28/12/2026) faz estação → Tianmen → Wyndham com as malas no porta-malas. A primeira dezena de dias de janeiro costuma ter céu mais limpo
   que a segunda metade. Se chover, nevar ou o trem atrasar, ir direto ao Wyndham e fazer Tianmen
   em 13/01 no lugar do Grand Canyon, combinando a troca com a agência.
 activities:
@@ -37,21 +36,22 @@ activities:
     status: planned
     timezone: Asia/Shanghai
     notes:
-      'Pacote de carro privado e ingressos (11 a 14/01) pago pela família em 25/12/2026 à agência local; aguardando a agência confirmar o recebimento. Carro privado busca na estação Zhangjiajie West, leva a
-      Tianmen com as malas guardadas no carro e depois ao Wyndham; ingressos comprados pela agência
-      (entrada com passaporte). Trem chega às 10:42; confirmar com a agência a busca nesse
-      horário. Ônibus e teleféricos internos são pagos na hora, sem guia.'
+      'Pacote de carro privado e ingressos (11 a 14/01) confirmado pela agência FX Trip em 28/12/2026; van executiva privativa de 7 lugares. Pagamento confirmado pela agência; contato com a agência e o motorista pelo grupo do WeChat. Horário de busca a combinar no grupo. Busca na estação Zhangjiajie West, Tianmen com as malas guardadas na van, show do 72 Qilou
+      à noite (o motorista espera com as malas) e traslado ao Wyndham, sem custo extra. A agência
+      recebeu como chegada o trem T2427, Chongqing East 08:08 → Zhangjiajie West 10:42; igual
+      ao bilhete emitido. Ingressos nominais pela agência (entrada com passaporte). Sem guia;
+      almoço e jantar por conta.'
   - id: 2027-01-11-tianmen
     title: Tianmen Mountain
     type: attraction
-    status: optional
+    status: confirmed
     timezone: Asia/Shanghai
     notes: 'Desde 13/10/2026 só funciona a Linha C, com entrada pelo Portão da Montanha (Shanmen,
       início da estrada das 99 curvas), não pela estação do teleférico do centro, que está em
       obras sem data de reabertura. Teleférico expresso de 5 min, caverna Tianmen (999 degraus
       ou escada rolante por ¥32) e escadas rolantes internas até o cume, com passarelas de vidro.
-      Combo Linha C ¥288 por adulto; ingresso nominal comprado pela agência no pacote pago em
-      25/12/2026 (aguardando confirmação); entrada com os passaportes. Fila VIP de Tianmen depende do teleférico do centro, hoje fechado. Venda 07:30–16:00,
+      Ingresso incluído no pacote da agência confirmado em 28/12/2026, com teleférico de ida e volta
+      e ônibus do parque; entrada com os passaportes. Fila VIP de Tianmen depende do teleférico do centro, hoje fechado. Venda 07:30–16:00,
       última entrada 16:00, visita de 5–7 h. Passarelas de vidro
       fecham com chuva ou neve. Telefone do parque 0744-8366666.
       https://www.chinadiscovery.com/hunan/zhangjiajie/tianmen-mountain/visiting-routes.html'
@@ -61,15 +61,15 @@ activities:
     type: transfer
     status: planned
     timezone: Asia/Shanghai
-    notes: Malas ficam no carro da agência. Prever alimentação;
-      72 Qilou só se couber antes de seguir ao hotel.
+    notes: Malas ficam na van da agência durante Tianmen e o 72 Qilou. Prever alimentação.
   - id: 2027-01-11-72-qilou
-    title: '72 Qilou: iluminação, apresentações e jantar'
+    title: '72 Qilou: show noturno e jantar'
     type: attraction
-    status: optional
+    status: confirmed
     timezone: Asia/Shanghai
-    notes: Condicionado a energia, operação noturna, guarda das malas e deslocamento final para
-      Wulingyuan. Não fixar horário; retirar em caso de atraso ou cansaço.
+    notes: Ingresso do show noturno incluído no pacote da agência; o motorista espera com as malas e
+      depois leva ao Wyndham em Wulingyuan. Jantar por conta. Horário do show a confirmar com a
+      agência; se houver atraso ou cansaço, avisar a agência para ir direto ao hotel.
     placeId: zhangjiajie-72-qilou
   - id: zhangjiajie-arrival
     title: Transfer e check-in no Wyndham Wulingyuan
@@ -77,6 +77,6 @@ activities:
     status: planned
     timezone: Asia/Shanghai
     notes:
-      Chegada sem horário fixo; combinar transfer e avisar hotel se for tardia. Reserva confirmada;
-      motorista e recepção tardia a conferir.
+      Traslado pela van da agência depois do 72 Qilou; avisar o hotel que a chegada será à noite. Reserva
+      confirmada.
 hotelId: zhangjiajie-hotel

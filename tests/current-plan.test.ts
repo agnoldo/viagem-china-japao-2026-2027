@@ -349,13 +349,15 @@ describe('plano atual com dados incompletos', () => {
       'chongqing-elsewhere',
       '2027-01-07-sanxingdui',
       'shanghai-east-museum-option',
-      '2027-01-11-tianmen',
-      '2027-01-11-72-qilou',
       '2027-01-13-furong',
       'shanghai-water-town',
     ])
       expect(content.days.flatMap((d) => d.activities).find((a) => a.id === id)!.status).toBe(
         'optional',
+      );
+    for (const id of ['2027-01-11-tianmen', '2027-01-11-72-qilou'])
+      expect(content.days.flatMap((d) => d.activities).find((a) => a.id === id)!.status).toBe(
+        'confirmed',
       );
     const disneyDay = content.days.find((day) => day.date === '2027-01-17')!;
     expect(disneyDay.activities.find((a) => a.placeId === 'shanghai-disney')!.status).toBe(

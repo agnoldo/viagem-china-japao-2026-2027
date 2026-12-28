@@ -15,6 +15,19 @@ activities:
     hotelId: hotel-monterey-hanzomon
     timezone: Asia/Tokyo
     notes: Incluído para dois hóspedes por quarto, quatro no total. Horário ainda não informado.
+  - id: 2027-01-26-mitsui-outlet-kisarazu
+    title: 'Mitsui Outlet Park Kisarazu: sugestão de compras'
+    type: walk
+    status: optional
+    timezone: Asia/Tokyo
+    notes: 'Opcional, ocupa a manhã e o começo da tarde. Ônibus rodoviário direto da Tokyo Station
+      (saída Yaesu), cerca de 50 min pela Aqua-Line, com saídas frequentes, por exemplo 09:05 →
+      09:55; de Hanzomon até Tokyo Station são cerca de 15 min de metrô. Lojas 10:00–20:00, sem
+      folga fixa; conferir o calendário no site antes. Voltando por volta de 15:00, dá para fazer o
+      teamLab Planets no fim da tarde; Harajuku ficaria só se sobrar energia. Na noite anterior ao
+      voo, contar o espaço nas malas. Acesso: https://mitsui-shopping-park.com/mop/kisarazu/access/index.html
+      Trip.com: https://www.trip.com/moments/poi-mitsui-outlet-park-18467273/ Vídeo:
+      https://www.youtube.com/watch?v=hlfFBVj2Wig'
   - id: 2027-01-26-teamlab-planets
     title: teamLab Planets (Toyosu)
     type: attraction

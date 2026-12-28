@@ -236,5 +236,8 @@ Detalhe de 03/01 em 20/12/2026: ingresso combinado e reserva do Templo do Céu (
 - Cidade Proibida 02/01 confirmada (aviso da família em 26/12/2026); status confirmed, plano B de 03/01 removido.
 - 31/12: ida opcional à UNIQLO do Xidan Joy City à noite (10–15 min a pé do Pan Pacific; shopping 10:00–22:00).
 - 18/01: UNIQLO opcional perto de Ueno (Okachimachi, 10:00–21:00; alternativa ecute Ueno dentro da JR), depois do check-in.
+- 26/01: Mitsui Outlet Park Kisarazu opcional (ônibus da Tokyo Station, ~50 min; lojas 10:00–20:00), com links do Trip.com e vídeo.
+- 11–14/01: pacote FX Trip confirmado em 28/12/2026; Tianmen e 72 Qilou confirmados com ingresso; Forest Park incluído em 12/01 (dia sem carro); Grand Canyon com pacote de atividades; traslado ao aeroporto em 14/01. Sem número do pedido, nomes ou preços.
+- 11–14/01: pagamento confirmado pela agência; contato com o motorista pelo grupo do WeChat.
 - Trem de 11/01 emitido pela Trip.com: T2427, 08:08 → 10:42 Zhangjiajie West, 1ª classe, carro 5; status
   confirmed. Teste unitário ajustado. Nomes, passaportes e reserva fora do repositório.
